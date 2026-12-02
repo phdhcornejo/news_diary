@@ -1,0 +1,404 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Beinsure",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett, 'Oracle of Omaha', dies at 96 after building $1.2 tn Berkshire Hathaway empire - Beinsure",
+    "summary": "Warren Buffett, 'Oracle of Omaha', dies at 96 after building $1.2 tn Berkshire Hathaway empire Beinsure",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QSUUwM2lfWkx1cS1rN3NnNEloQ1BUZ1NPNTMyTGI3a2tCc1dXX1FmeC05eXRqOXJGdjFiVy1lUnlQVWdKa0NPRFIwYWFkTGVKOGZuUzJBNW40dFpNWVJZM0JB?oc=5",
+    "published_at": "2026-12-02T00:11:15",
+    "score": 17.27,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Facebook",
+    "base_bonus": 3.0,
+    "title": "Nvidia co-founder and CEO Jensen Huang arrived on Capitol Hill Tuesday ahead of his closed door testimony to the House Foreign Affairs Committee. The embattled businessman will be questioned under oath about potential national security risks stemming from his affair with an alleged Chinese spy. #NVIDIA #capitol #ceo #testify #spy - Facebook",
+    "summary": "Nvidia co-founder and CEO Jensen Huang arrived on Capitol Hill Tuesday ahead of his closed door testimony to the House Foreign Affairs Committee. The embattled businessman will be questioned under oath about potential national security risks stemming from his affair with an alleged Chinese spy. #NVIDIA #capitol #ceo #testify #spy Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbUVtek01R1U3MW53M2c4cS1vUUdqQ3RHYkVRMDdZQXN6XzNRbm8wRVlXcDMwZzFpT0JWRTVoRDhaMU5sdHZwUzRSeTVlNWFBeEswNHhldFdIR1N2dlVZUWxESjRVTHllbFNteGkxRDBoeE1iZnRzMFl3aGx3NDdoRW9UU0NqOHJWak1iSmRXZjh1QmpBTmFnVVRoR1hBeWhWeW96TUZoc0d2Z2o3RThxeDFZNmh0aGpYNnptQ2hWanJSN0FWbDF3el9YTnNNc2F4LXdaSjZXTFNfdEJuV3U4?oc=5",
+    "published_at": "2026-12-01T17:06:19",
+    "score": 16.08,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Morningstar",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett’s Death Marks the End of an Era for Berkshire Hathaway and Its Shareholders - Morningstar",
+    "summary": "Warren Buffett’s Death Marks the End of an Era for Berkshire Hathaway and Its Shareholders Morningstar",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSWJGWnBPY1R0TjVJc3BGU0h0MUpDV2RROXhhWmZKLVdYNk5hU1prTURyaXF6bmJudDBjQS16RVRWa2hWZUc4eENjek1wSXRTYW9iWEhkMl8zc1JKNC0xLWtocDAwazN1MGZGRnBKeEJocmlJQW44SUc3WC0xMEJJZnlHWlZvZG9lVjFUT1VaLWtqSXllRVJmMUYzSUxId2lnc25YMkptWmVub2luVjM1UWo4RWN4VkVHWGc?oc=5",
+    "published_at": "2026-12-02T02:25:48",
+    "score": 14.99,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Berkshire Hathaway (BRK.A) Names Greg Abel CEO After Warren Buffett Dies At 96 - Yahoo Finance",
+    "summary": "Berkshire Hathaway (BRK.A) Names Greg Abel CEO After Warren Buffett Dies At 96 Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUVDRW9ROGFxVnBxWVg2bHJIc096TmVyVjhxYjEwVmQwRTNicy0xNWdVQUg4RXhxbEZZOHVhd1pMTkZ2LXVsV2szN2RxNlFDVVRBTmU2WmhuYlRpLXlBYkg2OWtqZmgyVkNHZllSZVZEZUh6aGJjb213X0RNMk5zTms2WEp4bnQ1cGh4UHMyLXhfZGlWekJDWlZkdkVvbGc?oc=5",
+    "published_at": "2026-12-02T01:15:00",
+    "score": 14.88,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The New York Times",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96 - The New York Times",
+    "summary": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96 The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3eWl5OUl4RmNmbjlMOUlDUS1qeGhTWFUwQW5FZVVkRlJrMG5STVk5SlkwZHZrRjl1ZXpLSFFVbWJvci1TZVJKMVpXRnpkbDNRS3czMl9OalpwaTA5akt0dFVVbXNGNHB2anVCcVlPcjc3dHU4OEM0?oc=5",
+    "published_at": "2026-12-02T01:04:04",
+    "score": 14.86,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "MyNorthwest.com",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 - MyNorthwest.com",
+    "summary": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 MyNorthwest.com",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2JDOVpCOWFmQ0NSREJyenkyMmlaVG44djJIdGZlRGg1eE1DV2YyeUlIaG5BZUdoZE9jc3BCNEVOT0c5OUJBbnZjblYyd05uN2FMem44bzJNYldtSGlCUHNXaFlRR3hGczdXb1ZQNnNDY1NXVzlEZ1h0N2FoaXEtZXhvWkpTUENNNEFFQUFiS3JTYkN4MFlLT2EyLXBRbS1sSkk1Qk5kaGlKUWlNdnBPSGxPVHVXTlExcmZTLXZFM05tSXNRWVp4TFF3YVozQQ?oc=5",
+    "published_at": "2026-12-02T00:12:43",
+    "score": 14.78,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "France 24",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96 - France 24",
+    "summary": "Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96 France 24",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLW5sV2NDMG9WYTM5NDlKRnE1RGQ4VGtGMS1aWVhmdHFMSTdBYzJVQ3lRWWF0SGQ2QjRtQVNKd1h3bThjTXM1aENvRElyejVZYUkyRXNndnF6M3Q1VXhzMi1hX3p6SnpTci1CeXRNSXpoVV9qSTdKZUtFM3haZ0otTUhOcUE4TVNKZkd5RTVWZU1URlBzVldJX19Wckx4TUd4V2FzcVNtNGVKeXBsZE4xV256OE9Dblk?oc=5",
+    "published_at": "2026-12-01T23:21:00",
+    "score": 14.69,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "San Luis Obispo Tribune",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 - San Luis Obispo Tribune",
+    "summary": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 San Luis Obispo Tribune",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjRFRQWHdtMnhFVlFpWXgtejVjMzdLMXk5dVFVS3F3UmpLeWs3aFgxZ3c5S2gxekdiejZQVkNBMWxfTUpma0ZFMFJhX2RkLXNYWTROZU9uVkJwWm55QUFfS1JyZkpfUU9IVEdwWWpwdWRSQmM?oc=5",
+    "published_at": "2026-12-01T23:18:00",
+    "score": 14.69,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Tacoma News Tribune",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 - Tacoma News Tribune",
+    "summary": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 Tacoma News Tribune",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jTVpuV1hvYWZjcUxHYkppLWZjZjBObEpSRGFuTG9XTU83ZE94LWVPSW1fVndtcXFBeUdjb2huV3VWWDl5bFlxeHRMb1daajZhWkl6S0ZyTTRpbXQyUkc0QkV5UTN1MmVrQUJEYjFKQTlPZXgw?oc=5",
+    "published_at": "2026-12-01T23:18:00",
+    "score": 14.69,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Modesto Bee",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 - Modesto Bee",
+    "summary": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 Modesto Bee",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80a1IwYlMwcklXdVNXMW5fLVhwMDc0bDhLa3p3OGJTQ0xYQjBUdGNLR3B1eGc4WlBaTEJSam5peFA5UUplVlMwNmExaWhlanpSQ0Fscm90TzFuYW1LR2tVRnpma1U3MDlPTHc?oc=5",
+    "published_at": "2026-12-01T23:18:00",
+    "score": 14.69,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "South China Morning Post",
+    "base_bonus": 3.0,
+    "title": "Nvidia’s Jensen Huang warns US lawmakers chip curbs could help Huawei - South China Morning Post",
+    "summary": "Nvidia’s Jensen Huang warns US lawmakers chip curbs could help Huawei South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd2RFenNzSHNMYW5JdUNWV3otTTFOWHRzNmdZbUJvU0FLOE5meEo2c2NxenF1YzczVDA2cGNJUWRkMVBoRFJlelBIMzNJOUJ5WFVkQmFoZUhQRXRJcG11ZmpaOS1oMlIxSmlXX2Zua2JlQ1Fxa3hmSC1qMWhIeTZKVmR2RnpwXzB1d0JtVmJEcVYxQUZ5d2JvOGxhWWRjRU1NWlJuT2lKOGk3ZGZMeU9qME9QTFBSc0h3dUlWcWE0UFBra1Z3VkVv0gHHAUFVX3lxTE9NOFhldGI5UzVrQmp3N2tSRFZ3dHJ5cmFxaXFKcTRBWEg2alJTWjVJWWNsUzRvUlNIT0VheHJ0bmVSMElDU0lMQlJobnYwVlZXUUc4NVRmU2I2bWptRFBPRmw3a2ZlYVJYelZDOF81OTFVQjlsUzFpZWJ0VEN6cDBUaHhLeUxuM1pCR1pUd2NUczFabjBpcjJZSzY0dFpCeWJWR1NLTzlFWVhZZ3UtQWtXUHNGZDNoY0MtbVZrS1RZa1c1YmM4em8?oc=5",
+    "published_at": "2026-12-02T02:11:04",
+    "score": 14.47,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Washington Post",
+    "base_bonus": 3.0,
+    "title": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy - The Washington Post",
+    "summary": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTRTblBDZG9ibmNDNzZnTVNNM0lId052Q3p0WkNoNS04R3BwVHpqaF9nVWpIUlZ6RHdQZGxMcUQxenlWZlA0STJaWEx4anpOVkZ3SkJIMVVLTzhkaHhDS3MzbWdYNE9TYXpOc0NsVUplZ1BvX0hCY21kQjdSQ0xPb1lBQVVYUGlQOVdOZU5sVWZoN3FIbjR3LW5RTFhFOVhNNGVka1paajBXd1E1YVJSdmZsMA?oc=5",
+    "published_at": "2026-12-02T01:42:17",
+    "score": 14.42,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Bloomberg.com",
+    "base_bonus": 3.0,
+    "title": "Watch Nvidia, Jensen Huang & Political Risks Threaten AI Rally - Bloomberg.com",
+    "summary": "Watch Nvidia, Jensen Huang & Political Risks Threaten AI Rally Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtMDFkVGdXeWs2bkNPeHZ1N002ZU9SVW9IeG5tQV9wa0ZZVjJwNV9DUWdMaWdPX1hGWVhzX29EWnM5VzZWSzRXN2R4LTV0VFhtbXlTOFZuQjAyVlNOR25DQkdCejdkQWdsLTlPdmh6MmQ1WTdXWVhWU3FzRTZpbTg?oc=5",
+    "published_at": "2026-12-02T00:42:37",
+    "score": 14.32,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes",
+    "base_bonus": 3.0,
+    "title": "Nvidia Chips Made It To China—Now Jensen Huang Must Answer This ‘Million Dollar Question’: AI Expert - Forbes",
+    "summary": "Nvidia Chips Made It To China—Now Jensen Huang Must Answer This ‘Million Dollar Question’: AI Expert Forbes",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVVoWmpiNVBQUmdwbnBqcXVtTXJqUlVsV2EwUDh6ZEx3RElvekpJbDl6YmdRSTE5UkJkMUctYlpFX0dMMmVaVm5WVG5maHpCMzM4b1d2S2hUTUpXMkJzN3gtbEF1UDlpQmhTak5qZkFUWnlnWXFUUlZ5aUpKU19oOVZIdFNDZTF2cHZFVXZfNEsySm9vNDNSVHEwT0hsT0RVcWlCSlZXVlpwYkFvdHItbTZEYU1QNGZ3d3FkN1dSZ1M1alZHOEZzWVYtakVhd3JYSTZQbnA2V2hBcFZ3MFVRQQ?oc=5",
+    "published_at": "2026-12-01T23:36:42",
+    "score": 14.22,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The New York Times",
+    "base_bonus": 3.0,
+    "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair - The New York Times",
+    "summary": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVVYzR1SkExTGg1WDBlYXRKcUNlVTVEMS1RcUJBNmluMV9XWlQxVjR0dG1pU2p6OTNWb2MxLTZnZ1VUMHkxWnRrdEE0SVh2eUprZVN1RFRaajVjbDZMM0VKZUxJRGR4UEpwU1hQelZpMVNvU3JmTWpySmctbFFvaUR6WjBQazBhdEE?oc=5",
+    "published_at": "2026-12-01T23:23:26",
+    "score": 14.2,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy. - Yahoo Finance",
+    "summary": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy. Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTWFwalNqMGJpY1BEYWcxT1l6Wm1nUWY3cmFDeEJtTXdvcGZWcDBsT0wxZWp4N2xRbXFrNTE1SjJWUklXRk9XclNmSzMwNDNzS0syNkxJYTcxVTF4dzE3OGx4SmVFbzhieWpJbWlKUXpNQlQxMjRzZDctYTlkYVh1X01TVEUwekxsYWROeGJUVVFsbzMwdzlnRUFCT3d6cjh1SzcwRWZ5aU5abWxrc1A3UUk5WTZtcFQ3LTR2ZDRVek9JUkdsdXlFRGY5TnY0cFlad2tBTEctcng?oc=5",
+    "published_at": "2026-12-01T23:00:00",
+    "score": 14.16,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Broadband Breakfast",
+    "base_bonus": 3.0,
+    "title": "Nvidia's Jensen Huang Tells House Panel He Did Not Believe Woman With Whom He Had Affair Was a Spy - Broadband Breakfast",
+    "summary": "Nvidia's Jensen Huang Tells House Panel He Did Not Believe Woman With Whom He Had Affair Was a Spy Broadband Breakfast",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSWppUUhVLV9FUDJMWk9qZ3Zjb3pPTWdqREphdlZEU0l6VlpGaGNGaktFTGR5RHhVaHN4NUY1RF8tdlZHdFlTY3psdTJYMklIQjQtc1hwRW9VYnRoNVJ6SGJnYUp6QmlSWnhOQVRqLXpNTWg4REdwSDRnbWlKN2o5TVQ1cEM0eVFyd3NtdVdmYU5SVTY5Q1BaM0ZFLVFMVUZ0UWRMOFdrTGM5VThTRzktTjZrRmpDdWpLOVloemItcUtTaTZ5aUFaWQ?oc=5",
+    "published_at": "2026-12-01T22:39:20",
+    "score": 14.12,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Business Journal",
+    "base_bonus": 3.0,
+    "title": "Nvidia CEO Jensen Huang faces Congress over AI chip exports, alleged spy ties - The Business Journal",
+    "summary": "Nvidia CEO Jensen Huang faces Congress over AI chip exports, alleged spy ties The Business Journal",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdTNaM1VId0xNV1pzTGFuMXBGY1Q2cnVEZmxBNDlLSGlpZkt0XzhtVmFqd2R0VVFYU3dmV1BjZWNkcGlodzF2ZDdPbzZvbjQ5cmhEMWJSUUtqbFhJUklMc3lEenVtbF9Meng2YkZfNm45SVdiVHpoU3Jndk11RzM3ZnZIeGdjYmtuWFZ3?oc=5",
+    "published_at": "2026-12-01T22:07:46",
+    "score": 14.07,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "FOX 32 Chicago",
+    "base_bonus": 3.0,
+    "title": "Rep. Krishnamoorthi weighs in on Jensen Huang, Nvidia, and the AI evolution - FOX 32 Chicago",
+    "summary": "Rep. Krishnamoorthi weighs in on Jensen Huang, Nvidia, and the AI evolution FOX 32 Chicago",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWb1JkUGNtZGNVM3ZvWDc5cVBmMTlCdGI5aTJFckxGd0NYbXBTX0N1VHBEeWVNUmU0TTlHcHVueDhTb09Ea0RueXNIQ2FZOXJLSWFCMHJfb2dRX2U2SjV0ajNZSUV6UdIBa0FVX3lxTE5wMWlMc0hPdkV3WVVHMy1WVExLY0hYTXRtOXhRWmpsU2dVS2FJT0MtbmlpdmhrSUlRR2hJMDZVWUhsdG9lVll1b1RCSFdQcGJ5dmVZZXZxbmkxWm9fN19nLXlzNzNCX2FjSkJz?oc=5",
+    "published_at": "2026-12-01T21:52:06",
+    "score": 14.05,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Facebook",
+    "base_bonus": 3.0,
+    "title": "The New York Times. . How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know. https://nytimes.visitlink.me/KMlDJL - Facebook",
+    "summary": "The New York Times. . How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know. https://nytimes.visitlink.me/KMlDJL Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX1VLZXhNVXZQSlg5R2MyVXUyQkZNNndFQjg4NkUySVNzcWtydVB5a3dEUmdNYVdvSTM4d1M5ZU5idy1aTUhncjJaN1VHUGV5anpiOWxFNHpzSnlTMmU3ay1sR3lwNkl5WDVmelhhdkdMSVk5bHNfdTNRenpJRVFiekctR0pxeUFDVVFWMTVvTTRKblZIdVhuSGozUXJzdDdyVmpGcFdVU21mM29OSFFNNXNOR1ZsVnU1R0RaNWpSSlU4UU91Z3lIQUhCX3Jtel9JdkwwSg?oc=5",
+    "published_at": "2026-12-01T21:55:02",
+    "score": 14.05,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "CNBC",
+    "base_bonus": 3.0,
+    "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference - CNBC",
+    "summary": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference CNBC",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYms5eFRIY05JNTJId1hhdWszRnBKcm9GdExpazZhWFgyMXh3VlZUeHhXM25LbFExYzExWEJHNDIxOWU2aDRPSzU2d2ZZLXN6TXliaTZjRXB1MXNDakZ1UUJXZUFpbnBZY0tHOGZ2dWV5NThaVU4tRy1UU3dWejBEdWdidERhYlNiUDdKYnJseUpMNGxEbmw1VVpUR3BaOUhiQU5IM0Z4U0V6QzJ3RUJqRmhXYkpwUUZUTFV2emlSTFZQUVBYVVNQTHZyU0F2YThvMThiZ3pJTmpVUQ?oc=5",
+    "published_at": "2026-12-01T20:48:11",
+    "score": 13.94,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "France 24",
+    "base_bonus": 3.0,
+    "title": "The Debate - Too big to regulate? Jensen Huang, Nvidia and AI oversight - France 24",
+    "summary": "The Debate - Too big to regulate? Jensen Huang, Nvidia and AI oversight France 24",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWjZzV3BRbGtXM09XNE9ubnZCZjdfa3JBTVJfdVBXa1ZHQzNCSV9jUGtCcHF1bjNZZ2QyMDh1eTJUTjV3VVNwMHE4dGFyZmxMOENSa3lXNmtyNWZ0dUJGY2lCQ01kSV9YT0hBNDN1YUxqRmFQbmlMekNSelN2RktKYnVLbjVPWnVvbUNmNnhRS3ZwRENrSUlwSXJ6TU9XSkhuclEwRGdNb2RpVlNfa19qTjhmQQ?oc=5",
+    "published_at": "2026-12-01T20:21:35",
+    "score": 13.9,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]
