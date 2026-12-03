@@ -1,0 +1,411 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 23.23,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JPMorgan Chase ($JPM) CEO Jamie Dimon believes one of Warren Buffett's (@WarrenBuffett) most misunderstood investing abilities was his capacity to make decisions involving enormous sums of money within minutes. Speaking on CNBC following Buffett' - X",
+    "summary": "JPMorgan Chase ($JPM) CEO Jamie Dimon believes one of Warren Buffett's (@WarrenBuffett) most misunderstood investing abilities was his capacity to make decisions involving enormous sums of money within minutes. Speaking on CNBC following Buffett' X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uX282Y3IzT1E5YmdZSVhvT0Q1RExpTkVsdTRmdExnd1ZQbWJRNVBxMUJwdkNjY2pPTzVGMVBkWklPYThUMFdEeTlsRWFSMktQc09WV3loSnI3QlRnM3c?oc=5",
+    "published_at": "2026-12-03T01:00:02",
+    "score": 19.38,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "🚨 JUST IN: Elon Musk's SpaceX strikes a deal with OpenAI, 3 months after Musk called Sam Altman an \"utterly untrustworthy\" a**hole. The deal brings OpenAI's entire GPT-6 family, including Astra, into Grok Build, the coding tool SpaceX bought as Cursor for $ - X",
+    "summary": "🚨 JUST IN: Elon Musk's SpaceX strikes a deal with OpenAI, 3 months after Musk called Sam Altman an \"utterly untrustworthy\" a**hole. The deal brings OpenAI's entire GPT-6 family, including Astra, into Grok Build, the coding tool SpaceX bought as Cursor for $ X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IZm9DN0lMWkt5bkNwN1ptWVJURlZfaWhJcnNlSnhJTEU3b2VGVENjLW5ZcHQ5RkprejJIQ1hUX0U0S3ZLcG1KZ1dfaDJTX0Ewam1HYmpaWlVSX19kVjBzZA?oc=5",
+    "published_at": "2026-12-03T01:44:57",
+    "score": 17.45,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Sam Altman joined Matt Garman on stage and AWS is bringing GPT-6 Cyber to Bedrock, plus OpenAI engineers to help enterprises adopt it. AWS also expanded its Anthropic deal so Claude can run on premises through AI Factories. Bedrock is about choice. - X",
+    "summary": "Sam Altman joined Matt Garman on stage and AWS is bringing GPT-6 Cyber to Bedrock, plus OpenAI engineers to help enterprises adopt it. AWS also expanded its Anthropic deal so Claude can run on premises through AI Factories. Bedrock is about choice. X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qYmotWXJmbDB1X2g2NjhRNFVmOS1Ub0tYNlV3QkFsd1FyQzNJY1JxeVRRdG1xeUQxODV2ck5mTnR0OWNpNERHdTB6aXEtakRZMWIxckVibWt6YzNndWpGdkl3?oc=5",
+    "published_at": "2026-12-02T20:00:15",
+    "score": 16.9,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Silicon Valley cheered Jensen Huang's return as Nvidia CEO, but new Blue Rose Research polling finds 53% of respondents oppose President Trump's role in bringing him back, with just 24% in support. Pollster David Shor says the backlash could put Nvidia - X",
+    "summary": "Silicon Valley cheered Jensen Huang's return as Nvidia CEO, but new Blue Rose Research polling finds 53% of respondents oppose President Trump's role in bringing him back, with just 24% in support. Pollster David Shor says the backlash could put Nvidia X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hWlVsQTRqalNZaEJWLVRCZ0lGTjU3a1dsbndQWnZmVW14c2JkQnBGM19jRWVoc1hPZDA0SnVOTUtNTl9PYnlvTmhEaGRuc1hGM1JEQWZKRUZmQVNXSUJHazVWNFIzdw?oc=5",
+    "published_at": "2026-12-02T21:00:11",
+    "score": 16.49,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Loses $4.2 Billion As Nvidia Stock Falls Following Hearing - Forbes",
+    "summary": "Jensen Huang Loses $4.2 Billion As Nvidia Stock Falls Following Hearing Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTBpMm1HSlMtcHlGdy1ndFV2NUl4RkRGRzNXQWJ6OWZrTXZVSVdXNlgxcFpXVnZ5RGstTXNValNhUXRPSllOcUxvYkNucnk5aGpiNExDc0JzQjBnejBIcjYtdGtDSnRiTEp2RTg5dzJWck82Z1JUUDNSajV5UHg2bGY5cG8ySzRkQUZka2k0ODBURTZ5YlQ3Q3VRLUVqS0J6TnN6dWxuN3Rfa2pqN3VYaXktZXM4eDZfQmxWX2JtZFM5TFE0VjVZdw?oc=5",
+    "published_at": "2026-12-02T18:15:13",
+    "score": 15.73,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "US lawmakers question Jensen Huang over allegations that restricted Nvidia AI chips reached China through unauthorised channels. https://t.co/M9aerDKFdR - X",
+    "summary": "US lawmakers question Jensen Huang over allegations that restricted Nvidia AI chips reached China through unauthorised channels. https://t.co/M9aerDKFdR X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UT2ZPcmZKWGc1Q0YwVExlX2RSVEVkclRNYkIwZmVFczdFV3BOQXJIQXpTMGtGdGVPcXlDeUIxWFVkZnp4NGxmU0hBLWRUNU5fQl95OXk2MEVDMFlp?oc=5",
+    "published_at": "2026-12-03T06:54:10",
+    "score": 14.96,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "'Missed Nvidia For 2 Weeks Jensen Huang Makes Surprise Conference Appearance - X",
+    "summary": "'Missed Nvidia For 2 Weeks Jensen Huang Makes Surprise Conference Appearance X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tN2NoTHNvQWlJeFhWQVkxRENkNkxHZ2NmaFVBWFQtTHNpMmJNeFNuTXk4YzF6elgyVHNZd3hpbWdHY3kzMFFaLWk4d1lHOUduY0xhSkVrTDV0LUl1ZnFj?oc=5",
+    "published_at": "2026-12-03T06:10:36",
+    "score": 14.88,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "BREAKING Nvidia chief Jensen Huang said the company was solicited for a $25 million gift made to the White House's ballroom construction project, US House Democrat Gregory Meeks tells reporters. The gift \"was followed by, within a couple of months later, - X",
+    "summary": "BREAKING Nvidia chief Jensen Huang said the company was solicited for a $25 million gift made to the White House's ballroom construction project, US House Democrat Gregory Meeks tells reporters. The gift \"was followed by, within a couple of months later, X",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1UFYyTEJXMlhRWkRoSFJjX0J0d2NKOEdEYjNkYkpRYm1jT2JZdlFGLVNXUTJMMWlaZlRFX053VEJYV0hMbTF0WXlXOG1SRm1oWjA0ZnRfcw?oc=5",
+    "published_at": "2026-12-02T03:14:35",
+    "score": 14.77,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia’s Jensen Huang vows to ‘get to the bottom’ of chip diversion https://t.co/wnxkwMC3im - X",
+    "summary": "Nvidia’s Jensen Huang vows to ‘get to the bottom’ of chip diversion https://t.co/wnxkwMC3im X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwei1MRnZqY0xmNEJlVWdpLWNLX2NzOHFlcjM3SFlIY2FjMlZuT1ZRelVBYWZuR3dFUzVaVmgzUHAwSW5hWG0taFVCSjB2MlRBeG9zUDd0RE9mV1owcjdFR2VYVXo?oc=5",
+    "published_at": "2026-12-03T04:27:16",
+    "score": 14.72,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JUST IN: Jensen Huang revealed the White House asked Nvidia for a ballroom donation, and the H200 China approval came within months of its $25 million gift Rep. Gregory Meeks (D-N.Y.), Ranking Member, House Foreign Affairs Committee: \"Mister Huang - X",
+    "summary": "JUST IN: Jensen Huang revealed the White House asked Nvidia for a ballroom donation, and the H200 China approval came within months of its $25 million gift Rep. Gregory Meeks (D-N.Y.), Ranking Member, House Foreign Affairs Committee: \"Mister Huang X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aOEVMWEJYbHozdWFoYXFpS1ZrcDl2US1nN0NycGVWUFFBM2dEd0tmbFpNVXNWNXN1QXNza0k2bi1IUzdGbldjUHhsNndnbGo5b1B6UTRvbE9vZk1rZk9aeVd1czk?oc=5",
+    "published_at": "2026-12-02T02:30:49",
+    "score": 14.7,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "From Jensen Huang’s ties to Trump’s massive investment in NVIDIA, Americans deserve answers about how the powerful are managing or mismanaging our most sensitive technology. I joined @KateBolduan on @CNN to discuss how Democrats will push for - X",
+    "summary": "From Jensen Huang’s ties to Trump’s massive investment in NVIDIA, Americans deserve answers about how the powerful are managing or mismanaging our most sensitive technology. I joined @KateBolduan on @CNN to discuss how Democrats will push for X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaHE4aEkweEtHYVN1UDJ4WGYyT1JGRkRpNnhTVGZqZjVYRndtN1ZFeDZWNkN2NGFuX3VjMmtBQjM5aWd1RFNxVXlacmhOTGhjMlIyaFJvTmFkUlN1NWxoTg?oc=5",
+    "published_at": "2026-12-03T04:03:43",
+    "score": 14.68,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "LATEST: 🛰 Nvidia CEO Jensen Huang says \"we could put our factories out in space and put our data centers out in space,\" calling industrializing space \"an opportunity unlike any time in history.\" - X",
+    "summary": "LATEST: 🛰 Nvidia CEO Jensen Huang says \"we could put our factories out in space and put our data centers out in space,\" calling industrializing space \"an opportunity unlike any time in history.\" X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMkhJSXI3ZXA2THE2cXdHSTZXYUw2ZGdwOUdteEYteXFLWHAtQXl0bWNPTFctbWxfdHJxdkNHREdGYjhBM0JidmpPN1o4dk5yRC1VMTJQOFJ1ZF8zTGYyUkpreTI?oc=5",
+    "published_at": "2026-12-03T03:45:02",
+    "score": 14.65,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "🚨 BREAKING: NVIDIA reportedly considered hiring Alice Huang after she approached CEO Jensen Huang seeking a job. NVIDIA General Counsel Tim Teter told lawmakers that Alice Huang, the suspected Chinese intelligence asset, requested a government - X",
+    "summary": "🚨 BREAKING: NVIDIA reportedly considered hiring Alice Huang after she approached CEO Jensen Huang seeking a job. NVIDIA General Counsel Tim Teter told lawmakers that Alice Huang, the suspected Chinese intelligence asset, requested a government X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vY1Z1QklpMktzNUtvTkJZX2lYMmY2bEFWV0VvUVFwNjE0cl9ESDZDQy05c0pMSHFvNHdiVFhhT3NBU2RsbGxDS1ZwMnlOUXM0SktneVdWQjRjZ18zbC02eg?oc=5",
+    "published_at": "2026-12-03T03:37:47",
+    "score": 14.64,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Ahead of Jensen Huang's public testimony, he surprised employees at an Nvidia conference, where he was greeted with cheers. Lawmakers who grilled the CEO about his affair with an alleged Chinese spy described Huang as evasive. Elizabeth Schulze rep - X",
+    "summary": "Ahead of Jensen Huang's public testimony, he surprised employees at an Nvidia conference, where he was greeted with cheers. Lawmakers who grilled the CEO about his affair with an alleged Chinese spy described Huang as evasive. Elizabeth Schulze rep X",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03N2JIUmpjSmxJX1BqdnFrVDRMVHI2Yk1fUGRHbEo0MWUxQ0dZamR0eGNHRG5penB1QlF3NVBZcGRmVzkxN0RrZ1o3dS15WVJQOGUzNEJYb2ZBckZ3U0IxcmtoOVNXUDI5bm10YzN3?oc=5",
+    "published_at": "2026-12-03T03:06:59",
+    "score": 14.59,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang made a surprise appearance at the company’s GTC conference in Washington on Wednesday, joking about being away for two weeks. “I missed Nvidia for like two weeks,” Huang told the crowd. “You might not have heard. I was go - X",
+    "summary": "Nvidia CEO Jensen Huang made a surprise appearance at the company’s GTC conference in Washington on Wednesday, joking about being away for two weeks. “I missed Nvidia for like two weeks,” Huang told the crowd. “You might not have heard. I was go X",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jcHVVOU5qTUV4VExrN0NrbTdfZnlldF9VTXVQelptcWduek10RzNVY3FHZkp3ZlZhbTBLWS1YLWhIbk90aXd5S2VUbkxtLS1aMUItRldQYnY?oc=5",
+    "published_at": "2026-12-03T02:47:15",
+    "score": 14.56,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Alice Huang asked Jensen Huang for a government relations jobs at Nvidia, according to the testimony from its general counsel Tim Teter. Also, interesting contradictions on who was in charge of compliance between Huang and GC. - X",
+    "summary": "Alice Huang asked Jensen Huang for a government relations jobs at Nvidia, according to the testimony from its general counsel Tim Teter. Also, interesting contradictions on who was in charge of compliance between Huang and GC. X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZFdEZnZvb1d4eHd3aUxOVG1tbFVONFlRRE1vcWFKNmtWTF9DdEo2RUdqOVVPZ2ZwaFJMUUJaY20xUXlpQnVra0hONXJVSGJtXzV3UnpfajhfTGd4d1EtMlV3bDhvejQ?oc=5",
+    "published_at": "2026-12-03T02:48:02",
+    "score": 14.56,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Rep. Brian Mast, after questioning both Jensen Huang and Nvidia's general counsel the last two days, says their statements didn't line up with one another and he \"certainly\" believed Tim Teter more. - X",
+    "summary": "Rep. Brian Mast, after questioning both Jensen Huang and Nvidia's general counsel the last two days, says their statements didn't line up with one another and he \"certainly\" believed Tim Teter more. X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzVThKX3FXNlhxQzB3ZTBPQmtuV3VLYUNYaTJ5VzRYWmt4UWdvOTB2T1RwNGprZmFYTzlYNVFFUFNudmZfZzFIZmMwY3pfcXhfMktqeHdJV0l6MThVYnk5VkdfMHdvdw?oc=5",
+    "published_at": "2026-12-03T02:31:24",
+    "score": 14.53,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Alice Huang asked Jensen Huang for job at Nvidia, says counsel https://t.co/3d7ofwrRKp - X",
+    "summary": "Alice Huang asked Jensen Huang for job at Nvidia, says counsel https://t.co/3d7ofwrRKp X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTM2g3NVhvYWJNQVpGVWJLdXZqRGJya0VkV19GSVZuQzc5cW5CN0JtdlUxQlRpTmtZRGU4aE9sd2poYmQxQVlwVnNSWHlyTXdJLU45eGNSZ3JGbFFx?oc=5",
+    "published_at": "2026-12-03T02:08:04",
+    "score": 14.49,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang attends Nvidia GTC conference, Fox Business reports https://t.co/O2W5fREsbl - X",
+    "summary": "Jensen Huang attends Nvidia GTC conference, Fox Business reports https://t.co/O2W5fREsbl X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuVWlra3lPY3hiSTBBcW9aakdTSk9qMl9jYXgzSF9MV0JDak52VHJ0UE5NWmFzckpCR3ZKYmlCaUpnajVoQlRKZjVvODBjaGpVc2VacFdoczNadHpt?oc=5",
+    "published_at": "2026-12-03T02:00:12",
+    "score": 14.48,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang makes a surprise appearance at Nvidia’s GTC conference as lawmakers grill the company’s top lawyer, Tim Teter, about the scandal that has enveloped the AI chip design giant. https://t.co/d1RP8be3tE - X",
+    "summary": "Jensen Huang makes a surprise appearance at Nvidia’s GTC conference as lawmakers grill the company’s top lawyer, Tim Teter, about the scandal that has enveloped the AI chip design giant. https://t.co/d1RP8be3tE X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWbEZ0QUtZTWFVOGlydTNQZmUwb2kxbXFwT1Y1alB5ZGdCQVgxVERNczliRHJWR1RrdFZfMlNwamtQLXRpN3ZaQS1FQnozOUc5cHBVVlF4Q08xZGZU?oc=5",
+    "published_at": "2026-12-03T02:00:20",
+    "score": 14.48,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang, who has over 50 direct reports, will tell the Senate Banking Committee he is getting another one. From the NVIDIA CEO’s prepared testimony: - X",
+    "summary": "Jensen Huang, who has over 50 direct reports, will tell the Senate Banking Committee he is getting another one. From the NVIDIA CEO’s prepared testimony: X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGNkhZV1V5ZGNIRWl0QlhHVVQ1bE4xZVg5MlhwQzdnNzUtZGhBbC1ENzZNa09yMmpmUklDVExhdVVqVnhjTlNhR2pEWjYwWFAwLVc1ejF0eUVnMUtGOHBN?oc=5",
+    "published_at": "2026-12-03T01:39:43",
+    "score": 14.45,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]

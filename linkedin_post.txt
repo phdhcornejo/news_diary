@@ -1,11 +1,11 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-02)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-03)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
-1. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
-2. [Corporate Strategy & Leadership] Warren Buffett, 'Oracle of Omaha', dies at 96 after building $1.2 tn Berkshire Hathaway empire - Beinsure (Beinsure)
-3. [Entrepreneurship & Venture] Nvidia co-founder and CEO Jensen Huang arrived on Capitol Hill Tuesday ahead of his closed door testimony to the House Foreign Affairs Committee. The embattled businessman will be questioned under oath about potential national security risks stemming from his affair with an alleged Chinese spy. #NVIDIA #capitol #ceo #testify #spy - Facebook (Facebook)
-4. [Finance & Capital Markets] Scaling AI for everyone (OpenAI News)
-5. [Corporate Strategy & Leadership] Frontier Model Forum updates (OpenAI News)
+1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
+2. [Finance & Capital Markets] JPMorgan Chase ($JPM) CEO Jamie Dimon believes one of Warren Buffett's (@WarrenBuffett) most misunderstood investing abilities was his capacity to make decisions involving enormous sums of money within minutes. Speaking on CNBC following Buffett' - X (X)
+3. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
+4. [Corporate Strategy & Leadership] 🚨 JUST IN: Elon Musk's SpaceX strikes a deal with OpenAI, 3 months after Musk called Sam Altman an "utterly untrustworthy" a**hole. The deal brings OpenAI's entire GPT-6 family, including Astra, into Grok Build, the coding tool SpaceX bought as Cursor for $ - X (X)
+5. [Corporate Strategy & Leadership] Sam Altman joined Matt Garman on stage and AWS is bringing GPT-6 Cyber to Bedrock, plus OpenAI engineers to help enterprises adopt it. AWS also expanded its Anthropic deal so Claude can run on premises through AI Factories. Bedrock is about choice. - X (X)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
 #BusinessStrategy #Finance #Leadership #Entrepreneurship #GlobalMarkets
