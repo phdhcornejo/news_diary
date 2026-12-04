@@ -1,0 +1,411 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 22.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Read @crmiller1 on why the Jensen Huang Affair has profound implications for Chinese AI developers. New U.S. restrictions will force them \"to scale back their plans to expand their overseas computing next year. Keeping up with Anthropic and OpenAI—whic - X",
+    "summary": "Read @crmiller1 on why the Jensen Huang Affair has profound implications for Chinese AI developers. New U.S. restrictions will force them \"to scale back their plans to expand their overseas computing next year. Keeping up with Anthropic and OpenAI—whic X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94SkNOU0U0UGNLSjYza3ZJVTR0LVRmU2N6bi1GNzgtUU5QN25uM1JkTjJqd040NFlJM2Y4aEZqbjRydEl2MzcxMEoxOXlneC1uVDZSa3FYcXpJQ0Zl?oc=5",
+    "published_at": "2026-12-04T09:58:03",
+    "score": 18.21,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Benzinga",
+    "base_bonus": 3.0,
+    "title": "Elon Musk Calls Jensen Huang’s Senate Hearings ‘Fake’ - NVIDIA (NASDAQ:NVDA) - Benzinga",
+    "summary": "Elon Musk Calls Jensen Huang’s Senate Hearings ‘Fake’ - NVIDIA (NASDAQ:NVDA) Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUTdMQ21zQl9RQWYzYzFzYl9xVi0zNFlxamRkVlMxQkhsRVdvZEw2VUxRR3EtZzBJczF4eHJiZGpiS1E2aFdJVjZDdmtGZGJySldSZm00SWQ3U3ZDM01VVGl2Z1NpVTVsNXNFZGVBc0JpcG00TmlSanNjWkgwS2FxcGsyWDJFcktwYzhRWi1mbFgzeE5JUGgxc1d2YzM1WmFidzc1WkVaUm5JVTFMTzhoRTB0djN2a1I0YnN3NlRIYjFPaU5xS2Y1TUlBSG9oazdZVVE?oc=5",
+    "published_at": "2026-12-04T05:49:55",
+    "score": 17.3,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "🚨NVIDIA CEO Jensen Huang tells Congress China distilling Claude is an Anthropic skill issue: Sen. Kim: \"Do you believe that China is engaged in industrial-scale AI distillation of American AI models and companies?\" Mr. Huang: \"I believe that almost EVERY - X",
+    "summary": "🚨NVIDIA CEO Jensen Huang tells Congress China distilling Claude is an Anthropic skill issue: Sen. Kim: \"Do you believe that China is engaged in industrial-scale AI distillation of American AI models and companies?\" Mr. Huang: \"I believe that almost EVERY X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41dEJ6M1F0LXF3aU5POVVKYU1URWFwRWJHZXVDUjhIRk5xVUtpVEVBTWNzbDVpMlpUUndwSXVLQ3Utek5aV2tGMnFxdVI1Mk9yUnBxWUROVVlraWFoQmc?oc=5",
+    "published_at": "2026-12-03T17:54:20",
+    "score": 16.65,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang tells Sen. Alsobrooks it's \"impossible\" Singapore is 20% of Nvidia's business Alsobrooks: \"And I want to know whether you believe that sales to Singapore is 22% of your revenue. Is that not material information that should be disclosed to your in - X",
+    "summary": "Jensen Huang tells Sen. Alsobrooks it's \"impossible\" Singapore is 20% of Nvidia's business Alsobrooks: \"And I want to know whether you believe that sales to Singapore is 22% of your revenue. Is that not material information that should be disclosed to your in X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SMXMwS3E5NTdRNHJEdjRsQjdWb0VJVkNQVUtrMWxyYW54TmJsdlZtbjhMcXQ4T2VwODlXak9CQUhxNVZ2aHlOZ2lXZTRuTi1NQVNHMU1UeVpLMk1qMmYxa3pNenc?oc=5",
+    "published_at": "2026-12-03T17:41:52",
+    "score": 15.62,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes",
+    "base_bonus": 3.0,
+    "title": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk - Forbes",
+    "summary": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1MwLTlDeDlXbUl3U193Q2FoXzlCSmNCLW9VbjFRUDdSY0VuYTZ0NkZWbTY1U1Y3QkpuZWVjNER5RS1hdUJMb011dmRVRzQzUklqRVFQVUJPZzgxclJ5YUdUQUR1VmZ5dnhqaERQc2NKX0FxWUtGTFJ1NzJ5MHlzM0lNWkFUd2UtMXJvQzFSRVRWYlhua09ES1hFNlltZ2ZUYWdGeEgyZk9wWEg4RzcxTDBDTkJnaHpmU3hXZmtVZ29BclU?oc=5",
+    "published_at": "2026-12-03T20:39:28",
+    "score": 15.41,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Elon Musk",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "TechCrunch",
+    "base_bonus": 3.0,
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling - TechCrunch",
+    "summary": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling TechCrunch",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlRrWUlFMTRWYzZQUXVHSVpGTHZadUNBSzB6U2UtWmwyYUZ2UUFfS09UdWZZUElXUjM0WUdhT1RvLXp3V1JnSV9jTV9tZDU4VFl0RGE5VTBNa21hT1RMc2JWeGxfbnpfTUJ5U3lFRHVxdUcwNVRMZC0xZTA5UnpJVXY5STVaODZUQVFyY2NfNU9fM2JxbklOTkhmekpJRXRxT2ZHVlo0clR4dw?oc=5",
+    "published_at": "2026-12-03T19:52:11",
+    "score": 15.34,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Reddit Business & Startups",
+    "publisher": "Reddit",
+    "base_bonus": 2.0,
+    "title": "Jensen Huang says Nvidia donated $25M to ballroom during heated Senate testimony - Reddit",
+    "summary": "Jensen Huang says Nvidia donated $25M to ballroom during heated Senate testimony Reddit",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUFSSW5wZWtKUnBwaXMwZFp1LWdQQkR0SGRLeDZKUThldG40eGtnVXpRNWVIVXdwLWlKWFNIQ05ia1NBNE1IbkF0NWJSRTF5N2dBWlROYVhYTGk1TDhLOFAyTnZZYzhqUHkxYTNlM1U0OEo3WERrSVFmV2NmYm90WXdtaWdwck9JUmlPRjB5QVdOZy1MTExXdDQtMXN4dE5Rc0E?oc=5",
+    "published_at": "2026-12-04T04:00:49",
+    "score": 15.13,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "LinkedIn Pulse Leaders",
+    "publisher": "LinkedIn",
+    "base_bonus": 3.0,
+    "title": "Meta prices AI pendant; Nokia and Nvidia advance AI-RAN; Verizon eyes $6B fibre deal - LinkedIn",
+    "summary": "Meta prices AI pendant; Nokia and Nvidia advance AI-RAN; Verizon eyes $6B fibre deal LinkedIn",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVNJeE9ILUFFMkRkTXBwZGxUa2NWeHZaX3A0ZWlMRjRuVi0yZ1Vwb19ZZXN3RVduTUpDV1o3WEthN1dfSnFZMktGNW95U193bnlSazRSTGpOVW9IYWFpQ1AyU3FWck9RTk1fVG0wcTdJT19FODk2OTJnX2hkYnNJcDFvY2RxeXlBVVpFTDRYWkxuSXZHTWRiNGJ5UQ?oc=5",
+    "published_at": "2026-12-04T08:34:01",
+    "score": 15.07,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "META",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "🔊 Jensen Huang faced a bruising hearing on Capitol Hill, with senators accusing the Nvidia boss of misleading lawmakers. Reuters Morning Bid breaks down the key moments https://t.co/RnNX3c6CKL - X",
+    "summary": "🔊 Jensen Huang faced a bruising hearing on Capitol Hill, with senators accusing the Nvidia boss of misleading lawmakers. Reuters Morning Bid breaks down the key moments https://t.co/RnNX3c6CKL X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MZ1E1S0ZsZWNRRmNwRzV6NHlHUUltLXI3dGxHa0M0V0Y0MGcycG5Ed0xHZDVZNmxhWlNjR1V4UXhVUm4yV1JxWEFQVm80Y1pEeTBTdXVTTFlJV2tN?oc=5",
+    "published_at": "2026-12-04T12:34:05",
+    "score": 14.96,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang on what Nvidia will do differently going forward in response to the question from Senator Moreno (R) of Ohio: \"Because of the deep lessons that I've learned and the deep and painful lessons that are reminded of me every single day that I'll carry - X",
+    "summary": "Jensen Huang on what Nvidia will do differently going forward in response to the question from Senator Moreno (R) of Ohio: \"Because of the deep lessons that I've learned and the deep and painful lessons that are reminded of me every single day that I'll carry X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15X3JLQk1oTEVFUzhhRHpBT3BFbUtuNXdZdS0ycldVLXhfcHdaakt3cXd2Q1ZYdHhFSFdWX0ZacmxZUkt2MWc5SmF3Zm1ZRVpKbmM5LUxwUFc1UERMcFE?oc=5",
+    "published_at": "2026-12-04T12:27:24",
+    "score": 14.95,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang built an image as a singular leader who holds so much knowledge in his head that only he can run Nvidia. On Thursday, that image crumbled during three hours of searing questioning by lawmakers. https://t.co/h4GcjhOepz via @WSJ - X",
+    "summary": "Jensen Huang built an image as a singular leader who holds so much knowledge in his head that only he can run Nvidia. On Thursday, that image crumbled during three hours of searing questioning by lawmakers. https://t.co/h4GcjhOepz via @WSJ X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZNnpBU1lPUHlBamxBcC05OTRxN2FXbDZ1aGZrUVg0bEdlblVUeFZmMF91Qk1NX3g1OExweHk3UjJaa0Y0aVJJOWotZEVza04zYkpIb1B6UDA4Z3RTeHRV?oc=5",
+    "published_at": "2026-12-04T12:18:33",
+    "score": 14.93,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang faced a relentless grilling on Capitol Hill, with senators from both parties pressing him over advanced chips being smuggled into China and whether he jeopardized national security. @eschulze reports. - X",
+    "summary": "Nvidia CEO Jensen Huang faced a relentless grilling on Capitol Hill, with senators from both parties pressing him over advanced chips being smuggled into China and whether he jeopardized national security. @eschulze reports. X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85ckpnOTZDYXFWaGstZHR6Y3k1aUIxZXVGeG9kY3lEZlY3WkNwYVhNbF9SZHNycFFmRnpBT2NEQkVOUUFDSXpTVndDWkVzTTZUU3RzTWY1NGE3UEVvUXFqM0NR?oc=5",
+    "published_at": "2026-12-04T12:09:33",
+    "score": 14.92,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns - Yahoo Finance",
+    "summary": "Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHVDTEd5cTNBOVFnUktxYk9SNEN3cFlmOGQ0ZURsajdGTVFJM3dYSVQ3anA3UjhJLVpXM2RLbzQ1VGJCU3FENmRwUlo4QXlMVWFWR2NSbFBaWjZzV1JrSjJoMjdEbUZxMUdlMmtzY2pQSWJ3bTg4NUJ0cmhDYUpUREtYX05LSWFhY0dWS3E3ak0tUQ?oc=5",
+    "published_at": "2026-12-04T01:53:00",
+    "score": 14.92,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang addressed claims that Alice Huang, a suspected Chinese spy, boasted about gaining access to Nvidia chips through her connections at the company. “I've heard of it, but obviously it's her boasting, and it's just not true,” he said. - X",
+    "summary": "Nvidia CEO Jensen Huang addressed claims that Alice Huang, a suspected Chinese spy, boasted about gaining access to Nvidia chips through her connections at the company. “I've heard of it, but obviously it's her boasting, and it's just not true,” he said. X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84bWhYOFZCa09oLUpvbGRaVnFwUDhPWXJ5QVY1ajBvVUh4RDZ5MFRkdEFPbS1xYkVUejlibXpteUNjYXhlWml4Q0hGVkNuVEpfT2F3UHVTMG5jOGdTZGpuR1FWNHI?oc=5",
+    "published_at": "2026-12-04T12:05:40",
+    "score": 14.91,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang told lawmakers he believes the company’s advanced artificial intelligence chips have been smuggled into China, a key focus of a more than three-hour congressional hearing. https://t.co/A2xWDTAD3k - X",
+    "summary": "Nvidia CEO Jensen Huang told lawmakers he believes the company’s advanced artificial intelligence chips have been smuggled into China, a key focus of a more than three-hour congressional hearing. https://t.co/A2xWDTAD3k X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBOFlrSVdtRDZkQW0wOGdIWG9jT0Y5aTF0TlY0VDE5Y0JQTEZkdzY3dG1kdEt3THIzOEVnR2MxV1lQRTZDLUFVU1dtOGZhb3JJbVVmT09jbUlKNlB3UFE?oc=5",
+    "published_at": "2026-12-04T10:44:00",
+    "score": 14.78,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang opened his statement to the Senate committee hearing by admitting his sexual affairs with an alleged Chinese spy Alice Huang and an ex-colleague, who remains out of work since the scandal broke. - X",
+    "summary": "Nvidia CEO Jensen Huang opened his statement to the Senate committee hearing by admitting his sexual affairs with an alleged Chinese spy Alice Huang and an ex-colleague, who remains out of work since the scandal broke. X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FRTlpSkVYMGJmdGdZOHNGUE9oSWNtSEtmVWgwcnhLd0JXVG9hMmRwcHJZdTNhanphLW1pX1ByanJuUEF0VDBITXdVcDRWb00zRFRyanhLNk1BWFQ2?oc=5",
+    "published_at": "2026-12-04T10:32:27",
+    "score": 14.76,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "US senators ripped into Nvidia CEO Jensen Huang during a tense, three-hour public hearing. - X",
+    "summary": "US senators ripped into Nvidia CEO Jensen Huang during a tense, three-hour public hearing. X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HZ0hBUkwxZkdOdlRxeWwtU1BBaW01TEN2TUFTMVVhdlVEdk5BQnR4Z0pCclNtM1p1eG40NG9EVDFxVVZQWV9BUWZpRW1jRDJPaFFWalBWU2pXTEgxVjZLOG9FTzl4QQ?oc=5",
+    "published_at": "2026-12-04T09:40:00",
+    "score": 14.68,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Around the World in Five: Jensen Huang Testifies, Strongest El Niño Warning and Migrant Boat Grief Nvidia’s Jensen Huang faces a US Senate hearing, tech giants urge stronger encryption amid AI warnings, and families mourn after a migrant boat tragedy off - X",
+    "summary": "Around the World in Five: Jensen Huang Testifies, Strongest El Niño Warning and Migrant Boat Grief Nvidia’s Jensen Huang faces a US Senate hearing, tech giants urge stronger encryption amid AI warnings, and families mourn after a migrant boat tragedy off X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WbFJFU0dGNHNaMDY5MWZFendpdVdxNmJVeTJSRWdReG1aOHYyZmQ5VW16ZThHMnRfQU1DX3hkaUQ2M2N2eFN6ajI2N2dVQkthVFdoSHlHUkZlLTRVOVFKNA?oc=5",
+    "published_at": "2026-12-04T09:42:14",
+    "score": 14.68,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Reinstated Nvidia CEO Jensen Huang faced heated questioning Thursday from members of the Senate Banking Committee over the potential that his company’s business practices jeopardised national security. - X",
+    "summary": "Reinstated Nvidia CEO Jensen Huang faced heated questioning Thursday from members of the Senate Banking Committee over the potential that his company’s business practices jeopardised national security. X",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEOEV1UmdPZFdGcGx4TFBuODVoQ3BucEtTNEFJOEMzakVKbE9VcVZ4NElmNTlPVDJNUXp2anE4Z3B5Ql9MNy1KVEdlSnVXZ1lTV01ZUmhfZEs1dVNSQmJBRHZKNTlXeXV2?oc=5",
+    "published_at": "2026-12-04T08:47:07",
+    "score": 14.59,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang faced pointed questions from a US senator about his interactions with Alice Wong and whether he had recognised potential national security risks. The senator questioned whether Wong's business dealings with Nvidia and her alle - X",
+    "summary": "Nvidia CEO Jensen Huang faced pointed questions from a US senator about his interactions with Alice Wong and whether he had recognised potential national security risks. The senator questioned whether Wong's business dealings with Nvidia and her alle X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VNmxXeVlVMkgzUGFNUHUxMVp0TmFMOWl0SEc3T0tTeExxVGpYUG9fV1RsSlhkX1NEb1FVSzJ0MThPRWs4UmlaN3FQY0t4cDA2RUZtOWl6MkY4TG9pNUJkVg?oc=5",
+    "published_at": "2026-12-04T08:15:41",
+    "score": 14.54,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang told senators Thursday that he never reported his affair with Alice Huang to the federal government. He said his lawyers told him he didn't have to disclose it on his security clearance form. https://t.co/AYL0VmSidz - X",
+    "summary": "Nvidia CEO Jensen Huang told senators Thursday that he never reported his affair with Alice Huang to the federal government. He said his lawyers told him he didn't have to disclose it on his security clearance form. https://t.co/AYL0VmSidz X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kQ2pLZXM5RTFwcktFRWNPdzBYRjFWVlhnX2NDTEgxaklXY1VGdnZfWDR2TWVwVjNMX2MwN0pJN2p1R0tWOFR1dUw5aXR3U1JsTUxZb19haGxGVjE0WmRz?oc=5",
+    "published_at": "2026-12-04T08:00:12",
+    "score": 14.52,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]

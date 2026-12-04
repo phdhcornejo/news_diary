@@ -1,11 +1,11 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-03)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-04)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
 1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
-2. [Finance & Capital Markets] JPMorgan Chase ($JPM) CEO Jamie Dimon believes one of Warren Buffett's (@WarrenBuffett) most misunderstood investing abilities was his capacity to make decisions involving enormous sums of money within minutes. Speaking on CNBC following Buffett' - X (X)
+2. [Corporate Strategy & Leadership] Read @crmiller1 on why the Jensen Huang Affair has profound implications for Chinese AI developers. New U.S. restrictions will force them "to scale back their plans to expand their overseas computing next year. Keeping up with Anthropic and OpenAI—whic - X (X)
 3. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
-4. [Corporate Strategy & Leadership] 🚨 JUST IN: Elon Musk's SpaceX strikes a deal with OpenAI, 3 months after Musk called Sam Altman an "utterly untrustworthy" a**hole. The deal brings OpenAI's entire GPT-6 family, including Astra, into Grok Build, the coding tool SpaceX bought as Cursor for $ - X (X)
-5. [Corporate Strategy & Leadership] Sam Altman joined Matt Garman on stage and AWS is bringing GPT-6 Cyber to Bedrock, plus OpenAI engineers to help enterprises adopt it. AWS also expanded its Anthropic deal so Claude can run on premises through AI Factories. Bedrock is about choice. - X (X)
+4. [Corporate Strategy & Leadership] Elon Musk Calls Jensen Huang’s Senate Hearings ‘Fake’ - NVIDIA (NASDAQ:NVDA) - Benzinga (Benzinga)
+5. [Corporate Strategy & Leadership] 🚨NVIDIA CEO Jensen Huang tells Congress China distilling Claude is an Anthropic skill issue: Sen. Kim: "Do you believe that China is engaged in industrial-scale AI distillation of American AI models and companies?" Mr. Huang: "I believe that almost EVERY - X (X)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
 #BusinessStrategy #Finance #Leadership #Entrepreneurship #GlobalMarkets
