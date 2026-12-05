@@ -1,11 +1,11 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-04)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-05)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
 1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
-2. [Corporate Strategy & Leadership] Read @crmiller1 on why the Jensen Huang Affair has profound implications for Chinese AI developers. New U.S. restrictions will force them "to scale back their plans to expand their overseas computing next year. Keeping up with Anthropic and OpenAI—whic - X (X)
-3. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
-4. [Corporate Strategy & Leadership] Warren Buffett's Successor, Greg Abel, Has 27% of Berkshire Hathaway's $359 Billion Portfolio Invested in 3 Stocks Yielding at Least 41% Annually - Nasdaq (Nasdaq)
-5. [Corporate Strategy & Leadership] 'I Personally Don't Want to Lose Babe Ruth,' Trump Says of Jensen Huang. NVIDIA Falls 4%. Here's What It Means for a 65-Year-Old With $150,000 in NVIDIA - 24/7 Wall St. (24/7 Wall St.)
+2. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
+3. [Corporate Strategy & Leadership] Warren Buffett: Berkshire Hathaway chairman once gifted family $10,000 each in cash - Fortune (Fortune)
+4. [Corporate Strategy & Leadership] Nvidia CEO Jensen Huang is facing fresh uncertainty after a tough congressional grilling over alleged AI chip smuggling to China and his links to former Megaspeed executive Alice Huang. Prediction market traders now see a 33% chance of his exit by March - X (X)
+5. [Corporate Strategy & Leadership] Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% - Yahoo Finance (Yahoo Finance)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
 #BusinessStrategy #Finance #Leadership #Entrepreneurship #GlobalMarkets

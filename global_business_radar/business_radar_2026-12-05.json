@@ -1,0 +1,409 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 22.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Fortune",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett: Berkshire Hathaway chairman once gifted family $10,000 each in cash - Fortune",
+    "summary": "Warren Buffett: Berkshire Hathaway chairman once gifted family $10,000 each in cash Fortune",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUVidjJnSVRDNkJYb0d0NFA5MHppZ3RRWmxKVWNnZ19DcnhpM0pNS0VnVnN5SnRaYk9XU0NxTWYwUnZaaUE5dW5NWHRIR0xQQkdMVVNCMnhJYzVlVjl2aDlJQVpndlMzSWhCMWtLa0RfbDBYb0NHaW5lTEhkamJyY0plZUs?oc=5",
+    "published_at": "2026-12-05T14:28:00",
+    "score": 17.39,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang is facing fresh uncertainty after a tough congressional grilling over alleged AI chip smuggling to China and his links to former Megaspeed executive Alice Huang. Prediction market traders now see a 33% chance of his exit by March - X",
+    "summary": "Nvidia CEO Jensen Huang is facing fresh uncertainty after a tough congressional grilling over alleged AI chip smuggling to China and his links to former Megaspeed executive Alice Huang. Prediction market traders now see a 33% chance of his exit by March X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iSXMyUkJpNWtnb1R4cHhjbXhQMWpfaFNsU0tBUjcyVjItc2x6MzNLNTM0Nzl5TUhYQm5XU1c2VDE5NkR5VjB2TnpRbmxuR1FlZzczay00QUd1WkJwQkwta2RLVXNkQQ?oc=5",
+    "published_at": "2026-12-05T10:30:00",
+    "score": 17.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% - Yahoo Finance",
+    "summary": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkFvTC1QZjlBQWtucnJGbVR5T1VWdDVUdnB5OHpFMlFmUWVKT1R5b2x3cHA5WVV6Uk9PbVZwUHVyajBBYzUySUdsUjZBWk5XcVdMRUxvZnF0LUl6ZGxGZFlFLWQ2Q3M5ZEJlMHdCV0wzRXF2YV9HYmRsNWhLT2VqTzBhQVVVUGJCS3JQNzRTdTNpcGN3TXBSOEJsWFVNSDkxY2lFRnVjMjdHYklVOVhEdkRCRVNzUENHdTM2VjZvN1hmM0ZFQWpmcmFUNUZuS3dPMnFxeFJ0b1U?oc=5",
+    "published_at": "2026-12-05T12:27:45",
+    "score": 16.69,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time. - Yahoo Finance",
+    "summary": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time. Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNklISEhoaWM1TVEtd3NTM2VxTXNnMVFiVXVWVG11ZnN3akM0U0hFN21paDJkMlV3eVhlTXlxUThxdWdWNjVjMnItQXZVekVBRUNPQmRxZEdOb3I2Y3N6MzZRNzNNZUVjQ2lmZEJoNjg4eWVwWTN3dThiLV9yZWl1T3BqWkxvQWdrT3dBVnBmMUVwQmNGczIyZ1dkakxzRzRIazNn?oc=5",
+    "published_at": "2026-12-05T00:42:00",
+    "score": 16.55,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Apple",
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Elon Musk, Jeff Bezos and Jensen Huang have more company: The number of billionaires topped 3,000 people for the first time this year, with their collective wealth reaching nearly $20 trillion, a Swiss bank reports. https://t.co/WW77OeiXbt - X",
+    "summary": "Elon Musk, Jeff Bezos and Jensen Huang have more company: The number of billionaires topped 3,000 people for the first time this year, with their collective wealth reaching nearly $20 trillion, a Swiss bank reports. https://t.co/WW77OeiXbt X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81VWk2ODdtRFI0RWRTZzhOcFp3ZnJoa1RZOE5LTUtvMnVRaEN6U29OR1haZE83VnhaVHlmVGMxcnNkcG84ZGpudnNKcmZlZGthdzFYM2ZzQmNOamlX?oc=5",
+    "published_at": "2026-12-05T01:00:24",
+    "score": 16.08,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Facebook",
+    "base_bonus": 3.0,
+    "title": "The New York Times. . Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China, contradicting his earlier assurances. Cecilia Kang, our reporter who covers technology and regulatory policy, explains why lawmakers questioned that defense. - Facebook",
+    "summary": "The New York Times. . Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China, contradicting his earlier assurances. Cecilia Kang, our reporter who covers technology and regulatory policy, explains why lawmakers questioned that defense. Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaEFvUUk3bm55b010M1hpbUxPMVVwUlRuR3pzRzVkUzhvMjQxY01HTndKRUV6anFsbU5jZEdiLWZOVUZ6c0x5eUZTWkRoVzB2WkczMXJOejhDalVLOVE4a053OEVVMUxMclJoOUtrUFBTRWlWRG9wc0cxeWVUcnItczFLUjlmRTNTRklKel9wU3pwVWtFOTJjZjFnZ2xGUWVZQW8xY0dEVWhkU3V4LXp4d1RFeWt6TjlrWWR6bGxpdERZUllGQnloS0dHT0tkS3hwMjFJYQ?oc=5",
+    "published_at": "2026-12-04T23:18:41",
+    "score": 15.41,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes",
+    "base_bonus": 3.0,
+    "title": "Nvidia’s Jensen Huang and America’s AI Supply Chain Paradox - Forbes",
+    "summary": "Nvidia’s Jensen Huang and America’s AI Supply Chain Paradox Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1o5ODU4Wm9pU2NabkRhOTNGazQtNnhuNG14eXVJWlBRaG03dU91aVZxRFZxN2x0dmVhVDRQai1BdE9vei1mVmhXUjdmQTFOeGhTWkVHQ0l4TDNBS29DYXkyXzF3RUVSb0ExSHFXVzNGb0NKcXZwaWlyOWZ0SXJWeEJQUkhwaXhtYUkyRGpkMzg0V0JvaWY1VHpKdVNFLXpuSWdMai11ODl0OU5jLXJ3Ui1waw?oc=5",
+    "published_at": "2026-12-04T20:36:40",
+    "score": 15.15,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Nvidia’s Jensen Huang and America’s AI Supply Chain Paradox - Yahoo Finance",
+    "summary": "Nvidia’s Jensen Huang and America’s AI Supply Chain Paradox Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN290bjlmcUpWVmxxYzVIcmo1enlSamVKSFM0MENkT0FVTnZza2dvaXNqaGpQLW5DaDMyYl94QlJPczluZUpCUkQwd1pBdnpDUDZ2alpqMXMtM0FQNlljTTJjeUpabGczeUFtQzNJVGk0UGJQTGk5VlYtOUdYbnE2YU1sNW9kS0FoT0ozSXlDczh4dGRQcDI5cDJR?oc=5",
+    "published_at": "2026-12-04T20:36:40",
+    "score": 15.15,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Too important to replace? Nvidia’s Jensen Huang raises questions about corporate accountability https://t.co/IAusvnLqje - X",
+    "summary": "Too important to replace? Nvidia’s Jensen Huang raises questions about corporate accountability https://t.co/IAusvnLqje X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZbndvQVFrZDMyRmhGWENIVVc1MWJXcFNkZjJyT1p2QWtwbWkzeEtiNTBGbnNFRkhYWlpLQmttVG5SakNiU1dEeUNzWnRBaXd3YXVXYzNQbl9qYk93LUJWaE1OSXM?oc=5",
+    "published_at": "2026-12-05T12:38:17",
+    "score": 14.71,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during his private interview with two House committees. https://t.co/wN4ZLH4sRf - X",
+    "summary": "Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during his private interview with two House committees. https://t.co/wN4ZLH4sRf X",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45dzBCM1Y2aGczOFhDa1locUZCeTlVelZOVzJ5bnM5SG5Ua2tYYzJkZmt1SzRPMW5DVzgzQ3pNNmFWdDdSQ3FPSFpVdnFFUGs3SWFQcGdmZFJLdXc?oc=5",
+    "published_at": "2026-12-05T12:35:03",
+    "score": 14.7,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "WXII",
+    "base_bonus": 3.0,
+    "title": "READ: Transcript of Nvidia CEO Jensen Huang's closed-door interview with congressional lawmakers - WXII",
+    "summary": "READ: Transcript of Nvidia CEO Jensen Huang's closed-door interview with congressional lawmakers WXII",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUF8tM2t4SkpvblliR19TSkdKQWhrNzhGOUU2Ukl3dzdNVTJhb2I4bnVIRUNxZmg0U3VGakhhRUNkTlN3dFdSeGlWUm5STldxdmhfMGxfR2s4aHBhYVZGNU91VmVTd2xYRGNJWHVSMkw1VWZyQXNCaXpHNTZWek5GRE9DM1E3Ym9zRFN2ajU5eVdSOW1SckM3d3hJWURuSmZCRzNJQw?oc=5",
+    "published_at": "2026-12-05T13:46:00",
+    "score": 14.32,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "I’m morally opposed to Jensen Huang and Elon Musk — but I invest in their stocks because I like money. Am I a hypocrite? - Yahoo Finance",
+    "summary": "I’m morally opposed to Jensen Huang and Elon Musk — but I invest in their stocks because I like money. Am I a hypocrite? Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQldwMFQ5RnA5ajVSWktSS2ItWmVBX3VBeEh0VEFFdkNGRTlpOVg4Qk91MjEzSzBNMzZZOWx2YklUZG9aYmJUanN3RmZTZlpnSUFtUmFNNG5uWFl2cFV5TzZ6eTJrX2ZsbXFIemhrc1piUEIxUkdGMlJoZXduekhuM2dGQ2VIWmZBQXFsdE9UX3FqNGw5aFJrTUhhUQ?oc=5",
+    "published_at": "2026-12-05T13:30:00",
+    "score": 14.29,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang tells Sen. Alsobrooks it's \"impossible\" Singapore is 20% of Nvidia's business Alsobrooks: \"And I want to know whether you believe that sales to Singapore is 22% of your revenue. Is that not material information that should be disclosed to your in - X",
+    "summary": "Jensen Huang tells Sen. Alsobrooks it's \"impossible\" Singapore is 20% of Nvidia's business Alsobrooks: \"And I want to know whether you believe that sales to Singapore is 22% of your revenue. Is that not material information that should be disclosed to your in X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SMXMwS3E5NTdRNHJEdjRsQjdWb0VJVkNQVUtrMWxyYW54TmJsdlZtbjhMcXQ4T2VwODlXak9CQUhxNVZ2aHlOZ2lXZTRuTi1NQVNHMU1UeVpLMk1qMmYxa3pNenc?oc=5",
+    "published_at": "2026-12-03T17:41:52",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": ".@SenatorAndyKim (D-NJ) questions Nvidia CEO Jensen Huang on the likelihood of the Chinese government using his company's chips. Huang: \"It is nearly impossible for a chip company to understand the end users several layers down the supply chain.\" - X",
+    "summary": ".@SenatorAndyKim (D-NJ) questions Nvidia CEO Jensen Huang on the likelihood of the Chinese government using his company's chips. Huang: \"It is nearly impossible for a chip company to understand the end users several layers down the supply chain.\" X",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WcHk1c1EtcHJVcG1mcnpIUFJxN2hQT21kby1tWm1VcXI1Z0ppTDVVRFk0MEZYV1F6WW1iTkNYMkxtTEhnWElLNWZuV3NrSlpFbjVXekRmODlaUQ?oc=5",
+    "published_at": "2026-12-03T17:07:50",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "🇨🇳 LATEST: NVIDIA CEO Jensen Huang warns that decoupling from China would \"immediately concede 40, 50, 60% of the world to China.\" - X",
+    "summary": "🇨🇳 LATEST: NVIDIA CEO Jensen Huang warns that decoupling from China would \"immediately concede 40, 50, 60% of the world to China.\" X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORE1ObnZQYm1vSEtyRFRkWTVCY0hRbmhXc2VjVDg4ckxHZVVmS29SbHZ6NmMtUzJJUDJSVHVsQVFES2FWSkVJTVM4b2FFUWhtZWtvOWtvVFJLUTFvTjJIdGs2ZzI?oc=5",
+    "published_at": "2026-12-03T17:59:11",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang is feeling the heat on Capitol Hill. We break down what he's telling lawmakers about China and chips, and why it matters for you. Read more at our link in bio - X",
+    "summary": "Nvidia CEO Jensen Huang is feeling the heat on Capitol Hill. We break down what he's telling lawmakers about China and chips, and why it matters for you. Read more at our link in bio X",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fYU5TbEpOUVRTVVpONGRuZVU3YWloTGNhcmNDRjBuRjdfRHhIdjFMZTRjUzNCQnhjdjA2RGwtNzcyaGpRaVpBeHpUcVNOZ2l6S3ZaeEJVRQ?oc=5",
+    "published_at": "2026-12-05T04:53:04",
+    "score": 13.95,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "NVIDIA CEO Jensen Huang's fingernails appear unusually dark and discolored, sparking discussion on social media. Hey @grok, could this kind of nail discoloration in Jensen Huang be a sign of an underlying health condition or even a serious disease? Wha - X",
+    "summary": "NVIDIA CEO Jensen Huang's fingernails appear unusually dark and discolored, sparking discussion on social media. Hey @grok, could this kind of nail discoloration in Jensen Huang be a sign of an underlying health condition or even a serious disease? Wha X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uMTJWd19UZUZuVGRoTXdRQkVSVkdYTWlNNFJYTUhaeWozR3VZdGpRVHBkanFBbXQtalJTcGt2S2dTbmNkZFM4OTJwSEV4YTJXRkxaVGhnRVNEQ3htRndZaFFFdw?oc=5",
+    "published_at": "2026-12-05T04:43:29",
+    "score": 13.94,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "As Nvidia CEO Jensen Huang testified to lawmakers in Washington this week, the AI chip giant was holding its developer conference exalting the possibility of putting the company's chips in data centers in space. https://t.co/ANAJs2j95w - X",
+    "summary": "As Nvidia CEO Jensen Huang testified to lawmakers in Washington this week, the AI chip giant was holding its developer conference exalting the possibility of putting the company's chips in data centers in space. https://t.co/ANAJs2j95w X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PeU1ZZENVNEFmSGJwbXE4WUFheVVBa3dBdThnd2FlWVctRVZLbFFXZ2NsVmZWN1ByLXZpOUtILVJkaHpmMHgtaU93R0pfRURmTWhZS1Q5X1lpUFlnczhaRw?oc=5",
+    "published_at": "2026-12-05T04:00:12",
+    "score": 13.87,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO https://t.co/fMILLK8uGW - X",
+    "summary": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO https://t.co/fMILLK8uGW X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YQktGd2dqaUVhZlhnbkZfeV9fOFh0YnZxS2owVU1RSzh4U2NVRXFiS0J0dk9WUkI5MldJR1VoY1JBTHF2djJLQXotVzF5UHpsUVV1SGRnb1hkV3A4?oc=5",
+    "published_at": "2026-12-05T03:50:11",
+    "score": 13.85,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Pres. Trump is defending embattled Nvidia CEO Jensen Huang one day after his combative hearing on Capitol Hill. @MaryKBruce has more on the president's response to the hearing as he toured a microchip plant in Arizona. https://t.co/IgJ9Ai5vHT - X",
+    "summary": "Pres. Trump is defending embattled Nvidia CEO Jensen Huang one day after his combative hearing on Capitol Hill. @MaryKBruce has more on the president's response to the hearing as he toured a microchip plant in Arizona. https://t.co/IgJ9Ai5vHT X",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wWjF1amRvaHVnUjlUNDByNV9UaUN1S3VudzJkVDhjYlVQaEdnUC03d3VoQ3VVQmM3MHM0YzNKT08zQVZLVEZQcThRSVd3Y1RMd216eEl4M2VKZWdHSzJib2hJYW1TOGlra0FEZDV3?oc=5",
+    "published_at": "2026-12-05T03:40:08",
+    "score": 13.84,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Elon Musk’s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI’s Revenue Report Hits Chip Stocks - Yahoo Finance",
+    "summary": "Elon Musk’s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI’s Revenue Report Hits Chip Stocks Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFFTRk9rd09vbnY2YnhfZVQ2alRrb3JRaTFEZzJVMzdEa0ctbkRYR2RJTVpGdDN1YV84Wmg5d2lnOU1vWU16WWltME00VHlIZUkxcEFUbTl5MWdKS2tVOUFiVlNNTmNwdDNuYU1fYk5Jd1dOeGpWZl9jWUNCUzNXZ1QzQ2t0bml5c0lFV3ZKcTJraVRoTzkwUFpR?oc=5",
+    "published_at": "2026-12-04T16:55:58",
+    "score": 13.79,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Openai"
+    ]
+  }
+]
