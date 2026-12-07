@@ -1,0 +1,403 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Benzinga",
+    "base_bonus": 3.0,
+    "title": "How 'The Bear Cave' Founder Made $928,000 on Jensen Huang’s Return - NVIDIA (NASDAQ:NVDA) - Benzinga",
+    "summary": "How 'The Bear Cave' Founder Made $928,000 on Jensen Huang’s Return - NVIDIA (NASDAQ:NVDA) Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbWt4c25QMUxlMWUzSTR1Z0VYLS1lSXI0X2Z4RThFWXdSS1BRQk9wZGVkc2ZVV0M2U29mY2d3R2tuYlgwMnQ4NFpGc3EtOGJqZ2FyUzRHTFM5eDg5TVl5Qi1UanpYbVBZYm1ocGx6OEtqMW42WWpsaHhreFB6M0JlZk1HS1cwc2pMMVdHbUVBS3VqeUhEOElZYjZJYTB3c19U?oc=5",
+    "published_at": "2026-12-07T15:45:07",
+    "score": 19.13,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "$NVDA - NYT REVEALS JENSEN HUANG'S $26 BILLION ESTATE-TAX STRATEGY Nvidia CEO Jensen Huang transferred approximately $26B in shares into six LLCs starting in 2025, according to The New York Times. The shares were subsequently placed - X",
+    "summary": "$NVDA - NYT REVEALS JENSEN HUANG'S $26 BILLION ESTATE-TAX STRATEGY Nvidia CEO Jensen Huang transferred approximately $26B in shares into six LLCs starting in 2025, according to The New York Times. The shares were subsequently placed X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtRnlhZ1lWU00wSVFDMFcwWXFLalRCN3RQX0dOYjF2OUt5dVZwcW9qQUUtbTViT08zRmtwaWU0VmdDdXlWaXdiWm40eUtlVGZVeEc2YWM5MjYxLXV0MVE?oc=5",
+    "published_at": "2026-12-07T16:52:59",
+    "score": 17.24,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "CBS News",
+    "base_bonus": 3.0,
+    "title": "Kalshi trader won $927,000 predicting Jensen Huang's return to Nvidia. Now he's betting Huang stays. - CBS News",
+    "summary": "Kalshi trader won $927,000 predicting Jensen Huang's return to Nvidia. Now he's betting Huang stays. CBS News",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xQzNTa2xWRWw5bXZYSG5wVkpUSy1kVDJOek5jRU5xZWc2eDlQRFNxYXJYLTY4RFBxUmdha0NSNzg4YmMwQzRhMk91cjVaMnBvdHVrMzVIV0lPWHk4anpqLVVBS21SdEFNQk5CbDJJdFl6c1lnU285eUxzc3pzZw?oc=5",
+    "published_at": "2026-12-07T19:01:25",
+    "score": 16.95,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "24/7 Wall St.",
+    "base_bonus": 3.0,
+    "title": "Betting Odds Jensen Huang Will Be Out Of Nvidia Hit 47% - 24/7 Wall St.",
+    "summary": "Betting Odds Jensen Huang Will Be Out Of Nvidia Hit 47% 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmExZk8zdnQ0cl9yampfcUlNSGhxQk5kY3I3MnNPZ2J2SDVFOXo2RTV6eFRjLXJmS0FPN0thMlhHNk9NRjJJeDl0elJqTjl6bGZfVU9WLXNOQTJXR1BIbzdZcHBLVkNaNmdNX0VOMHJzaDB2eEJZOC1QbFFPY0RvYzVoZVVyQkhpUl9CNFplTzZiaDJ0SU1zbS1Qc2VKdlU?oc=5",
+    "published_at": "2026-12-07T15:00:00",
+    "score": 16.56,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "South China Morning Post",
+    "base_bonus": 3.0,
+    "title": "Elon Musk’s plans hit as Tesla, SpaceX merger called off over valuation deadlock - South China Morning Post",
+    "summary": "Elon Musk’s plans hit as Tesla, SpaceX merger called off over valuation deadlock South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVVVaa1hVcFFaTkdpTS1zMUwtNWJrQndzX2J1Skp2UF9aWkxaZ2JxU3VjVjgwX203eGRpTmxwRzYxdUY5cVcxS19IcWJxeHdqOV9EQURYM05Ba0ZKeE9Cb3ZlOVdSNTRhOVpTbkxEMzJJd0ZLbGc5Y2VJSDZGRDdabi1WdHU3ZUVLSDhON0tDR09EdjJLZ2daYmVRT3FwMnBkckw1cWJQMnJwdHc2bVBKdFJmbkZHQ3VDTHd1bjBkbGRTdFRNeXfSAcYBQVVfeXFMTS1TRUF2d2lQZWxWdHdnZktlTXhqNkNnbnBacmtLNC1sbGZ3bW9Kb256bjlQZDhXVFNGQjZPa3hhSGpPZGhhTnktTXJHTzQ3d3Bna2NrOXZqbjJSS2NNRWt2N2hMU09kZ256RTJmYzIyeDNLWnI2bDVaZ3VDWldURC1YczhTZjItZ2ZKWjc2WWVqaS1DelBsSDZBdnRDdmNNaGhtVmh1OVlvMEpTR3pSaTQ2SkF0S2s3SXdmMGNXblhwUVZfODd3?oc=5",
+    "published_at": "2026-12-07T15:50:30",
+    "score": 16.14,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes Middle East",
+    "base_bonus": 3.0,
+    "title": "Elon Musk’s Tesla And SpaceX Terminate Merger Talks After Failing To Agree On Valuation - Forbes Middle East",
+    "summary": "Elon Musk’s Tesla And SpaceX Terminate Merger Talks After Failing To Agree On Valuation Forbes Middle East",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNXzZNMGFCR01vSk5DUDk2QXNlLWNaemtOeUJ0MnBDQkRpYUs2MlMtM3ZrYjZodk85R2VmR3daQnVld214bWtGNFVRNkpibzVWajRqTjFYTUpoUVZzQ2tBbmdlWHFFdE5UMjd0NDFibEsyei1OdFc3QTViWC1laDJlcWxYUy1QXzJfYVNXV1ZzRHA0STFVLWFTOWlsTG5GRGdHYWtZMTlEbnVLbFJzTUlyM3AySzN4R01lQmlrZmdLQ1pMWS1odGFDUGs5TWFmWUZueExZbEdnaWZ3b2IxVWxiWFU2SjV5UktCa3hJRG9rOVNYT2F4LWVPajJDNA?oc=5",
+    "published_at": "2026-12-07T13:11:21",
+    "score": 15.88,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Fortune",
+    "base_bonus": 3.0,
+    "title": "Elon Musk’s dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks - Fortune",
+    "summary": "Elon Musk’s dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks Fortune",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZ2diQlF3Y0ZxS2NwdjMyWjJ2el9UWloyZ1V0Q0RKcC01d0tHZ1lHQm1xUG40Qmo0aGJhMWJKVXJuaXhsN2w0eGU4ZW5OX19iVjNtMFNGV2hTUU5hOEhtdTRMbkRrdkRUb2RZOFExU3JxbjZLaWVDZVdqSzJLa2NmRU8wU2Q5QzBWZTMydk53a0RsMmlaTXFVV083VmhlX2c0aXRYNG9ISFI4Q2dvTEFPbVpvYzNVYlduNDlrZXFxVlRXZm8xRXVLeExmb0xLdHdQVUNUNUFRcWVFWHV4dEIwZVgyYkhER2VJYXNTLUlEaERtUFE?oc=5",
+    "published_at": "2026-12-07T17:39:00",
+    "score": 15.81,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes",
+    "base_bonus": 3.0,
+    "title": "Elon Musk Loses Over $20 Billion As Tesla-SpaceX Merger Talks Crumble - Forbes",
+    "summary": "Elon Musk Loses Over $20 Billion As Tesla-SpaceX Merger Talks Crumble Forbes",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3FNcmcyTkR1WlJ5QVF0akVHbWl2MndsTDVRNzJET2ZCM3hWUkIzMEhmTzA3aVdZbWhZaUVabkN6em5wSTY0OWJrMVlXeGMtdW45NnVnamNLNmFzNFU4Zjg0dldEeXRSbWhHMC00b0EtRXBhOFNTRlhwX1lZY3QyWXdVSEVoN0JjSmlLQmkyWUxPc2dzTm5aMlNTODd2eElOcF9OaWdvZWhKdGstV3k0M2lJVnExRHNmR2N2LUh3?oc=5",
+    "published_at": "2026-12-07T15:27:00",
+    "score": 15.6,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes",
+    "base_bonus": 3.0,
+    "title": "Elon Musk Loses Nearly $20 Billion As Tesla-SpaceX Merger Talks Crumble - Forbes",
+    "summary": "Elon Musk Loses Nearly $20 Billion As Tesla-SpaceX Merger Talks Crumble Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSkcxaEFiOFBHQ281UnU3MkxTZnAyU2RxRkt1aHJfQjJwNEFCYzRDV2tJcTk1WS1RLTBEUnB5OFZ0QTBLMjlyZGFNN0xnNlkzQmRLOTVDUk9PS3lkOGk3ZVB4V1Y1TElTT0M3MmFNeEpvLXNfNFNLcS1mUlozZnk4QU5vMjdmVmttUXJCa2l3Y09DTkNJV1FEaVRCc29qeGx1RWc1Z043d19RXzhwOEYzQkVFdGZlaUhhUGZGeHlZdF8?oc=5",
+    "published_at": "2026-12-07T14:59:04",
+    "score": 15.56,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Plataforma Media",
+    "base_bonus": 3.0,
+    "title": "Elon Musk’s $3.4 Trillion Merger Plan Collapses as Tesla and SpaceX End Talks - Plataforma Media",
+    "summary": "Elon Musk’s $3.4 Trillion Merger Plan Collapses as Tesla and SpaceX End Talks Plataforma Media",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSWJjU21WbkJsVXNHYkQ4MjZxaTZEZmVpRVVrREJudkVsNkdTSXY1OWxGOXpucjBEWXo4LUZycHVRbHh0RzBhQmF1RUpZcEhvMnV5a0djYmVmLThTQU5UTF9xRjkxTFdqMy1sMERuMnEwQnFfY2lodFRsSTduMDRwdGR3TFMtVkpPZlBHc0tKR1ctbklLZWhCb0t5cGJibnlaRFdDOVNSRk01a1JLd3lmWklCRklPWjRpM0R3akRIV3p1RzVjVmNPLVZqLUZRY2tvcWRV?oc=5",
+    "published_at": "2026-12-07T13:35:01",
+    "score": 15.42,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia board sued over Jensen Huang's reinstatement amid probe into affair with suspected China spy Read: https://t.co/oOEL1QdELT 📲 For News on the go, download the HT app: https://t.co/HnoSSIo1qw - X",
+    "summary": "Nvidia board sued over Jensen Huang's reinstatement amid probe into affair with suspected China spy Read: https://t.co/oOEL1QdELT 📲 For News on the go, download the HT app: https://t.co/HnoSSIo1qw X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XMVAxQ3JPeXRReG1nODhReEhnZGFvNktBaWVKaDAzWnRZTmxxN3hlQklLYmJCbGdGYjVybEFmWHJBaV82R1d6V185aDZ2MWxUZEhyX005dmJXd3RxcUE?oc=5",
+    "published_at": "2026-12-07T18:25:11",
+    "score": 14.89,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JUST IN: Nvidia $NVDA board sued for reinstating Jensen Huang as CEO. - X",
+    "summary": "JUST IN: Nvidia $NVDA board sued for reinstating Jensen Huang as CEO. X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41TXhadUxKbnRjRWVobG5SbkFWcWEwaExfZ3NxYU1ZZkZJUUx5aDJTLVdZY2dCS21vMjFlMUxSTnhUV3BvRm00RlFZa285cUFPUHZwaUM3RW42LWpxWDB4OUZ3?oc=5",
+    "published_at": "2026-12-07T18:19:26",
+    "score": 14.88,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "“Jensen Huang’s Tax Dodges Have Grown Along With His Wealth Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.” @nytimes @JesseDrucker https://t.co/FShDSMZRZO - X",
+    "summary": "“Jensen Huang’s Tax Dodges Have Grown Along With His Wealth Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.” @nytimes @JesseDrucker https://t.co/FShDSMZRZO X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyWUw4OHZlV2tta2s0RHo1cFlsZHFzUmFIcDBRREtZUExvWTV1TkloTXl0MjYzaVBNaDQxX2VoamN4d0h5amlfYTJDdGZVS3pVWVoyU1F5ZWhqcWNUNC0yWnpR?oc=5",
+    "published_at": "2026-12-07T16:31:40",
+    "score": 14.71,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "NVIDIA’s Jensen Huang on the virtue of open AI models. “There were movements around the world that interpreted closed models as being more safe and open as being unsafe.” “It’s exactly the opposite.” Open models are foundational to entire industries that - X",
+    "summary": "NVIDIA’s Jensen Huang on the virtue of open AI models. “There were movements around the world that interpreted closed models as being more safe and open as being unsafe.” “It’s exactly the opposite.” Open models are foundational to entire industries that X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oOHZCRzJ4VDBOWXRhNDQ1QVZESURzQXFBS083aGY4R1daekJaRHQtY0hDSmZzZ09RSmpscWlHTUwwU2xYOGM1WHYzS2hKdGhmMzBoZGJUNEdqNm5CUkQxT2k4dw?oc=5",
+    "published_at": "2026-12-07T15:52:48",
+    "score": 14.64,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "FULL REPORT: Lawmakers grilled Nvidia CEO Jensen Huang this past week about his relationship with a suspected Chinese intelligence asset. Sen. Chris Van Hollen, Sen. Tom Cotton and Rep. Ro Khanna discuss their concerns. - X",
+    "summary": "FULL REPORT: Lawmakers grilled Nvidia CEO Jensen Huang this past week about his relationship with a suspected Chinese intelligence asset. Sen. Chris Van Hollen, Sen. Tom Cotton and Rep. Ro Khanna discuss their concerns. X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtbm16TF9XWTNHbl93OFgteFZ0OThLeXdsTWVoZVJKNVNZdmtMdXBCYXFlYXRxbzU2SDlTQlhTMjdzT1dBS2k1VExlWmZtbzB4a1VLSG1acFNKbU9FU1JV?oc=5",
+    "published_at": "2026-12-07T14:38:09",
+    "score": 14.52,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang's grilling in Congress this week previews what Democrats hope will be a new era for federal artificial intelligence regulation as the party retakes Congress next year. https://t.co/X6nSJEetPv - X",
+    "summary": "Nvidia CEO Jensen Huang's grilling in Congress this week previews what Democrats hope will be a new era for federal artificial intelligence regulation as the party retakes Congress next year. https://t.co/X6nSJEetPv X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2ZTBreXBtcU1QbVJLajRPM09KXzQ5ZnNDVEZqbFdlRjI3SVlGcGFIcFlYa1NHcDl6eEMwYmJBdUo5aHlwUl9Id29xT0xIbnRYOGg5ekdWMFRaUUtaUHJrRUZxdXNzQQ?oc=5",
+    "published_at": "2026-12-07T14:31:26",
+    "score": 14.51,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang told senators it was \"nearly impossible\" to track who ultimately uses its chips, then later said, \"I believe we are aware of our customers' customers' customers.\" The contradiction comes as the Justice Department, the SEC and several - X",
+    "summary": "Nvidia CEO Jensen Huang told senators it was \"nearly impossible\" to track who ultimately uses its chips, then later said, \"I believe we are aware of our customers' customers' customers.\" The contradiction comes as the Justice Department, the SEC and several X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vQTh5SzV2QW5LbmlfVXoxaEpvdTVNV3NmaUlTQU1mcTZ2UUpmbVdESElzUXJSYkVBazBtQ2xYbVgzZmEwdjVXRElGRXNHdE9iUWR2UTAyNWlIQzNQNXBYQVhaRzE4UQ?oc=5",
+    "published_at": "2026-12-07T14:00:24",
+    "score": 14.46,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement \"did the dirty work by spreading rumors\" (@esrtweet) (Visit Techmeme dot com for the link and full context!) - X",
+    "summary": "Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement \"did the dirty work by spreading rumors\" (@esrtweet) (Visit Techmeme dot com for the link and full context!) X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4WEhlYjJvMFlfLS1BaEQtbHl2SXB6R0twYkY4MndyTmwxYS1mZmVFR3JTZWI3ZUJPZDkyM0hXUjRqM0RlQkFjV3dvcmZfbGdFbWVQd3AwMERwR01wMmc?oc=5",
+    "published_at": "2026-12-07T13:50:42",
+    "score": 14.44,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Quartz",
+    "base_bonus": 3.0,
+    "title": "Nvidia board sued for reinstating Jensen Huang before its probe concluded - Quartz",
+    "summary": "Nvidia board sued for reinstating Jensen Huang before its probe concluded Quartz",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Pci16WG5WUWRwN3l0S01OenBfR0M1aEpTQ1ZOc3NoeXZjd3JwQmxSbTZKWXh5VFN1UWtwcVlWX0tIeGFGekM2OVY3SzV4MzZNeG1IdmEtVFk5TlBnU01FZGRsSEZxQWg4S3F5cjE4ZTd6ZTJLMHFlUlZMXy0?oc=5",
+    "published_at": "2026-12-07T18:16:12",
+    "score": 14.37,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "The Jensen Huang saga is going classified. The embattled Nvidia CEO is due to sit before the House Intelligence Committee on Thursday. @BenBrodyDC has more on what's ahead: https://t.co/nWOWV4Uhaj - X",
+    "summary": "The Jensen Huang saga is going classified. The embattled Nvidia CEO is due to sit before the House Intelligence Committee on Thursday. @BenBrodyDC has more on what's ahead: https://t.co/nWOWV4Uhaj X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fTHdYbThTMFhxNWZGZFVIVjJNUThUUXRtQjhSempveEFmUnh4QTJScUMyLUtva2FLV2xCT01fXzUyNUF5NlFzVTNvRUlJQVhVU0MzM3pMYjVIYlB5ZHdiVzF4SEE?oc=5",
+    "published_at": "2026-12-07T13:00:02",
+    "score": 14.36,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
+    "summary": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOGd6Y0ViSWlzcnZaekdCTDdIMnM3RGw2ODI5NDduZjZrYWZWOGdWWkp2M2VycDZmTmxmZlVrVWg5QW43V3Nxa05udU9OMms1c2xWX3BzTUNkbEdBSlpFc0VpZWNCM05ZTk53ZjBMS2dBTWFhR1JYYlh4OTZ2ZEs2aXd2RktZaEVKWFRydkNUNDAzQzExcUctTWs5cXBEcEVxeTJXRmk2MzJoNlhoNnBvenlRTjRkbVlUOTljeEota1M3UjNsZFQ2aWg0YllqVVZRNU9FM3F2ZGtIR0tLekxobzBvNU5zcEphbEJTZTE4M0F3dw?oc=5",
+    "published_at": "2026-12-07T17:56:47",
+    "score": 14.34,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]
