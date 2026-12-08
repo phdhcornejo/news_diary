@@ -1,0 +1,415 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Tom's Hardware",
+    "base_bonus": 3.0,
+    "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims — Eric Raymond says local AI is OpenAI and Anthropic’s ‘worst nightmare’ - Tom's Hardware",
+    "summary": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims — Eric Raymond says local AI is OpenAI and Anthropic’s ‘worst nightmare’ Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQbWpBUHZ0NWtoanE4UEtXbU9WWUtwbERPMVVZeVhLQTB0SEhjS2JXOUJQMWdMRTRWWjFNeUdqWF9HZHFyeHBBZDBDVnk4RllYNzVjWmc1UmV3NDAyUjNWYmMwS2VtQzNWSm1CMlVSTmtFUWVOUGJVeGFhc05KTGRfSVg0M1dieXBGWkRhUVp4c25pWlBOSW1MTmZxaTVLLVJTeldXcHFHbVpTa0FjbXdFWVNnUXlqVnRjSm8zMEtyVS1FOGxUQnRLWkhpaTQzUTVtU2J2eTVHeW9nZVZhMi0wMDdnZHZERy1pc19jZDk2c1Z1THp3MjYwNmtaOHdFanNBNkJKUEtkMV9iZEI3bFRjT2ZwSzFJWTlMUHFBXzN1Sm9DeE1COWtqWVFvN20xd0RMSTRGaHZWODRYRzlUeEdubG1DVkdKd0p2ZzRDVjZqWEZvTkdVVzZSX0pNMnJQUlBYbkJRcTdlQQ?oc=5",
+    "published_at": "2026-12-08T17:00:07",
+    "score": 21.36,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JUST IN: 13% chance Sam Altman holds 'super-voting' OpenAI shares at IPO - X",
+    "summary": "JUST IN: 13% chance Sam Altman holds 'super-voting' OpenAI shares at IPO X",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QODBWZDdybHFBeEU5X0Y1dlRYdEYwa2xEY01ReHJPWVc2UW5KNURpSUc5YnJHX3BjUExtZlFoNnkxRllmdE9pMEJraXlvTDc4dWsyZmlmWG5Ka3M?oc=5",
+    "published_at": "2026-12-08T11:16:51",
+    "score": 19.8,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Crypto Briefing",
+    "base_bonus": 3.0,
+    "title": "Sequoia’s Alfred Lin backs Jensen Huang’s return to Nvidia - Crypto Briefing",
+    "summary": "Sequoia’s Alfred Lin backs Jensen Huang’s return to Nvidia Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRG5mUlVuUUZSNFU4ZFltR2pqYkFsOV9NUTRQOUl6aTAwenpsV2pocFByQmZVeURWVFpJbHA1YzZUaFVZTzJvWFU2UlpGUG9udEJlZDNhcWRmOGtoSnFXNHV6V0lCbHdNUl9iR3F2RzRkMTJ0M1MwbFJJNy1ncDdSc256ZlF6Zw?oc=5",
+    "published_at": "2026-12-08T15:07:06",
+    "score": 17.68,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia",
+      "Sequoia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Benzinga",
+    "base_bonus": 3.0,
+    "title": "Ted Cruz Compares Jensen Huang’s leadership to Elon Musk, Slams Politicians ‘Beating Up’ on Nvidia CEO, W - Benzinga",
+    "summary": "Ted Cruz Compares Jensen Huang’s leadership to Elon Musk, Slams Politicians ‘Beating Up’ on Nvidia CEO, W Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObjFZQ1B3V3RUQVlVa2k0SU9aZkMzckxuZnBVSVJlYmlZblhwRUpjWUJNZTBLUGZNVDVrRDIwNExsd3pIYnVyaGVmbkFVYnE2SHBkYURKU3V0V012a1pwY21wcHFHeWhLLTlhT0d1bllyaGVrZ2FSczhEQS0tQWpQbl9raE11Z0JJNTdTSjk0QVctWTk4el9RYW9KTTdzSS1YZFBvTXU5aDRaMUxKbWF5WkF1UkpVRXp6YmQ2cHlnQVNyc0trV2F6N0lOVjVTcjE5TWcyZUtCT2pid2hjUFNDMkFITm9qc0pNbVhBUkdMM0w5aFVFaGQ3TzlNVE5lWm8wUzNwLTRMWlByaC0weTRjUnNjRE9mcm5Q?oc=5",
+    "published_at": "2026-12-08T08:04:58",
+    "score": 16.99,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang has already left his role as #Nvidia boss once. Will he do so again? By December 31, 2026 - 18% chance By December 31, 2027 - 53% chance Trade here 👉 https://t.co/F38drKOgK0 #PredictionMarkets - X",
+    "summary": "Jensen Huang has already left his role as #Nvidia boss once. Will he do so again? By December 31, 2026 - 18% chance By December 31, 2027 - 53% chance Trade here 👉 https://t.co/F38drKOgK0 #PredictionMarkets X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tNTlPRnFLeVVlTGJ6RXNmU19wUVpreHdTaEdaeVhWZDFnYTBZZVVLOVdlSkxhRGV4SFl2dW90c1MzVkFEWEEwWGpSTm8zWDZPUFBqaDFOWG9ROGd2QlE?oc=5",
+    "published_at": "2026-12-08T13:06:17",
+    "score": 16.98,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "LATEST: 🔐 OpenAI CEO Sam Altman says he expects AI models \"to find serious flaws in current cryptographic systems,\" but tells a16z \"I don't know of an impending immediate crisis.\" He adds that the shift will be \"a hard move,\" but that \"doing it starting now wit - X",
+    "summary": "LATEST: 🔐 OpenAI CEO Sam Altman says he expects AI models \"to find serious flaws in current cryptographic systems,\" but tells a16z \"I don't know of an impending immediate crisis.\" He adds that the shift will be \"a hard move,\" but that \"doing it starting now wit X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CQ2RiRVc4ME9haWNNakRwSWU4d3Y3Z3pVLWNfZVI0SGNnTVpacEZDZWNVVkhDaVNiOHpTRGY0S2pNckhkbmZRWGZ0Yk1Vd3Zzd3doNzZkbkZzdUluSWFhSTdKRWc?oc=5",
+    "published_at": "2026-12-08T06:43:02",
+    "score": 16.86,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "A16Z",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Nasdaq",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Nasdaq",
+    "summary": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEozakswMGt0dWFoUFFYQXM1QmN2LXVySXZjUHA4OEdGX2hGRGlWU1Y5SjBTVzNjVnZIbkQyaE92QUptVjYydHVLMXdENXJkZG1fV2FHQ3QwQm9CZFVWS3A2WkR2d1lPZ0U1MHJGcC00VDJobjRwdktwTWNXb0N1VnplWlZhejY3Qzdnb204RG45ZmVTZDk5Q3Btc21HSlZhbGdLUFUyMG50dlhPMUtDQ093Q2xPb3BJQlR4cA?oc=5",
+    "published_at": "2026-12-08T15:55:00",
+    "score": 16.75,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Senator Ted Cruz says Jensen Huang is a transformational CEO like Elon Musk, and that everyone attacking him is putting America at risk, because taking him out at Nvidia makes it more likely that China wins the AI race \"We are in a race for AI, and Nvidia is p - X",
+    "summary": "Senator Ted Cruz says Jensen Huang is a transformational CEO like Elon Musk, and that everyone attacking him is putting America at risk, because taking him out at Nvidia makes it more likely that China wins the AI race \"We are in a race for AI, and Nvidia is p X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YYzVHR0FsQ3JlTEE2QUdZcWhrQXR1ZFA5Z05vcUhwRTVJS3ZwZHB4NEd1bEhGTF9nWXY1QVlPRS1ISV9GNjNWLTV1TTBsWnF4QWR5X2lwb0Z4aFMtRGhlMHpraVI?oc=5",
+    "published_at": "2026-12-07T21:21:01",
+    "score": 16.45,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Fortune",
+    "base_bonus": 3.0,
+    "title": "Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect - Fortune",
+    "summary": "Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect Fortune",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbng2MjNOZ3pHUUtkUXJpNzlBOXZ3NV80NFRHYzlqOHduMmlnelprUEhwcEliTmVHenZmcmZsQmlDT2NVcWRpOXlyYjBVcmRrR2dDVXUxN0pSTzloWHcyRlFOdlRFUFRrVXZXMXI4b3REbWE2UWxKRXRuRjM4RmJnUURXdmVoa0pOVHF0T1pOUGk?oc=5",
+    "published_at": "2026-12-08T11:46:00",
+    "score": 16.35,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "CNBC",
+    "base_bonus": 3.0,
+    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
+    "summary": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang CNBC",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
+    "published_at": "2026-12-08T11:00:01",
+    "score": 16.28,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang’s fortune dropped $7.7 billion as Nvidia shares fell further, pushing the CEO to 17th place among the world’s richest people amid mounting scrutiny over his personal relationships and the chipmaker’s corporate controls. #Forbes For more detail - X",
+    "summary": "Jensen Huang’s fortune dropped $7.7 billion as Nvidia shares fell further, pushing the CEO to 17th place among the world’s richest people amid mounting scrutiny over his personal relationships and the chipmaker’s corporate controls. #Forbes For more detail X",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FalRGQ2hnOGVzUXQ1OEUtUVdVelRCa3JBSC13OVU1amdSaGM1aHI4dTZzckFSSzBTMUVTYlUtRndQZFpmQWR6UVMtWjJyYW0wSHUyc3ZackFmeFF0a0lRZUc3d09qbHRLZmJKQThB?oc=5",
+    "published_at": "2026-12-07T23:03:18",
+    "score": 15.61,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "The latest on Jensen Huang and $NVDA: - CBS News reports Nvidia made a confidential promise to China's regulator in 2020 not to move key technology from Israeli firm Mellanox to the U.S., in exchange for approval of its $6.9B purchase. A House committe - X",
+    "summary": "The latest on Jensen Huang and $NVDA: - CBS News reports Nvidia made a confidential promise to China's regulator in 2020 not to move key technology from Israeli firm Mellanox to the U.S., in exchange for approval of its $6.9B purchase. A House committe X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GS0xxeEF5dVY3eE5VNUNhYkZpM0ota3hJWURYdTluaWRKOElfM25NaS11Wmp2RVRCa3NUUHRXZDlHSjRRbkdCRl9GMzR6MFNfcHRFN3JOck94UlFrVWNNZ3RVZw?oc=5",
+    "published_at": "2026-12-07T20:04:19",
+    "score": 15.32,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "$NVDA - NYT REVEALS JENSEN HUANG'S $26 BILLION ESTATE-TAX STRATEGY Nvidia CEO Jensen Huang transferred approximately $26B in shares into six LLCs starting in 2025, according to The New York Times. The shares were subsequently placed - X",
+    "summary": "$NVDA - NYT REVEALS JENSEN HUANG'S $26 BILLION ESTATE-TAX STRATEGY Nvidia CEO Jensen Huang transferred approximately $26B in shares into six LLCs starting in 2025, according to The New York Times. The shares were subsequently placed X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtRnlhZ1lWU00wSVFDMFcwWXFLalRCN3RQX0dOYjF2OUt5dVZwcW9qQUUtbTViT08zRmtwaWU0VmdDdXlWaXdiWm40eUtlVGZVeEc2YWM5MjYxLXV0MVE?oc=5",
+    "published_at": "2026-12-07T16:52:59",
+    "score": 15.01,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jim Cramer on Tuesday unloaded on Jensen Huang over how the Nvidia CEO conducted himself during last week’s Senate testimony. See the full moment. ⬇️ https://t.co/EJIrg7zo5G - X",
+    "summary": "Jim Cramer on Tuesday unloaded on Jensen Huang over how the Nvidia CEO conducted himself during last week’s Senate testimony. See the full moment. ⬇️ https://t.co/EJIrg7zo5G X",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XbzBzTGRleXV1V1llVzFmaF9ITjhUalo5YWRFLXlxZ1RBSDhBTE9fYnFiUng4UzM1QnZ4UVRtZ21NYjhON3drRElZTFUwbzk5VV9YbE13bGg?oc=5",
+    "published_at": "2026-12-08T17:06:46",
+    "score": 14.87,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang is a longtime Perplexity user for his own research. Now @NVIDIA teams use Computer to build pricing dashboards, prep executive keynotes, and pull cited briefings. \"It makes no sense to me that there's a CEO in the world who's not using Perpl - X",
+    "summary": "Jensen Huang is a longtime Perplexity user for his own research. Now @NVIDIA teams use Computer to build pricing dashboards, prep executive keynotes, and pull cited briefings. \"It makes no sense to me that there's a CEO in the world who's not using Perpl X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jNmx3WjZXY3FMVVExM0Y1cGpkeHd4cm1yaXRmUEZrNGdsUmtsSWxIa18tSzRXemlTRDJsZTRQNUMyeDduZUZsTWN3eFRjM1BYVG95dFdQTmE2bUVKOEd2dF9vZzc?oc=5",
+    "published_at": "2026-12-08T16:16:11",
+    "score": 14.79,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Loses Another $7 Billion As Nvidia Drop Worsens - Forbes",
+    "summary": "Jensen Huang Loses Another $7 Billion As Nvidia Drop Worsens Forbes",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT3BLTzI2TUJmMnpMSllFNDdTb2hwWkhhYTVSNEQwUzdVM0xRUU5lYmZuRUdZLXdMa0JNemloYkdmRk1CMWloX3k0MWlTWFgxSHdSX0JTZ0l3cWZqTzh0T09RNGVtSzNMM2EzVEdiNC1HQWp0b2VfVFhRckpLUlFXal82N09ybjZfellzZmF3Z01CcV9CODE4el90VzZud3Z3ZjVUblZyYTVHYnoyNEIzV0ZvOVRoTlNMb2o4MUFzZW8yc0VLeTYycWtUZjFyNUpNT0xGaUlyUVV2dEZ2eFZ1UkVB?oc=5",
+    "published_at": "2026-12-07T19:45:52",
+    "score": 14.79,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "CNBC's Jim Cramer didn't hold back on Tuesday when discussing Nvidia CEO Jensen Huang's Senate testimony: \"Why did you do this, Jensen? Why didn't you listen to people?\" - X",
+    "summary": "CNBC's Jim Cramer didn't hold back on Tuesday when discussing Nvidia CEO Jensen Huang's Senate testimony: \"Why did you do this, Jensen? Why didn't you listen to people?\" X",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42WHZGR0h3UWNWRUZpY1A3MDJnSUZZN25TREJJQU9BV1lWX3BVUFVraVdFVDgwYUZFUjMzSWgxUk9YcmtFYjUxUEJrVzF4SG4wVXV6cGdIZTU?oc=5",
+    "published_at": "2026-12-08T14:56:05",
+    "score": 14.66,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia’s top lawyer seemed to contradict Jensen Huang. Not good. - X",
+    "summary": "Nvidia’s top lawyer seemed to contradict Jensen Huang. Not good. X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pUE0zMVFZN1NvNjBOTVNZa2VERXZrUlhoR0pIRUVWQm5jYk9raFNGWHlnTV9hRjM4NVdwcUhlLU1LMTJhUHpaVFJVQmZ2UFoyUXROczVzWG1sRTFG?oc=5",
+    "published_at": "2026-12-08T12:55:42",
+    "score": 14.46,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "TIKR.com",
+    "base_bonus": 3.0,
+    "title": "Jamie Dimon Compares AI Labs’ Cyber Defense to a “Fire Extinguisher From the Arsonists.” JPMorgan Faces the Bill - TIKR.com",
+    "summary": "Jamie Dimon Compares AI Labs’ Cyber Defense to a “Fire Extinguisher From the Arsonists.” JPMorgan Faces the Bill TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ1d0LTZYOGY3ZlVicTBsYVFPNTJoek90VzR6QXNPREtuQ3BxUmJsN0lmelJkaWhmaTFoSVAtYldhRGZXUm9oSWkwdURLWmpZa3NsSVFxU29Sak4tVWwzV3lCT0xpYTdiNjBZU3BxYm9ZbVZnVXhKQXd0cGlwMFl5b29LVG1ZaGZaREtSZEpWMDFVUDFDRjVUd19mSkFRc1hBMjViZ0kyWjBLSVZjZnNYQnZPNXZwVHZJVG9YTEJ5X2JQRnVoMDFBSVl5bUM0YnpC?oc=5",
+    "published_at": "2026-12-08T12:45:20",
+    "score": 14.45,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Guardian",
+    "base_bonus": 3.0,
+    "title": "Nvidia investor sues board for damages caused by rehiring Jensen Huang - The Guardian",
+    "summary": "Nvidia investor sues board for damages caused by rehiring Jensen Huang The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5",
+    "published_at": "2026-12-08T17:05:00",
+    "score": 14.37,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Crypto Briefing",
+    "base_bonus": 3.0,
+    "title": "Report links 19 of 23 senators who questioned Jensen Huang to Anthropic money - Crypto Briefing",
+    "summary": "Report links 19 of 23 senators who questioned Jensen Huang to Anthropic money Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb0k5WlNvbUJBMHh5aDFwNEVaRGh4MGV4SnE1cjFGU2ZvV3dxRXRKLVdTODliLWdTUVlQbkRkdVQ4RVVxYVFSUUVna3FFSzdBTmVST0Izb0hhQlZNem9ET0xSVDBrNF9Hdk05V2RhdjVtbmgyQ004THFNOHhYQ2tkVVZqbGhYT1E?oc=5",
+    "published_at": "2026-12-08T15:20:37",
+    "score": 14.2,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang"
+    ]
+  }
+]

@@ -1,11 +1,11 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-07)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-08)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
 1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
-2. [Entrepreneurship & Venture] How 'The Bear Cave' Founder Made $928,000 on Jensen Huang’s Return - NVIDIA (NASDAQ:NVDA) - Benzinga (Benzinga)
-3. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
-4. [Corporate Strategy & Leadership] $NVDA - NYT REVEALS JENSEN HUANG'S $26 BILLION ESTATE-TAX STRATEGY Nvidia CEO Jensen Huang transferred approximately $26B in shares into six LLCs starting in 2025, according to The New York Times. The shares were subsequently placed - X (X)
-5. [Corporate Strategy & Leadership] Kalshi trader won $927,000 predicting Jensen Huang's return to Nvidia. Now he's betting Huang stays. - CBS News (CBS News)
+2. [Corporate Strategy & Leadership] Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims — Eric Raymond says local AI is OpenAI and Anthropic’s ‘worst nightmare’ - Tom's Hardware (Tom's Hardware)
+3. [Finance & Capital Markets] JUST IN: 13% chance Sam Altman holds 'super-voting' OpenAI shares at IPO - X (X)
+4. [Corporate Strategy & Leadership] Sequoia’s Alfred Lin backs Jensen Huang’s return to Nvidia - Crypto Briefing (Crypto Briefing)
+5. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
 #BusinessStrategy #Finance #Leadership #Entrepreneurship #GlobalMarkets
