@@ -1,11 +1,11 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-08)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-09)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
 1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
-2. [Corporate Strategy & Leadership] Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims — Eric Raymond says local AI is OpenAI and Anthropic’s ‘worst nightmare’ - Tom's Hardware (Tom's Hardware)
-3. [Finance & Capital Markets] JUST IN: 13% chance Sam Altman holds 'super-voting' OpenAI shares at IPO - X (X)
-4. [Corporate Strategy & Leadership] Sequoia’s Alfred Lin backs Jensen Huang’s return to Nvidia - Crypto Briefing (Crypto Briefing)
-5. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
+2. [Corporate Strategy & Leadership] CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A - Benzinga (Benzinga)
+3. [Finance & Capital Markets] AI Drama — Anthropic IPO and Jensen Huang’s NVIDIA Saga - Fair Observer (Fair Observer)
+4. [Corporate Strategy & Leadership] Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding. - Yahoo Finance (Yahoo Finance)
+5. [Corporate Strategy & Leadership] Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic - TIKR.com (TIKR.com)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
 #BusinessStrategy #Finance #Leadership #Entrepreneurship #GlobalMarkets

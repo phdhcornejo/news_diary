@@ -1,0 +1,421 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Benzinga",
+    "base_bonus": 3.0,
+    "title": "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A - Benzinga",
+    "summary": "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOMm0tUGhjZjFwY3BTZXMyX25IdGFDbXVwZHc1cno5R0JodTQ2RzlSMlpwT0pUc0JkS0NKMy1pMzBTcmxYbzJFYV9aalh6eHlEN1ZVcFYzR1RTaXFnZ2xZRnpFVUlOYWhtdjRCazF3a2thWDNxdG9PVUFJWHRibllic21LQW9tM003ajBtVkZWaHVZX1BseUM0cGZzc3BvRmZ5Y2Z3TUJCdEdDQ2xpelZLSGY5ODVHYWNaUXY0c213d29YYkd0TGlUc3V6Ri12ZVQ4MkZkcnk3Ml8wUjl5eGpZNzRHV1ZDdmRPWnRZcnE0dk8zYjhETGxPaW4wMVNhSzhsM2lQMkRPOS1SNU84VWVZZGV3YW9BNDJMeXVvc0hB?oc=5",
+    "published_at": "2026-12-09T07:36:34",
+    "score": 21.22,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Elon Musk",
+      "Google",
+      "META",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Fair Observer",
+    "base_bonus": 3.0,
+    "title": "AI Drama — Anthropic IPO and Jensen Huang’s NVIDIA Saga - Fair Observer",
+    "summary": "AI Drama — Anthropic IPO and Jensen Huang’s NVIDIA Saga Fair Observer",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjNkaGxaMWJydmdKVlNKTEFYcWdmTHZnMzhnamhacENNeEZXSm1lRXpTeXBiSlFkNS0yWUdFOERvSTNTNDhTTkNwM1ZNNkgzaktYOVZ2OWxCQWtQYVV4X002U3lReVZnQm5lcGtfNzh4T2x5bWFERjE3NTNoMEdGMzdGbXlmYl9zNURWNFcxeUtIUHdfaFcwdDdpRQ?oc=5",
+    "published_at": "2026-12-09T13:51:16",
+    "score": 20.83,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding. - Yahoo Finance",
+    "summary": "Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding. Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUxkZG02WWlra2hobThHcFR1NEJpOU9DYzZ0SjBFTWJkYzhkaDBHTkU1RkVsWi1PQVNOQmlwVkExNm5FZnU2ZmpNVFo2UTBhSFpabldERlFKeFpGNktFZlBPVHhQejBzYURXU1BGZHd5MUNFOVUxbzQwUllvNnUtemRGbU4wUlhhcTJFaGRQSHRRcFhuOU1fZFA0V2gtcUtoRFJvV1UwVEM?oc=5",
+    "published_at": "2026-12-09T10:05:02",
+    "score": 19.46,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Alphabet",
+      "Berkshire Hathaway",
+      "Google",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "TIKR.com",
+    "base_bonus": 3.0,
+    "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic - TIKR.com",
+    "summary": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFFRQXNwa0lTYlN0YzFoWFZBaEN1UVlsSS11eDFOMm5KVkRJQUY0UWx2enVJcmJvNEdSMk9hN2c3UFlGZEVhR0ZIRm4zOGNMY1lHRVBXTUx0X0Jqdm01Skx4VDRyMXRwYUd2QzRUNEQ5bVZ2cnhXN1BhNi1QX2dFR1UxWEFwR2pYUUlFVXJpTUQwMEtuUnpPZ1A3S2RIWUhoU1VCd21LQXFURE5Yb0pWZWlTaUJCVHh2emUyRnJlZw?oc=5",
+    "published_at": "2026-12-08T23:03:16",
+    "score": 18.89,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Microsoft",
+      "Openai",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JPMorgan’s Jamie Dimon and Goldman Sachs’ David Solomon are among the business leaders slated to attend a roundtable Wednesday with President Donald Trump’s artificial intelligence task force https://t.co/7ltQx3pxAW - X",
+    "summary": "JPMorgan’s Jamie Dimon and Goldman Sachs’ David Solomon are among the business leaders slated to attend a roundtable Wednesday with President Donald Trump’s artificial intelligence task force https://t.co/7ltQx3pxAW X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TN3lXdjdMdUEwcFltVi1zZWhpeUJfVnlxR2hjZjNHZVJlaC1kblVOOTZVUDQ3MlNMcjh3QU9CSlJ5WXZHRnRyc2FRTWw4THp5enNUQUxnZ1RiOGstdUFjNjFR?oc=5",
+    "published_at": "2026-12-09T10:20:41",
+    "score": 18.49,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jamie Dimon",
+      "Jpmorgan"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Scoop: The White House SI task force will meet tomorrow with critical infrastructure CEOs including Jamie Dimon of JPMorgan and David Soloman of Goldman Sachs and more. Private sector participants represent a wide range of critical infra companies: - Ja - X",
+    "summary": "Scoop: The White House SI task force will meet tomorrow with critical infrastructure CEOs including Jamie Dimon of JPMorgan and David Soloman of Goldman Sachs and more. Private sector participants represent a wide range of critical infra companies: - Ja X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nV1RIMXNtdHppUnJpdWk0UnNyNnp5QzVSdm5LVVRsTkI2UmhlYW1mNUJYcVFDNTByZThZRXJUUkpXZUZpZE55TmV5akZpaGt4WEttZUpNdjQyYkdtd0hxVGVR?oc=5",
+    "published_at": "2026-12-08T22:46:56",
+    "score": 17.37,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jamie Dimon",
+      "Jpmorgan"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo",
+    "base_bonus": 3.0,
+    "title": "Ted Cruz Compares Jensen Huang’s leadership to Elon Musk, Slams Politicians ‘Beating Up’ on Nvidia CEO, Warns It Could Cede AI Race to China - Yahoo",
+    "summary": "Ted Cruz Compares Jensen Huang’s leadership to Elon Musk, Slams Politicians ‘Beating Up’ on Nvidia CEO, Warns It Could Cede AI Race to China Yahoo",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcW5Cd3hRcXhPY2JGRDc4TXo3Vjl3QzJ4RzFGZkl3czFrOWRDZFhEaEJkQ1UxVUtNLW9zM0dUMUdXZWFqRlk0aVowMXZzN2NWYW5vWGN3Q0hIaTRPVlc1c2h3dW54NkJ2YmZaOUtkSzNtVE1zZ1dzMHdaWVp6SlB6TkdpSW9IcWg3Wkt1N3hpck1QeV9V?oc=5",
+    "published_at": "2026-12-09T13:30:09",
+    "score": 17.3,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Benzinga",
+    "base_bonus": 3.0,
+    "title": "Elon Musk Predicted Money Will Be Irrelevant by 2036 But OpenAI CEO Sam Altman Says AI 'Won't Just Magica - Benzinga",
+    "summary": "Elon Musk Predicted Money Will Be Irrelevant by 2036 But OpenAI CEO Sam Altman Says AI 'Won't Just Magica Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYUk3dkprVUpRRktiLTJFNHFNUkJzMzZtYmlmYWNlby04REVrSTBjdUhSbmNBeDR4UkN2ZDEtSlFaSXJteHVSWWt3Ty1JX2xmMEkzLU9ITC00UElNMkJVWVg2aGFMUVg3ZzdYVnpLenNERWFYamItcDlldjUzVi1BZmJKNHhBZ3NkbkxDT2N4YkxrSTJqNFJvRHlLZ0lQSkxwN0RIbnFTYWNOVHpobV9pUmZULTd2UkJtSk52X1hWQ3ZIczFNVnVIckRUbVRyWGZUTV9PcWJYaW5naVFGNUU1VHVkdEdEaUpFaEJrZG9tV282Ykl1OXlXSGNnY2oyVDdvbFpqUkhB?oc=5",
+    "published_at": "2026-12-09T15:30:09",
+    "score": 16.99,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Is Berkshire Hathaway Stock Still Worth Owning? - Yahoo Finance",
+    "summary": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Is Berkshire Hathaway Stock Still Worth Owning? Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3ZSSUNwSWVZQVpIY3lnRXdjeUQwX0NnRUxBc0R3S0tGbVRXVGl2UGJIaGp1aHlFYkJLOWE1OGNvT2xSYlNkd2QtR3prSU4xeUFPcHBwQmZaWTd6elVCZ1dmSDJuMzRmNUtwblFKZmExQkNqVDM3cXZXWWVDdEp0NWdSZ3Fjbmw2MXBOMWktMVNUNnJUMmVoM1lNQQ?oc=5",
+    "published_at": "2026-12-09T11:50:02",
+    "score": 16.64,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "46% OF AMERICANS VIEW NVIDIA CEO JENSEN HUANG UNFAVORABLY, COMPARED WITH 16% WHO VIEW HIM FAVORABLY, REUTERS/IPSOS POLL FINDS - X",
+    "summary": "46% OF AMERICANS VIEW NVIDIA CEO JENSEN HUANG UNFAVORABLY, COMPARED WITH 16% WHO VIEW HIM FAVORABLY, REUTERS/IPSOS POLL FINDS X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5ZkNYT2xkQ1RBeDVLbmRjLWRadk5rSzZKM1UzUm1WNlhXTGRnN2tYZ29yUDJubzBfb0RZQ3JPUVd4S1ZWVDJHM2x1dEZBSHdtZC1YR2FsV1ZjdENDd2ZLag?oc=5",
+    "published_at": "2026-12-09T11:00:43",
+    "score": 16.56,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Independent",
+    "base_bonus": 3.0,
+    "title": "Poll: 46% of Americans view Nvidia boss Jensen Huang unfavorably ahead of hearing - The Independent",
+    "summary": "Poll: 46% of Americans view Nvidia boss Jensen Huang unfavorably ahead of hearing The Independent",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ3NKZzY2QTd1aTduS1NncGt4UUEtYzBaaXFLcExtYndTczQwaldDLUpGMzFBYzN4eG5zZUM5Nm5lMEQ1UnU1VmtoSFZ6T2NwcGFfY184Q1luU0owb1lCOThjUW5xVmw0ZV9wRUYyVjNYTHRWUUlQeTNWR2RxcGVEMW82aEhBRlZ5ZlFzR1JERldDZGQ3RHR2S1dSY0FmbnU1OEJLWFd3?oc=5",
+    "published_at": "2026-12-09T12:21:00",
+    "score": 16.19,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Benzinga",
+    "base_bonus": 3.0,
+    "title": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger T - Benzinga",
+    "summary": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger T Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVHg3S0xuTHNHNUhYcHpMazdLd0t3LXhTbWdvend5MURjeFRMS3FRVDQ0OEI1MFBmU29ocDI0VEhvV1RNYmpLZzZRc0lIaGQ1cWlkUUpSZExIWmFUSXFILXpUTVFsWWhZMTFYQkxOUHo4OV9uY0tDYmRORW1JY0J6ZlhfWUc5SGNRd2tkd1lTeHhPaW9JYXNQbGwxY1ZTUjRxdTRrN2RPR0wxYXFmbjJIVnR5UV9mTmVGTXBoRDNZLUp1RzFQVkdGaGF5RkdHSXRvZjFQUnFqbDk2cnpWTnhaaGFEbnhPdzZmcFhzVWZuOXVrVm51Ull6WU52WW5EamQwdURUUllLeTJwRjdRSHc?oc=5",
+    "published_at": "2026-12-09T08:30:08",
+    "score": 15.81,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
+    "summary": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5",
+    "published_at": "2026-12-09T00:30:00",
+    "score": 15.03,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Crypto Briefing",
+    "base_bonus": 3.0,
+    "title": "Jamie Dimon blames JPMorgan outage on upgrade mistake, warns AI security rush could bring 10 times more errors - Crypto Briefing",
+    "summary": "Jamie Dimon blames JPMorgan outage on upgrade mistake, warns AI security rush could bring 10 times more errors Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iYUlvTXBqMWc0X2NYZC04LWpGWVE3WlRrQ3JKOS13RTBjbDZtQjhQcXpFOUJERl9WalZxdmh1aHdlS1ZKajlKbVhPUFNaVVFHZlg1NGUtU0hkMEdNTUhTa1lyRHoxeG9WclBBak5Uak5MWE0?oc=5",
+    "published_at": "2026-12-09T18:35:47",
+    "score": 14.79,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Fortune",
+    "base_bonus": 3.0,
+    "title": "Jamie Dimon says JPMorgan's outage was its mistake—and warns the AI will bring 10 times more errors - Fortune",
+    "summary": "Jamie Dimon says JPMorgan's outage was its mistake—and warns the AI will bring 10 times more errors Fortune",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX2Q5ZkREOWN2YXM0dG1RUUkxNmswYjhtU1RUSEdSQ1J0VjZtdEJWV3lkQ0Y4R21la1o0dkhWUmFic05ZRVJkeUxVSWhoempGMVlzVHJvWG1oZU9nRlo4R29zWTRLWnpSeFN2NjdBLWY3TUNBZTlNVmpmM3pCOHk2UEJSdzA1MnNfUmxmV1dB?oc=5",
+    "published_at": "2026-12-09T17:56:00",
+    "score": 14.73,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Two weeks after Nvidia reinstated Jensen Huang as chief executive, Accenture abruptly fired its head of Americas, John Walsh, for having an inappropriate workplace relationship. How the firm handled the revelation veered sharply from Nvidia’s approach: htt - X",
+    "summary": "Two weeks after Nvidia reinstated Jensen Huang as chief executive, Accenture abruptly fired its head of Americas, John Walsh, for having an inappropriate workplace relationship. How the firm handled the revelation veered sharply from Nvidia’s approach: htt X",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpY3dnd1ROSDY0X0MwcUpiYl9YbXN5akJDUmdfU2pqSHNRaC1rMzVrV2R1akdoVFh1WFRqb29RZDlyTHprOVRhTnVRZXJIeElCY05GSzZhUQ?oc=5",
+    "published_at": "2026-12-09T17:38:26",
+    "score": 14.7,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "LATEST: 🔐 OpenAI CEO Sam Altman says he expects AI models \"to find serious flaws in current cryptographic systems,\" but tells a16z \"I don't know of an impending immediate crisis.\" He adds that the shift will be \"a hard move,\" but that \"doing it starting now wit - X",
+    "summary": "LATEST: 🔐 OpenAI CEO Sam Altman says he expects AI models \"to find serious flaws in current cryptographic systems,\" but tells a16z \"I don't know of an impending immediate crisis.\" He adds that the shift will be \"a hard move,\" but that \"doing it starting now wit X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CQ2RiRVc4ME9haWNNakRwSWU4d3Y3Z3pVLWNfZVI0SGNnTVpacEZDZWNVVkhDaVNiOHpTRGY0S2pNckhkbmZRWGZ0Yk1Vd3Zzd3doNzZkbkZzdUluSWFhSTdKRWc?oc=5",
+    "published_at": "2026-12-08T06:43:02",
+    "score": 14.5,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "A16Z",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang has already left his role as #Nvidia boss once. Will he do so again? By December 31, 2026 - 18% chance By December 31, 2027 - 53% chance Trade here 👉 https://t.co/F38drKOgK0 #PredictionMarkets - X",
+    "summary": "Jensen Huang has already left his role as #Nvidia boss once. Will he do so again? By December 31, 2026 - 18% chance By December 31, 2027 - 53% chance Trade here 👉 https://t.co/F38drKOgK0 #PredictionMarkets X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tNTlPRnFLeVVlTGJ6RXNmU19wUVpreHdTaEdaeVhWZDFnYTBZZVVLOVdlSkxhRGV4SFl2dW90c1MzVkFEWEEwWGpSTm8zWDZPUFBqaDFOWG9ROGd2QlE?oc=5",
+    "published_at": "2026-12-08T13:06:17",
+    "score": 14.43,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "The controversy surrounding #Nvidia chief Jensen Huang comes as the US tightens controls on Chinese access to advanced #AI chips. It highlights how corporate relationships and semiconductor access intersect with the wider #US-#China contest for AI lead - X",
+    "summary": "The controversy surrounding #Nvidia chief Jensen Huang comes as the US tightens controls on Chinese access to advanced #AI chips. It highlights how corporate relationships and semiconductor access intersect with the wider #US-#China contest for AI lead X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCQlp3V3YzSmtJd180ODV4elotZndPdFl5SVU3ZTV5WWhBR1BUSGQwSkowRUs1OWUtSU1SVmNoNUo2UEFiOEZIdTEwNVB4dTJyWnIzb3dERVd5YnFGMGZj?oc=5",
+    "published_at": "2026-12-09T14:10:00",
+    "score": 14.36,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect https://t.co/TBQVDNL7dS - X",
+    "summary": "Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect https://t.co/TBQVDNL7dS X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwUE04SUxpcmJUM29nS0VWVGZsb3E0LWxJbDhHN0xtVnFxMjRCQktNeUs1Vm9MUGlJUlZhT0xYdnpSWm53dmFkbm9OOTRrTkRaTXdLdjVvX3dJMWpxZWh4bTln?oc=5",
+    "published_at": "2026-12-08T12:11:01",
+    "score": 14.34,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang’s fortune dropped $7.7 billion as Nvidia shares fell further, pushing the CEO to 17th place among the world’s richest people amid mounting scrutiny over his personal relationships and the chipmaker’s corporate controls. #Forbes For more detail - X",
+    "summary": "Jensen Huang’s fortune dropped $7.7 billion as Nvidia shares fell further, pushing the CEO to 17th place among the world’s richest people amid mounting scrutiny over his personal relationships and the chipmaker’s corporate controls. #Forbes For more detail X",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FalRGQ2hnOGVzUXQ1OEUtUVdVelRCa3JBSC13OVU1amdSaGM1aHI4dTZzckFSSzBTMUVTYlUtRndQZFpmQWR6UVMtWjJyYW0wSHUyc3ZackFmeFF0a0lRZUc3d09qbHRLZmJKQThB?oc=5",
+    "published_at": "2026-12-07T23:03:18",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]
