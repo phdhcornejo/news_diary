@@ -1,11 +1,11 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-11)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-12)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
 1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
-2. [Finance & Capital Markets] Nvidia cuts CEO Jensen Huang's base salary to $1, Sen. Cynthia Lummis introduces a bill to protect crypto ETF investors in the event of a hard fork, and U.S. headline inflation cools in November despite rising core inflation. @uyendoe has what you need to kn - X (X)
-3. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
-4. [Corporate Strategy & Leadership] Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’ - Yahoo Finance (Yahoo Finance)
-5. [Entrepreneurship & Venture] Microsoft CEO Satya Nadella has personally invested in Runlayer, a startup whose software for overseeing AI agents competes with Microsoft's own Agent 365. Microsoft AI chief Mustafa Suleyman also joined the round, which brings Runlayer's total funding to - X (X)
+2. [Corporate Strategy & Leadership] Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - TradingView (TradingView)
+3. [Corporate Strategy & Leadership] Nvidia CEO Jensen Huang's base pay will fall from $1.5 million to $1 next year. Steve Jobs requested that salary during his second stint as Apple CEO. https://t.co/2VC2RPm2Ic - X (X)
+4. [Corporate Strategy & Leadership] Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China - Fortune (Fortune)
+5. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
 #BusinessStrategy #Finance #Leadership #Entrepreneurship #GlobalMarkets

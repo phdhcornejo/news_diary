@@ -1,0 +1,413 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "TradingView",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - TradingView",
+    "summary": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week TradingView",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZFI3VzlONGt5ZFlpYkNLeWRnZV8zeDRvOHVaVVBZSzB5MzNKUHJHVGdMVHlHY1JhTEJDMmxSY3B4clVfakZIc0JkejBCa2VnQXFvdHdZU05ZbG5FRE1jaF9fVlVoU0duN2VKTl9Ea284ekZib2pRME5ibGVnN1ROcmVqaEkzbzlUNFdsSXR3SEs1dERmVndOdklkbVBGUThURDVQT05Bc2lYeU9uSmRzLVk3RjdBX3JYMWp2NV83aEVHM1NrTFowZWxGVGdJQ0J3enlkZ0VXYmxBZzJtZWlWU3F3aDQxeURoWU5TR2FVYk5BVlFvbEFLcjUtWlI3QndLcG5ELVFaWWRRbG1jMjh4dQ?oc=5",
+    "published_at": "2026-12-12T12:30:00",
+    "score": 20.56,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Sundar Pichai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang's base pay will fall from $1.5 million to $1 next year. Steve Jobs requested that salary during his second stint as Apple CEO. https://t.co/2VC2RPm2Ic - X",
+    "summary": "Nvidia CEO Jensen Huang's base pay will fall from $1.5 million to $1 next year. Steve Jobs requested that salary during his second stint as Apple CEO. https://t.co/2VC2RPm2Ic X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VckFLN0ptRC1lcWlwWXZsOXlvdVI0NzdjY3BheXJXUTN6MkhuYTBjUXFQYV9DbnkyNDBSQzloQjlFQW5jQlA5dnVkT1hLMW5DQUpZaHpxbzdPMGxRZzUwS05oN1FIWFE?oc=5",
+    "published_at": "2026-12-12T11:42:52",
+    "score": 19.48,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Apple",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Fortune",
+    "base_bonus": 3.0,
+    "title": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China - Fortune",
+    "summary": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China Fortune",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5",
+    "published_at": "2026-12-12T10:17:00",
+    "score": 19.34,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "This Warren Buffett Quote From 1993 Explains Exactly Why Berkshire Hathaway Made Alphabet Its Biggest Investment of 2026 - Yahoo Finance",
+    "summary": "This Warren Buffett Quote From 1993 Explains Exactly Why Berkshire Hathaway Made Alphabet Its Biggest Investment of 2026 Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzZTanJXUENoakJpdnh3bW5uN0JROGRfZkI2eVJoSHR4UzhzUEFKeERoeTlMbGpibFFGeDVBc3hYNFM5Q1ltaHlyeWN4V3JLMFIxd0FhMS1PaVFrUTdGSi1ySnVzWmZBNV9SNG0zbFNMeVBSVmRHSXhWamJVTXFSR2ZnRmNhZGtSSjYyS2NwNkxHcHYtYnlNb192dUh2VGNn?oc=5",
+    "published_at": "2026-12-12T14:10:02",
+    "score": 17.22,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Alphabet",
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway. - Yahoo Finance",
+    "summary": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway. Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0ZzWkQtRFBRei1XbUtRMVBfNmw4LXB4S1RPaGdZZW9yTlZZc1dBTDFrX21LNFBaZldLUHFFY3RYUTFmMS1TZElib2w1QVNndm9LY2htNkFyVUJJN0xZWm44OVhLcEtndjJrYmRHd1BJX2l1T0lPTnFndGliTmlUdjZ6VE1RT0FWcVJoZVhmU3hYQ0MyRGk4M1hB?oc=5",
+    "published_at": "2026-12-12T12:27:02",
+    "score": 16.05,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Nasdaq",
+    "base_bonus": 3.0,
+    "title": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027. - Nasdaq",
+    "summary": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027. Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMzlMenM0UVdJRnJGaHUyT0EzbmRINGJYQUVhRGs0dEFLa2JhQUVUY2dEUGY4MElVbEk2LUdXMjhVbTVJcDRURlluWEE5QzJKOUJONG5NNVJoQ2htY1pYdE82cTNJOVROZzNhSzhKWnNzTEJuQVcyTkpPeVRUQUNSQVNzcENWOWpZbHk4QnVBeU4xczJWMGNBbjlhVXFMU0NuMTRlWTVNa3haRjliTVdKMFdYUU00VXlXU0hJcg?oc=5",
+    "published_at": "2026-12-12T06:20:00",
+    "score": 15.46,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang's salary is now $1. Sounds like a huge sacrifice until you remember his base pay was $1.5M and his fortune is almost entirely Nvidia stock. After the month he just had, this is mostly a PR move. A great headline that costs him a rounding error. @ - X",
+    "summary": "Jensen Huang's salary is now $1. Sounds like a huge sacrifice until you remember his base pay was $1.5M and his fortune is almost entirely Nvidia stock. After the month he just had, this is mostly a PR move. A great headline that costs him a rounding error. @ X",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03OXVvcjVPU1pVMUFQM2N0ckxVMEpjRFZaS3BJWEFOSnVKXzVFQ0VqMEFlYWFjWWZHVGsxREhraFRoYzNRWVdRZzl2TXFMQjQ3WWMzbmlyRUtVaEljdVdlVkdiN2tfMUVxbUlJVA?oc=5",
+    "published_at": "2026-12-11T20:34:37",
+    "score": 15.01,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Nvidia Cuts Jensen Huang’s Salary to $1 After Affair Scandal and Brief Resignation - Yahoo Finance",
+    "summary": "Nvidia Cuts Jensen Huang’s Salary to $1 After Affair Scandal and Brief Resignation Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVdpLTN2OGtDTDNzM0ZPaTRRV3lOWGowdHM3UzBZelZJWW1JQmtHX3JOU2RjLTg1VVpOVmlCRGhUd3QwTmFmUEZLRTctS1dVR25mMER4cFBYMU5LUXJ1VlM3cW5ENkFQZUlrZEJIZVkxOG1DTzl2X3EtUjR3MXlnUlNwSFVYc1pweEJCMjRmQUpBanU5Y0dFbDVrLTI?oc=5",
+    "published_at": "2026-12-12T00:30:00",
+    "score": 14.89,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "hat does Jensen Huang's return at Nvidia reveal about the tech sector's star founders? 🎧 A window into our world, through in-depth storytelling https://t.co/v7Pvaphgev - X",
+    "summary": "hat does Jensen Huang's return at Nvidia reveal about the tech sector's star founders? 🎧 A window into our world, through in-depth storytelling https://t.co/v7Pvaphgev X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSSEI1MVdGNzlQUXJCLXMtaDlaenRvRkNBZzVGYTZ1ZlRVRDlyYzV3SGJjVnpTYVlWSkkybjBaY045dGNyWVhCWFFnQzctZ1BKaHJpbXIzSWMxSFR6LWpDVUdGcWJEWFk?oc=5",
+    "published_at": "2026-12-12T17:46:18",
+    "score": 14.57,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Microsoft CEO Satya Nadella has personally invested in Runlayer, a startup whose software for overseeing AI agents competes with Microsoft's own Agent 365. Microsoft AI chief Mustafa Suleyman also joined the round, which brings Runlayer's total funding to - X",
+    "summary": "Microsoft CEO Satya Nadella has personally invested in Runlayer, a startup whose software for overseeing AI agents competes with Microsoft's own Agent 365. Microsoft AI chief Mustafa Suleyman also joined the round, which brings Runlayer's total funding to X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CWHpTY3lIME5wRlRZZHl4djlmOUtCTy0yQ3hsVDBVVHBycFpLVWJwXzJ4VEhWNWJTSUpKUnhrSWxmOUNTN2ZtblRjZTZJVFB4S29iNEhKREprb3phRnVrVl9rZzJ5dw?oc=5",
+    "published_at": "2026-12-11T21:00:14",
+    "score": 14.55,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Microsoft",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "What is Jensen Huang’s net worth after Nvidia cut his salary to $1? - Yahoo Finance",
+    "summary": "What is Jensen Huang’s net worth after Nvidia cut his salary to $1? Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnBnUmdlUnRMUkhYTzU2RkFDX18xN3k0RGtEU0JJamFPMEJWdF9oNGZobzhOVmoyQnUwc3VXcEZGbEdJYUtWQlFQdVdGMnFJbEFhQmdKODVfdFBEZFRmNTN5RnVuXzFaRFg3WjVzYXRMcEtjcHZrWk9SbGZQRVJtZ1dSd0doOFM5clJUQVJVd2tfeHhyRW5OS0pn?oc=5",
+    "published_at": "2026-12-11T20:45:54",
+    "score": 14.53,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Berkshire Hathaway's insurance chief warns private equity's attempt to copy Warren Buffett 'could end in tears' - Yahoo Finance",
+    "summary": "Berkshire Hathaway's insurance chief warns private equity's attempt to copy Warren Buffett 'could end in tears' Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSXBVdGVNbW80QTYtMDVPeGcwXzhLeVc0cmdEcEdxWU52R09MeUVLR1FyQ01jUEctbkY3a0gtX3phdUhZamtLRnRjT1d0YkZILW14b1Z6WlJ3VktJT1FwZ3h3dnBqbEZrYnJ3bE1HSVpPaGwtc0NDT1lUNGUwcnVDZkc0WEZsYXp6TDU5Y1laV1dta3dGdXVTWjNnWkxMMlFyVlZRbEJpYTJYQQ?oc=5",
+    "published_at": "2026-12-11T10:15:00",
+    "score": 14.51,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Benzinga",
+    "base_bonus": 3.0,
+    "title": "Elon Musk Says 'Bravo' as Anthropic Co-Founder Pledges Personal Shares to Nearly 20 Million Kids Through - Benzinga",
+    "summary": "Elon Musk Says 'Bravo' as Anthropic Co-Founder Pledges Personal Shares to Nearly 20 Million Kids Through Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLUZzbkhCd1Zra193Q0VDR3AyLXh0N21KTmxqU01uU09xcFZpX09idVdGcnpId2EwWGZybFhlLUpDMWRFaE5ycVFvcUVmZWFNTE1YRURVMWpvVGsxQXlpZVVEWmE5ZUhWSzlaRS0tYzBUQ3NDWkduX0ZaLW83dE5EazQtUktqZUZhUUtBSFNiR3g?oc=5",
+    "published_at": "2026-12-12T06:38:44",
+    "score": 14.49,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Anthropic",
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Nasdaq",
+    "base_bonus": 3.0,
+    "title": "Prediction: Nvidia Will Be Forced to Move On From Jensen Huang - Nasdaq",
+    "summary": "Prediction: Nvidia Will Be Forced to Move On From Jensen Huang Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmFianZ6WEVLR1F5NUpHWm1vS1VJZnZ0bVVfTlYzeDlHYmVNVFEyNDkxN2k4ajNTcW1TS2E1LVFuTG50MnNrSTZ6VE92X0hxS0hZUzNyVnFmODNJUnhGWlpSSzltYmJ2TENXcU54aVBDMG1BWDhUYWNlQUFWSUd5VHcxeGlrd3Bmcnc?oc=5",
+    "published_at": "2026-12-12T18:35:00",
+    "score": 14.15,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Prediction: Nvidia Will Be Forced to Move On From Jensen Huang - Yahoo Finance",
+    "summary": "Prediction: Nvidia Will Be Forced to Move On From Jensen Huang Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUpqLTNFZHhEeUNETy1WRW5GQUhuT0lNVm5aME5NYy0yN0tjREoycFQ3c1hCR0NmTjNMd1Y1Z18tM0VHMTZ2MzI2Si0wdW4zRnBNRDNwZGVoRWN2RVlnMEp5REtwVUlTNVZrbVJpWXUxUm1kV2xMSVZiOHdRTFNZRkFPQ3FKYVBwTklzV0tkWmp1NzRPMmxQN0tkdVRWSmRlcHRv?oc=5",
+    "published_at": "2026-12-12T18:35:02",
+    "score": 14.15,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett's Successor, Greg Abel, Has 61% of Berkshire Hathaway's $355 Billion Portfolio Invested in 5 Time-Tested Stocks - Yahoo Finance",
+    "summary": "Warren Buffett's Successor, Greg Abel, Has 61% of Berkshire Hathaway's $355 Billion Portfolio Invested in 5 Time-Tested Stocks Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3pmdUVESGk4dGJybGVJM0R3SUtlXzJjWVU0MFR1UDA0QTl6eGFEbUpOaUZYRmJMR0RsZjQ4bXJ5TXBJeS1aV1lBRXZ2aE9yeks3N2N3ZVg3bVFoZHVnaFRJT3l2bk5UNGF3TzM0dlQyUlNDVWRDak8wQjN3MEJvUk8xazBXbUctdEdYVUUya09POFdyNUZDd0k0b1FSV1ZfN3c?oc=5",
+    "published_at": "2026-12-11T10:22:02",
+    "score": 14.02,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia cut Jensen Huang's salary to $1 through fiscal 2028. Four executives get $15 million each in stock, and Colette Kress gets $20 million more for her time as interim CEO. It's an unusual move for a company this size. https://t.co/iJUdOS1bUH - X",
+    "summary": "Nvidia cut Jensen Huang's salary to $1 through fiscal 2028. Four executives get $15 million each in stock, and Colette Kress gets $20 million more for her time as interim CEO. It's an unusual move for a company this size. https://t.co/iJUdOS1bUH X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kUnFYbkVqUm5LSVA4NEVPMmc5Ny0ta1dRY2pvZDZlbWV1VUJZbUlpT3g5cjIySGVyNk1sbk92d191YzNwVDRiajlfQWZER2x6aE5Ga3hUdF9VdHA4RGI4WXln?oc=5",
+    "published_at": "2026-12-10T22:30:04",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang will likely face more questions about Chinese espionage efforts when he appears again on Capitol Hill this week. Nvidia announced Wednesday that, after being reinstated as CEO, Huang’s salary has been reduced to $1 through 2 - X",
+    "summary": "Nvidia CEO Jensen Huang will likely face more questions about Chinese espionage efforts when he appears again on Capitol Hill this week. Nvidia announced Wednesday that, after being reinstated as CEO, Huang’s salary has been reduced to $1 through 2 X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ISTJCck0tMWV2RHpQOENDWWdOcmx4QWdGSVpqbzRkenUzbF9DQVJ6NE0wS1lJVU5KbnJVUlpfdzl5blNTMm8wV09ha19NV0JReVhpdFoyTUVQOHdKN2c?oc=5",
+    "published_at": "2026-12-11T00:15:23",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia docks Jensen Huang's pay to $1 a year https://t.co/XINitDc0TJ - X",
+    "summary": "Nvidia docks Jensen Huang's pay to $1 a year https://t.co/XINitDc0TJ X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52YlBTM2kxaENXZ1EyM29sYkpXeVFxQ0hvOU5vOWNyYjBCVzFpRVJJRzN2d2JUejh5anBUbzd4dlloaFZ4ZlFaaDJuWXR0ZnhHMENyX3RsQnF1MC1n?oc=5",
+    "published_at": "2026-12-10T23:31:20",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "NVIDIA has cut CEO Jensen Huang’s base salary to $1 after his reinstatement. Details: https://t.co/GH2XAQDun8 - X",
+    "summary": "NVIDIA has cut CEO Jensen Huang’s base salary to $1 after his reinstatement. Details: https://t.co/GH2XAQDun8 X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44bVBUMGFkQXlwaThTT01HcjFoMGdCMkFIdzFabEo4U0FzZTBNeE52Y1h3SFBGamVxTkRXNEI3enUzZXUyQ2FJeUd4LUdMeGs3bnpieFR5SWZNMFRUMk5ZaTBrTExUblE?oc=5",
+    "published_at": "2026-12-11T09:32:08",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Told Congress His Affair With a Suspected Chinese Spy Was ‘a Serious Personal Mistake.’ NVIDIA Has Tumbled 16% This Week as Lawmakers Question His Future - Yahoo Finance",
+    "summary": "Jensen Huang Told Congress His Affair With a Suspected Chinese Spy Was ‘a Serious Personal Mistake.’ NVIDIA Has Tumbled 16% This Week as Lawmakers Question His Future Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQWRqT3M3NVJxc0ZhZVVXM2c1YldFY0VTbXZKWE9MMm5DMlM2blhlYmVzc3lNamt4OHdWRG93N1ZzY29zQlhmaVA5NU5fRnMzR3BSd29JWHp3OGxuel9kVkN1VWpzZDVmekRWRWNiVmRQZXhZaTVub1VzTGduclRBYWFsUl9MZVNKYUIxVUFSMzZiZlhxRWo0eEhxdS1NMEU?oc=5",
+    "published_at": "2026-12-11T14:21:04",
+    "score": 13.9,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]
