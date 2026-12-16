@@ -1,0 +1,420 @@
+[
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "SpaceX’s Elon Musk, OpenAI’s Sam Altman, Anthropic’s Dario Amodei, Apple’s Tim Cook and Palantir’s Alex Karp attends Monday’s black-tie dinner. https://t.co/DQvi2kcwMZ - X",
+    "summary": "SpaceX’s Elon Musk, OpenAI’s Sam Altman, Anthropic’s Dario Amodei, Apple’s Tim Cook and Palantir’s Alex Karp attends Monday’s black-tie dinner. https://t.co/DQvi2kcwMZ X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zNWozbk9jOVR2cUo3M1Q2MjVNc1cwZVVnak1kZFdESzFDZE9QTlV4WEhwSS04Wm45TUF1TzA1V3A0SE5QZWpYZEpWSmdYaERWSlNiVkNqU3E0RWo0NGc?oc=5",
+    "published_at": "2026-12-15T09:59:49",
+    "score": 26.41,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Apple",
+      "Elon Musk",
+      "Openai",
+      "Sam Altman",
+      "Tim Cook"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "US tech leaders, including SpaceX’s Elon Musk, OpenAI’s Sam Altman, and Apple’s Tim Cook, attend the G20 Leaders’ Summit dinner hosted by US President Donald Trump at his Mar-a-Lago resort in Palm Beach, Florida. - X",
+    "summary": "US tech leaders, including SpaceX’s Elon Musk, OpenAI’s Sam Altman, and Apple’s Tim Cook, attend the G20 Leaders’ Summit dinner hosted by US President Donald Trump at his Mar-a-Lago resort in Palm Beach, Florida. X",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TbEh4UEZBTTk0dS1WaGEyaDdvNk0yaHQwT0tOYUNKUW0yRDMyM3lwcW9tRHJPQ0ZHOFFCQkI1blp0c2dKUFRraDhmMXFEU0JVakhyRXZ3dnl0YjduUHp0REI1UE5Nc2RaTHJKYUNzMA?oc=5",
+    "published_at": "2026-12-15T07:02:11",
+    "score": 22.62,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Apple",
+      "Elon Musk",
+      "Openai",
+      "Sam Altman",
+      "Tim Cook"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Hindustan Times",
+    "base_bonus": 3.0,
+    "title": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hindustan Times - Hindustan Times",
+    "summary": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hindustan Times Hindustan Times",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQanYyeVV0azA1Szh0QlJuaklvQ3ZCMG5YNldCY0tGc29jbUtKSlAxVTZzbjN5VDRzay0wR2VocVRZQmgweG80M1JfZERGVmxqZVVwdmhOWHdYNFNWV3ZmbG0xT0k5VC1YTmNtNFRUdGtCUGNTZkdmM0g4bzlqWTFFMDRuYnJJTURYM3hfSXJtLUFfak9FeDNPUEJWNlEwNC1wMkhTXzFzaExDdGt6ampoaG1mZm9ZOVgwaUtDbmlGYk5FQUJ5WS1jSlc3UHpMVThwaDNiTU1ralpqTUVNWWZhM2hCZ05IOWwxRW03SzJYOXpfV2vSAfgBQVVfeXFMT250QlZhOVFEUmZKOVYtNlFQNlA2R1pQeUlQOEs4bFZ4T0Nvbk1pMVktc3o5LXpiZ3JCN0FoT04zQzB5dzk0S1JTeTJkcHA0cmZBbEN3NmIzRDUwUklXd29hbVdDT3VjQjJpWjE4a2E5cHdwNzBENUhKaUVwc3FiMjd1NnFJaHdqWmY2NlJzVkQ3YWo0cFZBRUdPclpBZGZ0NGFWM1JwYkhCRWR2enpYeDNfRlItUl9RdDJiTndydGZod1FEOTRvY3ozWDVjOG1iRUt4ZjJSN0poR3pJdmZMc3hYNzl4NDA0QTJqMmVkazlYTGRnQmlWS2U?oc=5",
+    "published_at": "2026-12-15T14:14:41",
+    "score": 19.32,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JUST IN: 🇺🇸 JPMorgan CEO Jamie Dimon and Microsoft President Brad Smith warn AI cyberattacks could disrupt critical infrastructure, including banks and tech companies. - X",
+    "summary": "JUST IN: 🇺🇸 JPMorgan CEO Jamie Dimon and Microsoft President Brad Smith warn AI cyberattacks could disrupt critical infrastructure, including banks and tech companies. X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IcHp4T1VHdUNyZHNacWVXZDkyckh0RTBvcDIwRnA5TjR1dUotcS10WmV2RjJCYkt4WVRrRVNOQW9wOG0xcl9xMm5hVE5sQUpkYno3SWU5S2pxbXM5S2Nxd0dB?oc=5",
+    "published_at": "2026-12-15T14:39:53",
+    "score": 17.36,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High https://t.co/r7d5JPEHHo - X",
+    "summary": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High https://t.co/r7d5JPEHHo X",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wVE5NdzloYTlvSzhoN1VCeFpFcGYwc2tpNDdydVNUNGxjeVBOeVZTVDg3bmRDS3lXSEhlcmpCczNDbGlHMEZwcnNNMWhCblBkYmRtbHhBejNFcU0?oc=5",
+    "published_at": "2026-12-15T21:55:07",
+    "score": 17.07,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High - Forbes",
+    "summary": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High Forbes",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdk1MQUlWWm1yU1RDZWttS3NodUg0YzBaRVdEbWFadS1QeU9od2hhamdXOTVibkhvN1QxQXZWZjhHYkpHVkdIUGlXMXVROTZKU0JRcGtHVUsyLW95Q2t5REtwWVBPdjlzQm4zSGtiTkdGMFZ3cUpFVWRiQk9KaUk1cjJIZllZZ0lmY3pfMllNSEllbVdnNVIzTzhRZjUzWDlCOWkzbVdkWE9wR1dPRXUyaVVuaF83ME1zdFM3RlM2QlQweklKVkFpOVprTmI4Rmc?oc=5",
+    "published_at": "2026-12-15T21:50:32",
+    "score": 16.56,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "What Is a $1,000 Investment in Warren Buffett's Berkshire Hathaway Made 20 Years Ago Worth Today? - Yahoo Finance",
+    "summary": "What Is a $1,000 Investment in Warren Buffett's Berkshire Hathaway Made 20 Years Ago Worth Today? Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNREE0N1llOHh1aU9GUkFsaEhiR0xDVG1lTTNKOEhwZzhGUldCOXhKeGJ1dFhOVUNld1NQZmlJZmdhbTF4d2x4SFdxcmM5ZV9sYXF2YmNCM0VIRWVIT0pnZ2NPeV9mRzZZX2RYZnZ0cG1BTUFDYW9HNU9YeVctOGMzRlFJRVFseWY4RTBqYktfWmdjb3dOdV9oMUgzdDh1UQ?oc=5",
+    "published_at": "2026-12-15T14:03:12",
+    "score": 16.31,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Benzinga",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Reportedly Sits Out Trump’s Mar-a-Lago Dinner While Elon Musk, Tim Cook, Altman May Attend - Benzinga",
+    "summary": "Jensen Huang Reportedly Sits Out Trump’s Mar-a-Lago Dinner While Elon Musk, Tim Cook, Altman May Attend Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObmxFUWVMcVJ3SDVsUFIzQ0RWcnh5cHUwRnQyclV1SkNxb3dxcUhLdUFPdURxbW82dm1idV8xYThGUGZzdmpORnY5MUlfMDY1VFhpUXBOaE5CcWIzWjhQY0hXZFVGMFZPcnpJbDNvWWxLWkNodnpyWFpTVWlCR0JrT2NKODF1Q1Aza3c?oc=5",
+    "published_at": "2026-12-15T05:28:36",
+    "score": 15.97,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Tim Cook"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Sam Altman, Elon Musk, Dario Amodei, Tim Cook -- Billionaires flock to Mar-a-Lago to share \"colossal crab cocktail\" with global leaders. By @katierogers and myself reporting from Miami/Doral at the G20 https://t.co/7Y0KYh227E - X",
+    "summary": "Sam Altman, Elon Musk, Dario Amodei, Tim Cook -- Billionaires flock to Mar-a-Lago to share \"colossal crab cocktail\" with global leaders. By @katierogers and myself reporting from Miami/Doral at the G20 https://t.co/7Y0KYh227E X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vZndXSUxpNjRtZTdsODBfTEQ0T3NtZ3RvNElRR3lFdDdNdUNEalAxTE1tZHBiT055NlVCTVZjVkx0Q1A0ZFNkLURfV1RvQWtqYkR1SGZfUENTRHJHR3Q3dHMwVQ?oc=5",
+    "published_at": "2026-12-15T00:12:46",
+    "score": 15.46,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Sam Altman",
+      "Tim Cook"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "After Nvidia CEO Jensen Huang left both Democratic and Republican lawmakers outraged by his lack of judgment in having an extramarital affair with a suspected Chinese spy, senators are about to turn their attention to Commerce Secretary Howard Lutnick. - X",
+    "summary": "After Nvidia CEO Jensen Huang left both Democratic and Republican lawmakers outraged by his lack of judgment in having an extramarital affair with a suspected Chinese spy, senators are about to turn their attention to Commerce Secretary Howard Lutnick. X",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5TTgzQl9DaXMtMXdoVDgtNmNfMFBneGU0Y2VEY3JackxQY2xMR1pDbUhIbzBySmp0SlNFTXp1ckVOTEMydEI0Sk1yeDZlc20tYVZ4OXRfNmx6aGc?oc=5",
+    "published_at": "2026-12-16T02:00:07",
+    "score": 14.97,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia chief executive Jensen Huang acknowledged during a closed-door congressional hearing last week that he had more extramarital affairs with foreign nationals than he had previously disclosed, according to The New York Times. Read our live coverag - X",
+    "summary": "Nvidia chief executive Jensen Huang acknowledged during a closed-door congressional hearing last week that he had more extramarital affairs with foreign nationals than he had previously disclosed, according to The New York Times. Read our live coverag X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxYjU5b2RtQ2tqcVFvdmdlTWR5T0lNVm10Q3NRQ1FwVXg1eHBNU0dRNTFTRzR1b2pBbkw0TFIzMnNIREJ1bnlvbk9vazBUbHdNak13Y2JyZTgwZFk2a1hJRHR4bVQwYlk?oc=5",
+    "published_at": "2026-12-16T01:24:50",
+    "score": 14.91,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang reportedly admitted to having “additional extramarital affairs” with at least two foreign nationals during a classified congressional hearing last week, per NYT. This reportedly included at least one woman in Taiw - X",
+    "summary": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang reportedly admitted to having “additional extramarital affairs” with at least two foreign nationals during a classified congressional hearing last week, per NYT. This reportedly included at least one woman in Taiw X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56RnI4UDQ1RVlPMXA3WVlYb25WUWxFVXBCc3E3RDJYSzFCczExLXQzVVA5QW00Y3I3Ym8zZ3loY09lU254OXdDZ2poeFltRkxZcEQ4eWJDZkhkQnNsbGNhWW0xX0JRQQ?oc=5",
+    "published_at": "2026-12-16T00:53:30",
+    "score": 14.86,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "#FPJEditPage | Jensen Huang’s return to the helm of Nvidia has turned an extraordinary corporate episode into a question that reaches well beyond Silicon Valley, writes Kalyani Srinath Read article: https://t.co/fT4rwygZGf #JensenHuang #China #Nvidia #Co - X",
+    "summary": "#FPJEditPage | Jensen Huang’s return to the helm of Nvidia has turned an extraordinary corporate episode into a question that reaches well beyond Silicon Valley, writes Kalyani Srinath Read article: https://t.co/fT4rwygZGf #JensenHuang #China #Nvidia #Co X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yOU8xcjhOa2Fwb1I1Mm1vS1RTOUIzX0w3R1ZVUGNzSGEyOWpFeEJsbGtQNGpvTHVzOFY3ZFJfam5FUDd4Zkk1THE3OUM3WVRTV0xLQkN3WFpyVU42Y2c?oc=5",
+    "published_at": "2026-12-16T00:53:03",
+    "score": 14.86,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "TechCrunch Startups & Venture",
+    "publisher": "TechCrunch Startups & Venture",
+    "base_bonus": 2.5,
+    "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+    "summary": "The fund will value Stripe at $159 billion.",
+    "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+    "published_at": "2026-12-15T18:44:04",
+    "score": 14.76,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Sequoia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "BREAKING: Trump on why he wanted Jensen Huang back at Nvidia, $NVDA: \"I watched Lehman take down a stock market. I don't want to be Herbert Hoover.\" \"The board did it. I didn't do it.\" In November, Trump said of the board: \"I convinced them.\" - X",
+    "summary": "BREAKING: Trump on why he wanted Jensen Huang back at Nvidia, $NVDA: \"I watched Lehman take down a stock market. I don't want to be Herbert Hoover.\" \"The board did it. I didn't do it.\" In November, Trump said of the board: \"I convinced them.\" X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QQjduaUtqZVBZZF9PQVlWZnQ2S0lzNS1uV2cyaTFoZ3dReGpCQkxSSHFHS1hDLTNPSVp1cVJNOElDZlNiWVFjSWZZVnVEb2dZa1NvQzZQSndGNDVNMUR4OGFBNkFnQQ?oc=5",
+    "published_at": "2026-12-15T23:42:56",
+    "score": 14.74,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "President Trump on Nvidia CEO Jensen Huang: \"If you treat him badly enough, I guess he's got the right to go to work for China, doesn't he?\" - X",
+    "summary": "President Trump on Nvidia CEO Jensen Huang: \"If you treat him badly enough, I guess he's got the right to go to work for China, doesn't he?\" X",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1R291Tk4zdzZINk5MZHZWODd4eVg4ai00NkE2ZlBkVmZHdGE1ZkxSTGxaZThhWGNMVUFqaXhzM1huSTNhMUNoMFRJb3ZZdmcwSUwxWE9qWVRzUQ?oc=5",
+    "published_at": "2026-12-15T23:07:15",
+    "score": 14.69,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "BREAKING: The S&P 500 falls -1.2% after reports that Nvidia CEO Jensen Huang “could not attend” the White House G20 dinner tonight. US stocks lost -$800 billion worth of market cap today. - X",
+    "summary": "BREAKING: The S&P 500 falls -1.2% after reports that Nvidia CEO Jensen Huang “could not attend” the White House G20 dinner tonight. US stocks lost -$800 billion worth of market cap today. X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kU0FiLWxCU255MHhjX3JCN0lPWnVUaWRtSFhHU080ZWF0NEhrN0RsbUhEeXJJakZYeXo2WWJ5dXBiN1p1LVlaTWd1Ymlfck45TGg1dGJYamxfSkJmSGpzTTJaVm5EZw?oc=5",
+    "published_at": "2026-12-14T21:05:47",
+    "score": 14.66,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The New York Times",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96 - The New York Times",
+    "summary": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96 The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3eWl5OUl4RmNmbjlMOUlDUS1qeGhTWFUwQW5FZVVkRlJrMG5STVk5SlkwZHZrRjl1ZXpLSFFVbWJvci1TZVJKMVpXRnpkbDNRS3czMl9OalpwaTA5akt0dFVVbXNGNHB2anVCcVlPcjc3dHU4OEM0?oc=5",
+    "published_at": "2026-12-15T22:52:00",
+    "score": 14.66,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Wccftech",
+    "base_bonus": 3.0,
+    "title": "Anthropic’s Dario Amodei Says NVIDIA’s Jensen Huang Fundamentally Misunderstands AI Risks, Warns Chinese Models Could Break Internet Encryption Within 12 Months - Wccftech",
+    "summary": "Anthropic’s Dario Amodei Says NVIDIA’s Jensen Huang Fundamentally Misunderstands AI Risks, Warns Chinese Models Could Break Internet Encryption Within 12 Months Wccftech",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1ZOS2EyZFhGYlpUdk1hLTZlRFNlaE9pcjg4ZjdjaVozX0ZLcWpYM1ZfSjB0c2pGZ3RJVXhJeWMwTlZKSVlZTWxiX2NnWnlEdUR5dFVkcjNZTzJlUWRfUTV3cW9KamNQaTJUbG0xaldLRTFRNzRtZkYySVZHSFJ6VVlsLVhZQUJVTDJKMEEyc21aTFoyTGVZczF5c1ZGSm96eERLN1hiVEdwRGZibjFmSHRTMTJhSS0wNjA2WGZyZUpUT2pKXzBtNXVaWURzQkJtRUpXOFQ0MTdsTGNpY0J0QV9vNFlQR2FZcW84a2g2Ul9hNEFCZTNXNjNENjlPMC1JN2VCdHNSeGJCSVXSAZACQVVfeXFMTTFDOWV4bWMwN3NFRTNCaVlIYmpYN2xFTXpCYndnYUUtOEwzei0xWlJHNzZXZFN2Q21idzJnQ3h5ZWJsR3hub3dVdloxcjNWNzZPRVFDM21XUVF5bFl6VmlteTVJU3hXdlFTQmFVUlR2ME1nQXNTVWNjbG1ya0FiRDJNd2pDbUhXY1JSVGJoU2hPeWFfU1M4RTRzcG1ocW5MWUNwX01QLXptTGVZdmdtWTB4clN0UldnYk4zZG4tWk82blpuM2FMSXZVREtkRXVuWEw1bXd6MjJhUzBfcjY4cTNudHFsNnRDVkxkOWhZTG9vd1ZCWV83WGhWUnZIU1VzSE0tdnktT3RzRDhfZEhZaWw?oc=5",
+    "published_at": "2026-12-14T10:43:26",
+    "score": 14.5,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Defiant",
+    "base_bonus": 3.0,
+    "title": "Trump Says He Spoke With Xi About Nvidia’s Jensen Huang - The Defiant",
+    "summary": "Trump Says He Spoke With Xi About Nvidia’s Jensen Huang The Defiant",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHFmQTR0SVNpd3o1bVRuVHJiY0xhV2Y4ZU5qb2J4c2xCYlc3YnA4VjYyUUs1T1MxYkExekFjb1JkZUdoM2hoNTh2ZXNXZTJKaFNFWVplY2RFdFJiUllVNzdqQ3RaRU91cFYzaXNPck1pVXVMcndWd3dJZEtGN0FLX3RabXpZLTAzV1dHMC1GNlhoaUk?oc=5",
+    "published_at": "2026-12-16T02:04:36",
+    "score": 14.47,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Times of India",
+    "base_bonus": 3.0,
+    "title": "In his third appearance before US lawmakers, Nvidia CEO Jensen Huang, admits, while making a promise: My - The Times of India",
+    "summary": "In his third appearance before US lawmakers, Nvidia CEO Jensen Huang, admits, while making a promise: My The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxObUNFVDBjQk1LdzdQS1NETk5fZlpuTGt1d2RFN2lOOUlhVmZQV2lNVTlRamlGZU9Ma0hQV1B1Tk5nT19hd3cxdnMzVGFWekQzSGZEYUZVbXhYODdHblVUeWNrWmExajZpQ05qeVF1aF81emgyR0VFWHUtWmZzMEhGa1RrX2Q4ZWlxOFl6dHBiWVBUeUFRVXYwRURNb3pnTk5HM1FtRXJObDF3OXdDWFR3T3RiQ2Y1Z0FXNUY0NlloZk4wTkpTLW9vemNHaG5QdVMwRWNtcHlyNG1fSkw2RUVYTkc4dmExLUtkWFRUU3NOVnJjVWc2bWVKOFpCQzVwVzN3TjZiZXVSWjlxeF9VSGZGWnJYbXROWXJlZ1JFN3RPWV8zUkJCNWNONWJlRXhfcU1Dc1dZMEpPY9IBvAJBVV95cUxQLWxZc2w2VHNseERoUzFBWHdwdDRGNTRtbEJka1M1SnhfQlFiV2pYNEpJcGV0eWgxMzl3Q0NHNnROeGNCSGpHY0JHXzNXUGRVUE9hYWtTMGRDOTd1LVNqcVZ4emZHZmtmbjh0czRfNGJaQmJpdFlVQ1ZzamJYVmtsTG80ZkJ0WHlENkJoYnY3NGo1STlCOHljMDJtLUNHSVNTOE94UGk2OUlyR3V0ZXdWcTNjZE9HUWFiaER3elFzMWkxQlJxV281RGUzdGxJaHk4RXc0aGtpN1A2X2tKSzUtb2taQjNza3hkNEVRaFh4dUR0Z3hpeUZWNUYxQzI1bk5GT1M5T1VXR3pWX2NEYnJUY3J6T0RxY0ZfdkJzTWY3cmRvdFVseEMtXzNYcU9CcEw1R04waG9DbXdGaTdi?oc=5",
+    "published_at": "2026-12-16T01:59:00",
+    "score": 14.47,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]
