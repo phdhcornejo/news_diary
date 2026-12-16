@@ -1,25 +1,5 @@
 [
   {
-    "channel": "Social / Leaders",
-    "feed_group": "X / Twitter Business & Finance",
-    "publisher": "X",
-    "base_bonus": 3.5,
-    "title": "SpaceX’s Elon Musk, OpenAI’s Sam Altman, Anthropic’s Dario Amodei, Apple’s Tim Cook and Palantir’s Alex Karp attends Monday’s black-tie dinner. https://t.co/DQvi2kcwMZ - X",
-    "summary": "SpaceX’s Elon Musk, OpenAI’s Sam Altman, Anthropic’s Dario Amodei, Apple’s Tim Cook and Palantir’s Alex Karp attends Monday’s black-tie dinner. https://t.co/DQvi2kcwMZ X",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zNWozbk9jOVR2cUo3M1Q2MjVNc1cwZVVnak1kZFdESzFDZE9QTlV4WEhwSS04Wm45TUF1TzA1V3A0SE5QZWpYZEpWSmdYaERWSlNiVkNqU3E0RWo0NGc?oc=5",
-    "published_at": "2026-12-15T09:59:49",
-    "score": 26.41,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
-      "Anthropic",
-      "Apple",
-      "Elon Musk",
-      "Openai",
-      "Sam Altman",
-      "Tim Cook"
-    ]
-  },
-  {
     "channel": "Corporate / Ecosystem",
     "feed_group": "OpenAI News",
     "publisher": "OpenAI News",
@@ -42,38 +22,19 @@
   },
   {
     "channel": "Social / Leaders",
-    "feed_group": "X / Twitter Business & Finance",
-    "publisher": "X",
-    "base_bonus": 3.5,
-    "title": "US tech leaders, including SpaceX’s Elon Musk, OpenAI’s Sam Altman, and Apple’s Tim Cook, attend the G20 Leaders’ Summit dinner hosted by US President Donald Trump at his Mar-a-Lago resort in Palm Beach, Florida. - X",
-    "summary": "US tech leaders, including SpaceX’s Elon Musk, OpenAI’s Sam Altman, and Apple’s Tim Cook, attend the G20 Leaders’ Summit dinner hosted by US President Donald Trump at his Mar-a-Lago resort in Palm Beach, Florida. X",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TbEh4UEZBTTk0dS1WaGEyaDdvNk0yaHQwT0tOYUNKUW0yRDMyM3lwcW9tRHJPQ0ZHOFFCQkI1blp0c2dKUFRraDhmMXFEU0JVakhyRXZ3dnl0YjduUHp0REI1UE5Nc2RaTHJKYUNzMA?oc=5",
-    "published_at": "2026-12-15T07:02:11",
-    "score": 22.62,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
-      "Apple",
-      "Elon Musk",
-      "Openai",
-      "Sam Altman",
-      "Tim Cook"
-    ]
-  },
-  {
-    "channel": "Social / Leaders",
     "feed_group": "Global CEOs & Megacorps",
-    "publisher": "Hindustan Times",
+    "publisher": "Stocktwits",
     "base_bonus": 3.0,
-    "title": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hindustan Times - Hindustan Times",
-    "summary": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hindustan Times Hindustan Times",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQanYyeVV0azA1Szh0QlJuaklvQ3ZCMG5YNldCY0tGc29jbUtKSlAxVTZzbjN5VDRzay0wR2VocVRZQmgweG80M1JfZERGVmxqZVVwdmhOWHdYNFNWV3ZmbG0xT0k5VC1YTmNtNFRUdGtCUGNTZkdmM0g4bzlqWTFFMDRuYnJJTURYM3hfSXJtLUFfak9FeDNPUEJWNlEwNC1wMkhTXzFzaExDdGt6ampoaG1mZm9ZOVgwaUtDbmlGYk5FQUJ5WS1jSlc3UHpMVThwaDNiTU1ralpqTUVNWWZhM2hCZ05IOWwxRW03SzJYOXpfV2vSAfgBQVVfeXFMT250QlZhOVFEUmZKOVYtNlFQNlA2R1pQeUlQOEs4bFZ4T0Nvbk1pMVktc3o5LXpiZ3JCN0FoT04zQzB5dzk0S1JTeTJkcHA0cmZBbEN3NmIzRDUwUklXd29hbVdDT3VjQjJpWjE4a2E5cHdwNzBENUhKaUVwc3FiMjd1NnFJaHdqWmY2NlJzVkQ3YWo0cFZBRUdPclpBZGZ0NGFWM1JwYkhCRWR2enpYeDNfRlItUl9RdDJiTndydGZod1FEOTRvY3ozWDVjOG1iRUt4ZjJSN0poR3pJdmZMc3hYNzl4NDA0QTJqMmVkazlYTGRnQmlWS2U?oc=5",
-    "published_at": "2026-12-15T14:14:41",
-    "score": 19.32,
+    "title": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - Stocktwits",
+    "summary": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMjkweHVuaHFfU2t6aENYQ3cwS3RCZ3cwLS1wdnNvcGZXTjVHbUt2Q2RoWGtIWnZobHplRlpMVXdYM1U2RjlneENCVmpBSVBMeVF2S1AxQU5tZHVtdmlsS19uQjdSYTd1UnVlc1k1a1BOVWJTLXdocmE3WHZzM2FTclBLc05OQ3hiU2Q2cjBXWldjbTFXSUVBYnd0eHF0SVcyNGR4ZXdBRGd1cEQ3NnYwcFp6bnVSUUJtMkhhb2xaOEpidjhXblpGby1HVnBYVWZOcng4T1BDUVBrbndRaHlpS3g2NFpxRmx0TDhpdnJOeUIxMkhtUFNiQXdIaHhOeDVkTFh1TTdiNWlEUDZ4ejNXa1R4UGI?oc=5",
+    "published_at": "2026-12-16T08:29:32",
+    "score": 20.65,
     "category": "Corporate Strategy & Leadership",
     "matched_entities": [
-      "Anthropic",
+      "Elon Musk",
       "Jensen Huang",
-      "Nvidia"
+      "Sundar Pichai"
     ]
   },
   {
@@ -95,6 +56,103 @@
   },
   {
     "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Times of India",
+    "base_bonus": 3.0,
+    "title": "Jamie Dimon is not happy paying Anthropic, OpenAI and other AI labs for protection against cyberattacks; - The Times of India",
+    "summary": "Jamie Dimon is not happy paying Anthropic, OpenAI and other AI labs for protection against cyberattacks; The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQWlphcDRaNHlJenVBUldxZW9qNDJxUnFhNG9nd0VVd3dtWXV5eThjRjFQTzVCdmlTVjU0aFpxU2Q1a0xSZzFQNndsMm1GTnNGcFVlRTk1ZUEtU3BUcUpaYVVoa3FYYW5kYWMxbWhPUDFXbEFTZ2h0MXplRlFVcUFGeGVLU0xCZ0RlMzVwWkxtSmNNZUFGaGU0QjdJVDJ3RW0tamxyaGI3Sy1Cd3FlWUEyeHU2NzJvalpyb0hqbi1pdFVveU5id1F1QkpkZ3ZDSjk0WWlCUjFhUTRQaFU4d3pFYU93UDF0MFdINEhSeXFyYW9HbE9xZTJoMDlQeUhvNkpsZzI5ODdjMnJESl9OQzIzY2M1MjBIWkRFNTlVanhNbFZVWlp5UmtaVnp4UDZuZk9QU2ZoWnZISjBRTTJqY2V4X3JKOVlsc25xVURCakIySE5sc25rcHU0cUV6Vng3WnFhNzMwWF9ZX01Kd3cwUGZudkZoZEJRVGw5eHpBTzZlLS1vOVlVa1ZJWmJ5Ry1lTElhcjZMQ1Y3MNIBnANBVV95cUxNdndwMHNxbmUybGI0SjAyTTM2WHNvU2xaVjBYN3AxZjA3M29oWFVzU3g0ajFyV0ZaTlNXYVNJbVZhVmJ0U2pJV2R2UWMwMVNubkV5eHBfay1lSDdHS1hJb0owYk5WaXZmeHBJVnlVdHlhSjZLRkJNbndtN2x4cENHQWtkZ1lVdzBvVzB2dl9EdTRsVlBxTm9ZeUY4T0o5bTlVQXpvSW9LbmNHMFZIRFZOMGsxUTM5N2I0TXRKZm5hcTRTNWpoQm1UdkJDdHBUWjBpVWNhUTdLOVM1d1N1aHBTeVMtRm5CNGlPNENDV3ZXNGdsR191MWpwZEdjNWpzVnE0X2cxVkR4Qml6WmdRU2lJRk1tQ1dDXzBTOU5CQS12UVRnSzIzWDNLN19BUDBsTTFzQWI0Z3ZhWjR0YVdxNFg0c0V6WG40NWp3VlNJUnZRTkhQOTYwb3JJWUphYUh3MFd6UEZXaHZQMjNRR19DS0RWNnRkQ3VDNmFiMmJtbGNMTHVzSUE2dFdOODVxS0Y4c3RBUi1DQWc2YXFYZmFD?oc=5",
+    "published_at": "2026-12-16T10:20:00",
+    "score": 17.33,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jamie Dimon",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "WATCH: Nvidia CEO Jensen Huang reportedly admitted to having multiple affairs with foreign nationals last week. The company's shares are now down 50% from their record-high close in early October. Can Huang still lead the chipmaker? https://t.co/nkbiJpq - X",
+    "summary": "WATCH: Nvidia CEO Jensen Huang reportedly admitted to having multiple affairs with foreign nationals last week. The company's shares are now down 50% from their record-high close in early October. Can Huang still lead the chipmaker? https://t.co/nkbiJpq X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CbTk4Vk9ub3hTbTRiYkhJMS1heDFOZHNkZ0JLU2xoM2FVaUNYaGZOQlptaXRkbkdJNDhQWVE1TnlwdUtabXhKSURsaUFkSEg3emRpOVlVRmRRc05VUlB0Sw?oc=5",
+    "published_at": "2026-12-16T13:30:00",
+    "score": 17.14,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "International Business Times Australia",
+    "base_bonus": 3.0,
+    "title": "Will Jensen Huang Be Ousted Again? Kalshi Traders Now See Over 50% Odds Nvidia CEO Is Gone Before 2028 - International Business Times Australia",
+    "summary": "Will Jensen Huang Be Ousted Again? Kalshi Traders Now See Over 50% Odds Nvidia CEO Is Gone Before 2028 International Business Times Australia",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdHZMSHppRHQ5dzFHRUxaSWhBSlMxQmVBRU5GajZFWDh6YS1Qb1A4ZG8zZlZUazAzUUFxRFZWZlIwaDh1cWZWUEprQ3NsbzhGRldNRFhFUGN2dFNfMUkwZmVQSE1fakdPb29oRENBVFB0TjFib3NZZENDVl94Y0hvcWN3anE4R3RheDc2YXNJdmJpQQ?oc=5",
+    "published_at": "2026-12-16T15:57:54",
+    "score": 16.88,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "A Jensen Huang lookalike contest in San Francisco on Saturday went to retired engineer Domingo de la Serna, who took home $100. Most entrants stuck with the Nvidia CEO's trademark leather jacket. https://t.co/XJ33Qu0k3Z - X",
+    "summary": "A Jensen Huang lookalike contest in San Francisco on Saturday went to retired engineer Domingo de la Serna, who took home $100. Most entrants stuck with the Nvidia CEO's trademark leather jacket. https://t.co/XJ33Qu0k3Z X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TdzFjVE9WLWJEVDR2MF9rNDNvaVQ0M2RpcFRMQmMtRkJKYVJ2S3JyYVVfLVJ6aXo5OFVFX2RiYjg1V3B0eWhoSHVXQ19GRXlHdzA5aTFtOHM0UGFqVXRxS3hoTHJnVlk?oc=5",
+    "published_at": "2026-12-16T07:45:09",
+    "score": 16.58,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Livemint",
+    "base_bonus": 3.0,
+    "title": "Nvidia shares down 45% since affair row! How Jensen Huang's new revelations, China chip halt will impact shares' future? - Livemint",
+    "summary": "Nvidia shares down 45% since affair row! How Jensen Huang's new revelations, China chip halt will impact shares' future? Livemint",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcTRNSzhtanNHRzhBRjRKdWJxczF2VS1jSm8zZ05sSS1fYTRjLVBSSkd6NWhPa3psV1ZNdjVLdFBxUGZ5eWZnU3dETnMwZUJ2YmRGRDEzTG1jNVlIYV9YTzhOdEU2b2E2S2hZcm9ueW5JeEdyZXFPUlBBS3g1ZlVNdHRiLVFnbEs2dmNJYlY5cVRudG5hQnVnN0FwV1lJR1NteXNVdWJwQWotRG9DcmhhT19FZmh5b2tOaTVHTENfTThCSWZhV21iYnpjUTBRaTRzQ3pjcHlaaDlSM25CM0IwQ3pVMDVKNnFwQ3RhdUpWOHVKUHA3NE1KeHBfdFBvVHJFM2wxXzV1TWptbkxwNUdvYnJR0gGXAkFVX3lxTFB2RGtfb0FUbExUbVJzWUNNa2JkVFFKR1NPUFpGLTNEYzVocVNxTjRWeG5HX3VDak15ZmVWZ3o4SWtRb2VoWGV4cHlCdFR3QkZWY3pydXQxRzBMZ2wyd29SMnV0ZU5oSlVJc2VPYWpOYzFfbWhGdTh5N1o0SHNCdEhHRkIybndGaDIySWhsQ00yNmJxZ1BqcFIxX0EwSjZHR3QzTjQtUWIzdHBFRHBDUGY2WHk3Z2pmcXNlcG43YU54eGRTRG5FdGVFUG5PME1mQmZtUGhVTERmUTI5anVBVWgtb0YzLVlYLWpGSzdxbEdxS2ZRQmNwVVE5YkN6SHN6ZHZaZWlVNGo5Z0FtUk81U0FBRTJYNVY4dw?oc=5",
+    "published_at": "2026-12-16T11:27:36",
+    "score": 16.44,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "NVIDIA CEO Jensen Huang Disclosed More Extramarital Affairs to US Lawmakers, Reports Say On 1 December, NVIDIA co-founder and CEO Jensen Huang faced a direct question in the US Congress. Since 1 January 2023, had he had an affair with any forei - X",
+    "summary": "NVIDIA CEO Jensen Huang Disclosed More Extramarital Affairs to US Lawmakers, Reports Say On 1 December, NVIDIA co-founder and CEO Jensen Huang faced a direct question in the US Congress. Since 1 January 2023, had he had an affair with any forei X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vNkZTckF1Yk5EWFB3ZXZWLUVBOVFRVW1ZcGZVN3laeWFFZ3c5VTcyVktkdXlPRzBRa2Y1cTRGTEkzYmhLcG5DOU1sY2R0SlZJXzFDUTZKOEZWb0w1c3M3MURTQ2s?oc=5",
+    "published_at": "2026-12-16T04:44:17",
+    "score": 16.28,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
     "feed_group": "X / Twitter Business & Finance",
     "publisher": "X",
     "base_bonus": 3.5,
@@ -102,12 +160,44 @@
     "summary": "JUST IN: 🇺🇸 JPMorgan CEO Jamie Dimon and Microsoft President Brad Smith warn AI cyberattacks could disrupt critical infrastructure, including banks and tech companies. X",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IcHp4T1VHdUNyZHNacWVXZDkyckh0RTBvcDIwRnA5TjR1dUotcS10WmV2RjJCYkt4WVRrRVNOQW9wOG0xcl9xMm5hVE5sQUpkYno3SWU5S2pxbXM5S2Nxd0dB?oc=5",
     "published_at": "2026-12-15T14:39:53",
-    "score": 17.36,
+    "score": 15.92,
     "category": "Finance & Capital Markets",
     "matched_entities": [
       "Jamie Dimon",
       "Jpmorgan",
       "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The National",
+    "base_bonus": 3.0,
+    "title": "Nvidia sinks 50% from peak as questions on Jensen Huang's future spooks investors - The National",
+    "summary": "Nvidia sinks 50% from peak as questions on Jensen Huang's future spooks investors The National",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcC14YzI4MmNvMkVwSVdlTXdSVVdVejlkbWxBTzk2UEc1ellIWWJNT3lJdEk2cWNYZU4yQk5XYS1pdkJFa1JRSkRncmZBTDNIakEtMmJTYnpNU2tmTzNhaFB6V3lKUjF2aF9NaU9RUVpZa2dVbWI5SVNTSC1iekJBckw5S3dWdklMSE16M21ETVIxUDFoU2VKSjZJUVdDdnFPNUd6ZTBJdF9JUEZPdlhDUTdleHVEemhBUnZmU2FKdUxzSFppZHNmVDRfU0pMay1tUU82NXBxSQ?oc=5",
+    "published_at": "2026-12-16T05:39:07",
+    "score": 15.87,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Hindustan Times",
+    "base_bonus": 3.0,
+    "title": "‘Get some sleep over Christmas’: Anthropic co-founder predicts dramatic AI progress in 2027, Elon Musk agrees | Trending - Hindustan Times",
+    "summary": "‘Get some sleep over Christmas’: Anthropic co-founder predicts dramatic AI progress in 2027, Elon Musk agrees | Trending Hindustan Times",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbTJaT2c3cTQ5R2tNVTlaS2JhMGJUZU9vWmNOZEZlQTV6LUNyU3FUeExtWUlRcTF6MTJtek9ZelI4b0J4UTlZbVJONUhaWWpRbXFhSFZ1OWxjeV9oNXgtSS1IQnZoa29FY0NyVUJKN09GS245clR5dTRUdFdTUUFsVjh6Y01VT1J0YldFamJOa3dYckFOOXRuWXhpX2d0SmZjWlRLeFBYNTFNU2NRZ2gxVHhYVE41NlRqc1c0OFgxT3NzWUlQSkdWUTdzNl9OREVSLWdfbDc2RG1SRTJtU0tLb25KektMWlhsWEE3bHRLd244TU5CaktnUEpn0gH_AUFVX3lxTFBNTm5Qdm9hdU16cXdvb3RfNlppZ3BTcmVnZWlnYV9kVTd3eXhaeW9QcC1ObzJ4d2V4eVR6TzZXcHh3QXVYeWRkbUVUdlBveFE1TFhQQ1dEOEdJU1o5SmJ5d2NHUHhVeEhuOHpLTFZsU01uVjlEVmJtU3loekt4bmRXdXlDMFhqdmJrUnhENm8wZVgzU2Voa1ZLbzRNLV9mMGk3cjZuNWpFUGlRWHJ3UVBGMG5yWDBrcE5iX0J4Zi1vYWxOLUJjYWR3RzJHZGhCaXlWamcyempZYnNJVDIzWGE3ZmlzMVhCcm1vN0lDcDJjemtob2owYjBLWUJuOEgzSQ?oc=5",
+    "published_at": "2026-12-16T15:03:10",
+    "score": 15.79,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Anthropic",
+      "Elon Musk"
     ]
   },
   {
@@ -119,60 +209,11 @@
     "summary": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High https://t.co/r7d5JPEHHo X",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wVE5NdzloYTlvSzhoN1VCeFpFcGYwc2tpNDdydVNUNGxjeVBOeVZTVDg3bmRDS3lXSEhlcmpCczNDbGlHMEZwcnNNMWhCblBkYmRtbHhBejNFcU0?oc=5",
     "published_at": "2026-12-15T21:55:07",
-    "score": 17.07,
+    "score": 15.62,
     "category": "Corporate Strategy & Leadership",
     "matched_entities": [
       "Jensen Huang",
       "Nvidia"
-    ]
-  },
-  {
-    "channel": "Social / Leaders",
-    "feed_group": "Global CEOs & Megacorps",
-    "publisher": "Forbes",
-    "base_bonus": 3.0,
-    "title": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High - Forbes",
-    "summary": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High Forbes",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdk1MQUlWWm1yU1RDZWttS3NodUg0YzBaRVdEbWFadS1QeU9od2hhamdXOTVibkhvN1QxQXZWZjhHYkpHVkdIUGlXMXVROTZKU0JRcGtHVUsyLW95Q2t5REtwWVBPdjlzQm4zSGtiTkdGMFZ3cUpFVWRiQk9KaUk1cjJIZllZZ0lmY3pfMllNSEllbVdnNVIzTzhRZjUzWDlCOWkzbVdkWE9wR1dPRXUyaVVuaF83ME1zdFM3RlM2QlQweklKVkFpOVprTmI4Rmc?oc=5",
-    "published_at": "2026-12-15T21:50:32",
-    "score": 16.56,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
-      "Jensen Huang",
-      "Nvidia"
-    ]
-  },
-  {
-    "channel": "Social / Leaders",
-    "feed_group": "Global CEOs & Megacorps",
-    "publisher": "Yahoo Finance",
-    "base_bonus": 3.0,
-    "title": "What Is a $1,000 Investment in Warren Buffett's Berkshire Hathaway Made 20 Years Ago Worth Today? - Yahoo Finance",
-    "summary": "What Is a $1,000 Investment in Warren Buffett's Berkshire Hathaway Made 20 Years Ago Worth Today? Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNREE0N1llOHh1aU9GUkFsaEhiR0xDVG1lTTNKOEhwZzhGUldCOXhKeGJ1dFhOVUNld1NQZmlJZmdhbTF4d2x4SFdxcmM5ZV9sYXF2YmNCM0VIRWVIT0pnZ2NPeV9mRzZZX2RYZnZ0cG1BTUFDYW9HNU9YeVctOGMzRlFJRVFseWY4RTBqYktfWmdjb3dOdV9oMUgzdDh1UQ?oc=5",
-    "published_at": "2026-12-15T14:03:12",
-    "score": 16.31,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
-      "Berkshire Hathaway",
-      "Warren Buffett"
-    ]
-  },
-  {
-    "channel": "Social / Leaders",
-    "feed_group": "Global CEOs & Megacorps",
-    "publisher": "Benzinga",
-    "base_bonus": 3.0,
-    "title": "Jensen Huang Reportedly Sits Out Trump’s Mar-a-Lago Dinner While Elon Musk, Tim Cook, Altman May Attend - Benzinga",
-    "summary": "Jensen Huang Reportedly Sits Out Trump’s Mar-a-Lago Dinner While Elon Musk, Tim Cook, Altman May Attend Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObmxFUWVMcVJ3SDVsUFIzQ0RWcnh5cHUwRnQyclV1SkNxb3dxcUhLdUFPdURxbW82dm1idV8xYThGUGZzdmpORnY5MUlfMDY1VFhpUXBOaE5CcWIzWjhQY0hXZFVGMFZPcnpJbDNvWWxLWkNodnpyWFpTVWlCR0JrT2NKODF1Q1Aza3c?oc=5",
-    "published_at": "2026-12-15T05:28:36",
-    "score": 15.97,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
-      "Elon Musk",
-      "Jensen Huang",
-      "Tim Cook"
     ]
   },
   {
@@ -193,19 +234,35 @@
   },
   {
     "channel": "Social / Leaders",
-    "feed_group": "X / Twitter Business & Finance",
-    "publisher": "X",
-    "base_bonus": 3.5,
-    "title": "Sam Altman, Elon Musk, Dario Amodei, Tim Cook -- Billionaires flock to Mar-a-Lago to share \"colossal crab cocktail\" with global leaders. By @katierogers and myself reporting from Miami/Doral at the G20 https://t.co/7Y0KYh227E - X",
-    "summary": "Sam Altman, Elon Musk, Dario Amodei, Tim Cook -- Billionaires flock to Mar-a-Lago to share \"colossal crab cocktail\" with global leaders. By @katierogers and myself reporting from Miami/Doral at the G20 https://t.co/7Y0KYh227E X",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vZndXSUxpNjRtZTdsODBfTEQ0T3NtZ3RvNElRR3lFdDdNdUNEalAxTE1tZHBiT055NlVCTVZjVkx0Q1A0ZFNkLURfV1RvQWtqYkR1SGZfUENTRHJHR3Q3dHMwVQ?oc=5",
-    "published_at": "2026-12-15T00:12:46",
-    "score": 15.46,
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Forbes",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High - Forbes",
+    "summary": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High Forbes",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdk1MQUlWWm1yU1RDZWttS3NodUg0YzBaRVdEbWFadS1QeU9od2hhamdXOTVibkhvN1QxQXZWZjhHYkpHVkdIUGlXMXVROTZKU0JRcGtHVUsyLW95Q2t5REtwWVBPdjlzQm4zSGtiTkdGMFZ3cUpFVWRiQk9KaUk1cjJIZllZZ0lmY3pfMllNSEllbVdnNVIzTzhRZjUzWDlCOWkzbVdkWE9wR1dPRXUyaVVuaF83ME1zdFM3RlM2QlQweklKVkFpOVprTmI4Rmc?oc=5",
+    "published_at": "2026-12-15T21:50:32",
+    "score": 15.11,
     "category": "Corporate Strategy & Leadership",
     "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Bill Ackman Calls SpaceX 'Most Differentiated' Among OpenAI, Anthropic, Says He 'Wouldn't Bet Against' Elon Musk - Yahoo Finance",
+    "summary": "Bill Ackman Calls SpaceX 'Most Differentiated' Among OpenAI, Anthropic, Says He 'Wouldn't Bet Against' Elon Musk Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTG9GRjhxYjdRSzk4UUVjSjY4dlJuZ3JkVmg5VDBCaGdTSExkd3ltbm9mcFVtV2o0eGUzM09yUWNDSXMtWDJSVVN0VW15N2xMWFdsS2s5Z1FSYlNSLS1leWRQTmJBR3lzb0dfLVFGbUViSURVMHU0SFFxcjdxc0hQeWdvUWFNbUxMRGNvaGxLbkRnU1RKZlpoaG93?oc=5",
+    "published_at": "2026-12-15T21:30:05",
+    "score": 15.08,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
       "Elon Musk",
-      "Sam Altman",
-      "Tim Cook"
+      "Openai"
     ]
   },
   {
@@ -230,11 +287,11 @@
     "feed_group": "X / Twitter Business & Finance",
     "publisher": "X",
     "base_bonus": 3.5,
-    "title": "After Nvidia CEO Jensen Huang left both Democratic and Republican lawmakers outraged by his lack of judgment in having an extramarital affair with a suspected Chinese spy, senators are about to turn their attention to Commerce Secretary Howard Lutnick. - X",
-    "summary": "After Nvidia CEO Jensen Huang left both Democratic and Republican lawmakers outraged by his lack of judgment in having an extramarital affair with a suspected Chinese spy, senators are about to turn their attention to Commerce Secretary Howard Lutnick. X",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5TTgzQl9DaXMtMXdoVDgtNmNfMFBneGU0Y2VEY3JackxQY2xMR1pDbUhIbzBySmp0SlNFTXp1ckVOTEMydEI0Sk1yeDZlc20tYVZ4OXRfNmx6aGc?oc=5",
-    "published_at": "2026-12-16T02:00:07",
-    "score": 14.97,
+    "title": "What’s next for Nvidia CEO Jensen Huang? The tech giant was on top of the world before revelations of an affair with an alleged Chinese spy rocked the company. In Businessweek’s The Year Ahead issue, reporters dive into the future of Nvidia and Huang, an - X",
+    "summary": "What’s next for Nvidia CEO Jensen Huang? The tech giant was on top of the world before revelations of an affair with an alleged Chinese spy rocked the company. In Businessweek’s The Year Ahead issue, reporters dive into the future of Nvidia and Huang, an X",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUVDZERWIyZldQZGN3VThUaUhoendfYVJhN0dTcjNuc3hmcGVZajkwX3V1QUhwZHhHUEVmN19uYi1zMkliYWlxNUtwTHdmOG5pRVQwODRR?oc=5",
+    "published_at": "2026-12-16T16:36:38",
+    "score": 14.94,
     "category": "Corporate Strategy & Leadership",
     "matched_entities": [
       "Jensen Huang",
@@ -246,11 +303,11 @@
     "feed_group": "X / Twitter Business & Finance",
     "publisher": "X",
     "base_bonus": 3.5,
-    "title": "Nvidia chief executive Jensen Huang acknowledged during a closed-door congressional hearing last week that he had more extramarital affairs with foreign nationals than he had previously disclosed, according to The New York Times. Read our live coverag - X",
-    "summary": "Nvidia chief executive Jensen Huang acknowledged during a closed-door congressional hearing last week that he had more extramarital affairs with foreign nationals than he had previously disclosed, according to The New York Times. Read our live coverag X",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxYjU5b2RtQ2tqcVFvdmdlTWR5T0lNVm10Q3NRQ1FwVXg1eHBNU0dRNTFTRzR1b2pBbkw0TFIzMnNIREJ1bnlvbk9vazBUbHdNak13Y2JyZTgwZFk2a1hJRHR4bVQwYlk?oc=5",
-    "published_at": "2026-12-16T01:24:50",
-    "score": 14.91,
+    "title": "Let Jensen Huang win the AI race. If Sen. Elizabeth Warren wants to control Nvidia, she should buy shares and seek a seat on the board, writes T.J. Rodgers https://t.co/54MJAdKeBY - X",
+    "summary": "Let Jensen Huang win the AI race. If Sen. Elizabeth Warren wants to control Nvidia, she should buy shares and seek a seat on the board, writes T.J. Rodgers https://t.co/54MJAdKeBY X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PaXRBbGtxZUctdkN6TXhfZmMzNEd6ek5UOVRsSzRxUlpPckJvTEJ1N3FYTjhSZk5ZeWNGUnJHSnR2SjVBdXN5Y1JvZU9PYThqazgzZ00xVHc4WVBhWlN6Rg?oc=5",
+    "published_at": "2026-12-16T16:29:03",
+    "score": 14.93,
     "category": "Corporate Strategy & Leadership",
     "matched_entities": [
       "Jensen Huang",
@@ -262,60 +319,13 @@
     "feed_group": "X / Twitter Business & Finance",
     "publisher": "X",
     "base_bonus": 3.5,
-    "title": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang reportedly admitted to having “additional extramarital affairs” with at least two foreign nationals during a classified congressional hearing last week, per NYT. This reportedly included at least one woman in Taiw - X",
-    "summary": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang reportedly admitted to having “additional extramarital affairs” with at least two foreign nationals during a classified congressional hearing last week, per NYT. This reportedly included at least one woman in Taiw X",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56RnI4UDQ1RVlPMXA3WVlYb25WUWxFVXBCc3E3RDJYSzFCczExLXQzVVA5QW00Y3I3Ym8zZ3loY09lU254OXdDZ2poeFltRkxZcEQ4eWJDZkhkQnNsbGNhWW0xX0JRQQ?oc=5",
-    "published_at": "2026-12-16T00:53:30",
-    "score": 14.86,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
-      "Jensen Huang",
-      "Nvidia"
-    ]
-  },
-  {
-    "channel": "Social / Leaders",
-    "feed_group": "X / Twitter Business & Finance",
-    "publisher": "X",
-    "base_bonus": 3.5,
-    "title": "#FPJEditPage | Jensen Huang’s return to the helm of Nvidia has turned an extraordinary corporate episode into a question that reaches well beyond Silicon Valley, writes Kalyani Srinath Read article: https://t.co/fT4rwygZGf #JensenHuang #China #Nvidia #Co - X",
-    "summary": "#FPJEditPage | Jensen Huang’s return to the helm of Nvidia has turned an extraordinary corporate episode into a question that reaches well beyond Silicon Valley, writes Kalyani Srinath Read article: https://t.co/fT4rwygZGf #JensenHuang #China #Nvidia #Co X",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yOU8xcjhOa2Fwb1I1Mm1vS1RTOUIzX0w3R1ZVUGNzSGEyOWpFeEJsbGtQNGpvTHVzOFY3ZFJfam5FUDd4Zkk1THE3OUM3WVRTV0xLQkN3WFpyVU42Y2c?oc=5",
-    "published_at": "2026-12-16T00:53:03",
-    "score": 14.86,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
-      "Jensen Huang",
-      "Nvidia"
-    ]
-  },
-  {
-    "channel": "Corporate / Ecosystem",
-    "feed_group": "TechCrunch Startups & Venture",
-    "publisher": "TechCrunch Startups & Venture",
-    "base_bonus": 2.5,
-    "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-    "summary": "The fund will value Stripe at $159 billion.",
-    "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-    "published_at": "2026-12-15T18:44:04",
-    "score": 14.76,
+    "title": "Bets on Jensen Huang leaving Nvidia surge after fresh Congressional testimony $NVDA #business #markets #trading https://t.co/Pbnr8UzouN - X",
+    "summary": "Bets on Jensen Huang leaving Nvidia surge after fresh Congressional testimony $NVDA #business #markets #trading https://t.co/Pbnr8UzouN X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BTnM2cmx4MEY4Vk1qWmJIYk5nTFU5T29pWUhpZGhGdmtOcm9Fd2x5NmZJSUdiWDlhNmlYSmdQU0J1ZkFKdnFranNCUE5ZZHh2dnM1dGY2RE9ZZ3N6ckhMTGd3OA?oc=5",
+    "published_at": "2026-12-16T15:35:02",
+    "score": 14.84,
     "category": "Finance & Capital Markets",
     "matched_entities": [
-      "Sequoia"
-    ]
-  },
-  {
-    "channel": "Social / Leaders",
-    "feed_group": "X / Twitter Business & Finance",
-    "publisher": "X",
-    "base_bonus": 3.5,
-    "title": "BREAKING: Trump on why he wanted Jensen Huang back at Nvidia, $NVDA: \"I watched Lehman take down a stock market. I don't want to be Herbert Hoover.\" \"The board did it. I didn't do it.\" In November, Trump said of the board: \"I convinced them.\" - X",
-    "summary": "BREAKING: Trump on why he wanted Jensen Huang back at Nvidia, $NVDA: \"I watched Lehman take down a stock market. I don't want to be Herbert Hoover.\" \"The board did it. I didn't do it.\" In November, Trump said of the board: \"I convinced them.\" X",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QQjduaUtqZVBZZF9PQVlWZnQ2S0lzNS1uV2cyaTFoZ3dReGpCQkxSSHFHS1hDLTNPSVp1cVJNOElDZlNiWVFjSWZZVnVEb2dZa1NvQzZQSndGNDVNMUR4OGFBNkFnQQ?oc=5",
-    "published_at": "2026-12-15T23:42:56",
-    "score": 14.74,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
       "Jensen Huang",
       "Nvidia"
     ]
@@ -325,11 +335,11 @@
     "feed_group": "X / Twitter Business & Finance",
     "publisher": "X",
     "base_bonus": 3.5,
-    "title": "President Trump on Nvidia CEO Jensen Huang: \"If you treat him badly enough, I guess he's got the right to go to work for China, doesn't he?\" - X",
-    "summary": "President Trump on Nvidia CEO Jensen Huang: \"If you treat him badly enough, I guess he's got the right to go to work for China, doesn't he?\" X",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1R291Tk4zdzZINk5MZHZWODd4eVg4ai00NkE2ZlBkVmZHdGE1ZkxSTGxaZThhWGNMVUFqaXhzM1huSTNhMUNoMFRJb3ZZdmcwSUwxWE9qWVRzUQ?oc=5",
-    "published_at": "2026-12-15T23:07:15",
-    "score": 14.69,
+    "title": "Nvidia CEO Jensen Huang disclosed more affairs with foreign nationals during a closed-door hearing with US lawmakers last week, the New York Times reported https://t.co/zGNChDkODJ - X",
+    "summary": "Nvidia CEO Jensen Huang disclosed more affairs with foreign nationals during a closed-door hearing with US lawmakers last week, the New York Times reported https://t.co/zGNChDkODJ X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5cE0tVjdadS0taEE4MC1YWlV5Y29TYjJtVlJlYlRKa24tdTZEV1h0dlVLeUVxMEpNUFRJNk8zZXJHcG5tRExGMl8waDM5UG5zdWhmNVpUYnBLYnlJMlU5d1pn?oc=5",
+    "published_at": "2026-12-16T14:50:38",
+    "score": 14.77,
     "category": "Corporate Strategy & Leadership",
     "matched_entities": [
       "Jensen Huang",
@@ -341,11 +351,11 @@
     "feed_group": "X / Twitter Business & Finance",
     "publisher": "X",
     "base_bonus": 3.5,
-    "title": "BREAKING: The S&P 500 falls -1.2% after reports that Nvidia CEO Jensen Huang “could not attend” the White House G20 dinner tonight. US stocks lost -$800 billion worth of market cap today. - X",
-    "summary": "BREAKING: The S&P 500 falls -1.2% after reports that Nvidia CEO Jensen Huang “could not attend” the White House G20 dinner tonight. US stocks lost -$800 billion worth of market cap today. X",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kU0FiLWxCU255MHhjX3JCN0lPWnVUaWRtSFhHU080ZWF0NEhrN0RsbUhEeXJJakZYeXo2WWJ5dXBiN1p1LVlaTWd1Ymlfck45TGg1dGJYamxfSkJmSGpzTTJaVm5EZw?oc=5",
-    "published_at": "2026-12-14T21:05:47",
-    "score": 14.66,
+    "title": "President Trump says no Jensen Huang powering the AI boom at Nvidia would equate to a potential US depression. \"I don't want to be Herbert Hoover,\" Trump told reporters at the G20 meeting. - X",
+    "summary": "President Trump says no Jensen Huang powering the AI boom at Nvidia would equate to a potential US depression. \"I don't want to be Herbert Hoover,\" Trump told reporters at the G20 meeting. X",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43Qk1nT1JRUmRwYk9uY1N4ZXpYSDN1aG9wTVhKSFluRVJidGcyWnc4M3c2bXdET0xQYjFzUXdhVmplMG9YV0JHU2N2YWFqWFF5QlBZZzhrdXh0UnljSGpaTUhUbWQ3NVcwbVY4cWhn?oc=5",
+    "published_at": "2026-12-16T14:45:10",
+    "score": 14.76,
     "category": "Corporate Strategy & Leadership",
     "matched_entities": [
       "Jensen Huang",
@@ -354,47 +364,14 @@
   },
   {
     "channel": "Social / Leaders",
-    "feed_group": "Global CEOs & Megacorps",
-    "publisher": "The New York Times",
-    "base_bonus": 3.0,
-    "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96 - The New York Times",
-    "summary": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96 The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3eWl5OUl4RmNmbjlMOUlDUS1qeGhTWFUwQW5FZVVkRlJrMG5STVk5SlkwZHZrRjl1ZXpLSFFVbWJvci1TZVJKMVpXRnpkbDNRS3czMl9OalpwaTA5akt0dFVVbXNGNHB2anVCcVlPcjc3dHU4OEM0?oc=5",
-    "published_at": "2026-12-15T22:52:00",
-    "score": 14.66,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
-      "Berkshire Hathaway",
-      "Warren Buffett"
-    ]
-  },
-  {
-    "channel": "Social / Leaders",
-    "feed_group": "Global CEOs & Megacorps",
-    "publisher": "Wccftech",
-    "base_bonus": 3.0,
-    "title": "Anthropic’s Dario Amodei Says NVIDIA’s Jensen Huang Fundamentally Misunderstands AI Risks, Warns Chinese Models Could Break Internet Encryption Within 12 Months - Wccftech",
-    "summary": "Anthropic’s Dario Amodei Says NVIDIA’s Jensen Huang Fundamentally Misunderstands AI Risks, Warns Chinese Models Could Break Internet Encryption Within 12 Months Wccftech",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1ZOS2EyZFhGYlpUdk1hLTZlRFNlaE9pcjg4ZjdjaVozX0ZLcWpYM1ZfSjB0c2pGZ3RJVXhJeWMwTlZKSVlZTWxiX2NnWnlEdUR5dFVkcjNZTzJlUWRfUTV3cW9KamNQaTJUbG0xaldLRTFRNzRtZkYySVZHSFJ6VVlsLVhZQUJVTDJKMEEyc21aTFoyTGVZczF5c1ZGSm96eERLN1hiVEdwRGZibjFmSHRTMTJhSS0wNjA2WGZyZUpUT2pKXzBtNXVaWURzQkJtRUpXOFQ0MTdsTGNpY0J0QV9vNFlQR2FZcW84a2g2Ul9hNEFCZTNXNjNENjlPMC1JN2VCdHNSeGJCSVXSAZACQVVfeXFMTTFDOWV4bWMwN3NFRTNCaVlIYmpYN2xFTXpCYndnYUUtOEwzei0xWlJHNzZXZFN2Q21idzJnQ3h5ZWJsR3hub3dVdloxcjNWNzZPRVFDM21XUVF5bFl6VmlteTVJU3hXdlFTQmFVUlR2ME1nQXNTVWNjbG1ya0FiRDJNd2pDbUhXY1JSVGJoU2hPeWFfU1M4RTRzcG1ocW5MWUNwX01QLXptTGVZdmdtWTB4clN0UldnYk4zZG4tWk82blpuM2FMSXZVREtkRXVuWEw1bXd6MjJhUzBfcjY4cTNudHFsNnRDVkxkOWhZTG9vd1ZCWV83WGhWUnZIU1VzSE0tdnktT3RzRDhfZEhZaWw?oc=5",
-    "published_at": "2026-12-14T10:43:26",
-    "score": 14.5,
-    "category": "Corporate Strategy & Leadership",
-    "matched_entities": [
-      "Anthropic",
-      "Jensen Huang",
-      "Nvidia"
-    ]
-  },
-  {
-    "channel": "Social / Leaders",
-    "feed_group": "Global CEOs & Megacorps",
-    "publisher": "The Defiant",
-    "base_bonus": 3.0,
-    "title": "Trump Says He Spoke With Xi About Nvidia’s Jensen Huang - The Defiant",
-    "summary": "Trump Says He Spoke With Xi About Nvidia’s Jensen Huang The Defiant",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHFmQTR0SVNpd3o1bVRuVHJiY0xhV2Y4ZU5qb2J4c2xCYlc3YnA4VjYyUUs1T1MxYkExekFjb1JkZUdoM2hoNTh2ZXNXZTJKaFNFWVplY2RFdFJiUllVNzdqQ3RaRU91cFYzaXNPck1pVXVMcndWd3dJZEtGN0FLX3RabXpZLTAzV1dHMC1GNlhoaUk?oc=5",
-    "published_at": "2026-12-16T02:04:36",
-    "score": 14.47,
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia CEO Jensen Huang admitted he had more affairs with foreign nationals than he previously disclosed, according to The New York Times. He revealed the affairs during a classified congressional hearing last week, the Times reported, where he acknowl - X",
+    "summary": "Nvidia CEO Jensen Huang admitted he had more affairs with foreign nationals than he previously disclosed, according to The New York Times. He revealed the affairs during a classified congressional hearing last week, the Times reported, where he acknowl X",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44RVc3YkdWRXZKOVA2RHE1REx2LWp0WU9HVnIxYVBpRl9fajBPYjNDZkh1R1F0UTdJZk9FOVVNMlJiTkl5dFNGNzJNUnpJNTRSc1gxRU1CVXI0MzB6VFNHY2ZUQU94MFFxX1VQSA?oc=5",
+    "published_at": "2026-12-16T14:20:19",
+    "score": 14.72,
     "category": "Corporate Strategy & Leadership",
     "matched_entities": [
       "Jensen Huang",
@@ -403,14 +380,30 @@
   },
   {
     "channel": "Social / Leaders",
-    "feed_group": "Global CEOs & Megacorps",
-    "publisher": "The Times of India",
-    "base_bonus": 3.0,
-    "title": "In his third appearance before US lawmakers, Nvidia CEO Jensen Huang, admits, while making a promise: My - The Times of India",
-    "summary": "In his third appearance before US lawmakers, Nvidia CEO Jensen Huang, admits, while making a promise: My The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxObUNFVDBjQk1LdzdQS1NETk5fZlpuTGt1d2RFN2lOOUlhVmZQV2lNVTlRamlGZU9Ma0hQV1B1Tk5nT19hd3cxdnMzVGFWekQzSGZEYUZVbXhYODdHblVUeWNrWmExajZpQ05qeVF1aF81emgyR0VFWHUtWmZzMEhGa1RrX2Q4ZWlxOFl6dHBiWVBUeUFRVXYwRURNb3pnTk5HM1FtRXJObDF3OXdDWFR3T3RiQ2Y1Z0FXNUY0NlloZk4wTkpTLW9vemNHaG5QdVMwRWNtcHlyNG1fSkw2RUVYTkc4dmExLUtkWFRUU3NOVnJjVWc2bWVKOFpCQzVwVzN3TjZiZXVSWjlxeF9VSGZGWnJYbXROWXJlZ1JFN3RPWV8zUkJCNWNONWJlRXhfcU1Dc1dZMEpPY9IBvAJBVV95cUxQLWxZc2w2VHNseERoUzFBWHdwdDRGNTRtbEJka1M1SnhfQlFiV2pYNEpJcGV0eWgxMzl3Q0NHNnROeGNCSGpHY0JHXzNXUGRVUE9hYWtTMGRDOTd1LVNqcVZ4emZHZmtmbjh0czRfNGJaQmJpdFlVQ1ZzamJYVmtsTG80ZkJ0WHlENkJoYnY3NGo1STlCOHljMDJtLUNHSVNTOE94UGk2OUlyR3V0ZXdWcTNjZE9HUWFiaER3elFzMWkxQlJxV281RGUzdGxJaHk4RXc0aGtpN1A2X2tKSzUtb2taQjNza3hkNEVRaFh4dUR0Z3hpeUZWNUYxQzI1bk5GT1M5T1VXR3pWX2NEYnJUY3J6T0RxY0ZfdkJzTWY3cmRvdFVseEMtXzNYcU9CcEw1R04waG9DbXdGaTdi?oc=5",
-    "published_at": "2026-12-16T01:59:00",
-    "score": 14.47,
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "🔊 More fallout for Nvidia's Jensen Huang. Sources say the CEO admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week, on top of those already disclosed. Listen now on the Reuters World News podcast http - X",
+    "summary": "🔊 More fallout for Nvidia's Jensen Huang. Sources say the CEO admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week, on top of those already disclosed. Listen now on the Reuters World News podcast http X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wZHhkYnVXVDZDd01ESmswMEZzc1NvWGRFWllObmM3MVk5LUxpcXNKSWpLVkdYWW9DTGpwR1V5Z0lMa0tiZE5Ra2RWUWMxN1pGWUdjeWhZR2dUQ2M5d1ExNnJ0NHduYlU?oc=5",
+    "published_at": "2026-12-16T13:30:10",
+    "score": 14.64,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia's chief executive Jensen Huang has admitted to having multiple affairs with foreign nationals. The news has resulted in tumbling shares and fuelled uncertainty over his future as CEO. So, how long can he hold on? Sky's @pkelso looks at the latest ⬇️ - X",
+    "summary": "Nvidia's chief executive Jensen Huang has admitted to having multiple affairs with foreign nationals. The news has resulted in tumbling shares and fuelled uncertainty over his future as CEO. So, how long can he hold on? Sky's @pkelso looks at the latest ⬇️ X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jRXRVVnhZUGFrd184RDNhT2xLUndxUmlXampLdjJxRm1YX0hPUHNzdHAyUndrSFMzem53UEVMSW4tRzJDYlI0RnFNZG1SdE9zUGdDMGVmZE44TXp4?oc=5",
+    "published_at": "2026-12-16T13:25:22",
+    "score": 14.63,
     "category": "Corporate Strategy & Leadership",
     "matched_entities": [
       "Jensen Huang",
