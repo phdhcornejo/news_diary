@@ -1,11 +1,11 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-16)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-17)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
 1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
-2. [Corporate Strategy & Leadership] Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - Stocktwits (Stocktwits)
-3. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
-4. [Corporate Strategy & Leadership] Jamie Dimon is not happy paying Anthropic, OpenAI and other AI labs for protection against cyberattacks; - The Times of India (The Times of India)
-5. [Corporate Strategy & Leadership] WATCH: Nvidia CEO Jensen Huang reportedly admitted to having multiple affairs with foreign nationals last week. The company's shares are now down 50% from their record-high close in early October. Can Huang still lead the chipmaker? https://t.co/nkbiJpq - X (X)
+2. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
+3. [Finance & Capital Markets] Scaling AI for everyone (OpenAI News)
+4. [Corporate Strategy & Leadership] Frontier Model Forum updates (OpenAI News)
+5. [Corporate Strategy & Leadership] OpenAI and Amazon announce strategic partnership (OpenAI News)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
 #BusinessStrategy #Finance #Leadership #Entrepreneurship #GlobalMarkets
