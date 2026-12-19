@@ -1,0 +1,411 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Sam Altman, CEO of OpenAI, has built an estimated $3.1 billion fortune as of December 18, 2026, through venture capital investments, despite having no direct equity stake in OpenAI. After dropping out of Stanford University in 2005 to launch startup Loopt, wh - X",
+    "summary": "Sam Altman, CEO of OpenAI, has built an estimated $3.1 billion fortune as of December 18, 2026, through venture capital investments, despite having no direct equity stake in OpenAI. After dropping out of Stanford University in 2005 to launch startup Loopt, wh X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZWVhPNE44YnYtTXY1UnFqdUNpOERTSkFXX3FwVTROejI4cS12ak13NURKN05GS2hNek5GMHJoLVR5akVZYTh4VzNsU3d2bUpGeTh3YmxFWHd0TTY1MGxWMjlfRQ?oc=5",
+    "published_at": "2026-12-18T08:54:15",
+    "score": 19.85,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Sam Altman's AI lobbying in Washington, in a timeline from May 2023 to 2026: OpenAI, Anthropic, and Nvidia pitched licensing, preemption, and pauses on state laws while their lobbying spending grew dlvr.​it/TWmd6M - X",
+    "summary": "Sam Altman's AI lobbying in Washington, in a timeline from May 2023 to 2026: OpenAI, Anthropic, and Nvidia pitched licensing, preemption, and pauses on state laws while their lobbying spending grew dlvr.​it/TWmd6M X",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZFVRM1A3X0ZFLUpsaEVDTGdfSUtlRERJQ0FfRG5wVWZkWURHYjBRdDVUeUw0bEY5d3J1ei1ubDJEb2w4SURUZWcyeHhvZ2lSc3N0cW1n?oc=5",
+    "published_at": "2026-12-18T18:38:41",
+    "score": 19.8,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Nvidia",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Globe and Mail",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett's Successor, Greg Abel, Is Set to Enter 2027 With 47% of Berkshire Hathaway's $338 Billion Portfolio Invested in Just 3 Stocks - The Globe and Mail",
+    "summary": "Warren Buffett's Successor, Greg Abel, Is Set to Enter 2027 With 47% of Berkshire Hathaway's $338 Billion Portfolio Invested in Just 3 Stocks The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPRlVNNkVUUUhOU0ZENVlMZmQySVp4bFVJSGJPb3NCZzNfY3l4ZXN1c05OOTNfYkY3eWhwYTlsT2RsZ20yQjZua3dvYUNMZ25Wa1pFWXZNLXRScTlNcnhieTZXaG5GbXFiX3V1WE9SMEdEYW5QbVR1elg3Wm5aSENMdUdhTy1UQWh1YndpcUZ4ell2WFl1a2tvSGU3SGJLYWVKYkxPSzM0cGFIRjJrVklNNElpdUU1MGh1YXlhWXdURVQyXzZfWnJhVllhbV9ZMVZyRmtuT0Y1Y3ViSE9BeDMzMnVkRU1sZlhCRkROWWpiRFU0d1hYSXdVU2J2Tmo3Ml8wVm1abE1QdFZDcWhta2NfSG15a3RBcV9rS1ZrSi10aVhGbGZNTkNtY2lnS253NEZweTdvUDlQeWJxMktzWFp0LQ?oc=5",
+    "published_at": "2026-12-19T06:56:15",
+    "score": 16.99,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Vocal",
+    "base_bonus": 3.0,
+    "title": "Nvidia Shares Surge 30% as Jensen Huang Returns, Sparking Global Tech Rally - Vocal",
+    "summary": "Nvidia Shares Surge 30% as Jensen Huang Returns, Sparking Global Tech Rally Vocal",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkZfa3dHbTJkSzN3NVJuTDBSMVd3ZUZBWFJFbFBYcS1PaWVGbi02VHZfRmhBNjNyeWpTRXFzWUFCVWtSM2tjOXpSYlRFeE1oOU5QZFd2eDVTaTV2enRmajhuZE1kYTFNbFNfMTdjS3hfYTRZeGM2a2o0dkZySUtWbXlucjBkVl9PQnJkdkdwbllJcFp3Qm9rRjV6ci0?oc=5",
+    "published_at": "2026-12-19T04:56:53",
+    "score": 16.3,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Should Jensen Huang Remain At The Helm Of Nvidia? – When The Facts Change, with Liam Halligan, Ep.31 Liam Halligan talks to Heba Bevan, Cambridge-trained engineer and founder and CEO of British AI company UtterBerry. Bevan discusses the contro - X",
+    "summary": "Should Jensen Huang Remain At The Helm Of Nvidia? – When The Facts Change, with Liam Halligan, Ep.31 Liam Halligan talks to Heba Bevan, Cambridge-trained engineer and founder and CEO of British AI company UtterBerry. Bevan discusses the contro X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KMHd6ZExlNTJ5UkpVYWVBaDcxbGRZLXNncVBLd0JkaDU0WTF3S3VyNmVoNFBSTkVBUmF0UE9UTk9OWXJhQm1VY2RFMUt4T3hwLTlQakVuN0I2WnVIcHgzUGkxTQ?oc=5",
+    "published_at": "2026-12-18T19:02:05",
+    "score": 15.84,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” for a chipmaker to know who was using its chips several layers down the supply chain. Nvidia is now trying to do exactly that. As the company se - X",
+    "summary": "In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” for a chipmaker to know who was using its chips several layers down the supply chain. Nvidia is now trying to do exactly that. As the company se X",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jR0tXYzdHbEdudHdoX2ZwQVlhZEp4UFQzVnRkNS1YcHZwRlJLeElleWlXaEhOM09xdlpialY4Vk1BY1hmTkRUVzNHQjkwelYtMmJGd0RwRDY?oc=5",
+    "published_at": "2026-12-18T19:00:15",
+    "score": 15.83,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "As Nvidia's Jensen Huang faced Senate questioning, the real revelation was how fragile China-U.S. relations truly are. https://t.co/KBhWgAQyud - X",
+    "summary": "As Nvidia's Jensen Huang faced Senate questioning, the real revelation was how fragile China-U.S. relations truly are. https://t.co/KBhWgAQyud X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fUmxfZWFDUUpFRjlkWDBQbDJzZ004c3NxdFNtbDZ0YmExYVNSZC1VaFlPWExvUDI5V19HYngtQWdQYVJVY1ZSVWdhNmlvLVpwSTFlemlfcmQ5MjdNeU4wQnNQZUI?oc=5",
+    "published_at": "2026-12-19T11:36:00",
+    "score": 14.95,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Motley Fool",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett Compared AI to the Atom Bomb. Here's How Berkshire Hathaway's Portfolio Is Positioned. - The Motley Fool",
+    "summary": "Warren Buffett Compared AI to the Atom Bomb. Here's How Berkshire Hathaway's Portfolio Is Positioned. The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcUM0TnRVZlJVdjZsV1FBU1lCRlh6U293T01uXzVJbWM0VFZ3Rm1GSG43eDY2WTNzYVhRdTM2eWltY2cwUmRFNGliZE5UMVkzQ0RQVl82Uk1FYnJ1S2FYTThXLU9fdTktQWFWVFlaRE5qZTNtaTRrUkl4WFpwNDE0M0IzSVdfOUpEVjN2YmgxRHVfU1dIbDA5bWliam84MV8yNkRPQzhQTlVmWTRwX29HVDEwLVhRbklWR2plckVncWpPalNDQ3lPblZCMGhkN3FSUGFjX1VRSEstQQ?oc=5",
+    "published_at": "2026-12-19T11:00:02",
+    "score": 14.89,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "At his Senate hearing, @nvidia CEO Jensen Huang said the company will finally hire a chief compliance officer. Ben Gleib has a theory about what that job involves, and our live cartoonist @leedycorbin drew it. Stay for the drawing. Watch the full episode on y - X",
+    "summary": "At his Senate hearing, @nvidia CEO Jensen Huang said the company will finally hire a chief compliance officer. Ben Gleib has a theory about what that job involves, and our live cartoonist @leedycorbin drew it. Stay for the drawing. Watch the full episode on y X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0dk40NVpqdWhzT1lBeHBUVTRlOUh0VWJvZl92Xy0zVnBnMWNYLVRiOW94cHMxTklPTEw4eC1tbmp5YUVOS01MVGxmVEhVcEF5LTM5cGtIZmpkV1hJZlE?oc=5",
+    "published_at": "2026-12-19T09:32:29",
+    "score": 14.75,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "In the days between Jensen Huang's resignation and reinstatement as Nvidia's CEO, company board members and representatives spoke with Trump administration officials including Director of National Intelligence Jay Clayton and Treasury Secretary Scott B - X",
+    "summary": "In the days between Jensen Huang's resignation and reinstatement as Nvidia's CEO, company board members and representatives spoke with Trump administration officials including Director of National Intelligence Jay Clayton and Treasury Secretary Scott B X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LVk1yTWpaMzA5SjdTUlQ4bU5wa0JnNFJyOVNHN19TM2tTMTVMQ09nRTZzTHRDSHAxclZqbjZScWVUUnh0ak5EcHdrYmpSQ3Qtdkp2RHJnMHUwb0NEUFBoVWtVNA?oc=5",
+    "published_at": "2026-12-19T09:04:47",
+    "score": 14.7,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo! Finance Canada",
+    "base_bonus": 3.0,
+    "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges - Yahoo! Finance Canada",
+    "summary": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges Yahoo! Finance Canada",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWGt5RjVJT1h4YUcwQU9lU2Roa1c4WlR1blBKS21DaFUyWjlkbVFGSE5TQVBkRVRsaG1CYTIxTVYybG9wNGdHT3JBZkFBWTNwNlJacV84WThXeXFleWMyYVhkY1h3MGcwck5tazdTT01VOTRBU3dFS1JKUjNvV0tBQlFxcw?oc=5",
+    "published_at": "2026-12-18T11:40:26",
+    "score": 14.62,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JPMorgan Chase ($JPM) CEO Jamie Dimon reportedly told fellow banking executives that the company is targeting July 1, 2027, to implement important security upgrades designed to protect customers against future advances in quantum computing. Dimon d - X",
+    "summary": "JPMorgan Chase ($JPM) CEO Jamie Dimon reportedly told fellow banking executives that the company is targeting July 1, 2027, to implement important security upgrades designed to protect customers against future advances in quantum computing. Dimon d X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ENnRERjNNNUExcnYzQkpGenZUMmJxZURHYkhlOU1HaVV2ZzFrS3FlV3hWQURrSjY2YXc2MS1OWXh1VENwXzZ4ZmszTnBES05MWFFrXzZwVjVMbTFLc1E?oc=5",
+    "published_at": "2026-12-19T03:00:04",
+    "score": 14.61,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang’s $10.4 billion windfall: Nvidia soars nearly 12% as tech stocks rebound https://t.co/OL39LefGsC - X",
+    "summary": "Jensen Huang’s $10.4 billion windfall: Nvidia soars nearly 12% as tech stocks rebound https://t.co/OL39LefGsC X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqdUlSWWt1ZFRJN1c4eUZQcU1vR1hyQW9GWU12bk1SVWJuSjlTaE1IUHl5Q1RrMEpoNTYyRDN6MDlBWWdITktlTy0xYlh5WEZLeTVZQW9UQUY2ekdLRG1CMHlmVTRxdE0?oc=5",
+    "published_at": "2026-12-18T05:51:51",
+    "score": 14.56,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Long before CEO Jensen Huang 's extramarital affair with a suspected Chinese spy put him in the spotlight on both Capitol Hill and “Saturday Night Live,” his tech firm, Nvidia, emerged as one of the country's most important companies. https://t.co/r1usNklggl - X",
+    "summary": "Long before CEO Jensen Huang 's extramarital affair with a suspected Chinese spy put him in the spotlight on both Capitol Hill and “Saturday Night Live,” his tech firm, Nvidia, emerged as one of the country's most important companies. https://t.co/r1usNklggl X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpTmZSNnhZQ0J0QmlsWWJybUdnNF90MU9nMWpLUFUwTzY2NHJFaTVpREgzUXVCQ0kyV1JnbmlBWU9TczZDY2V5bmZ2VnJxdXg5dWZRQUV1NE45WUM2Sm5jZw?oc=5",
+    "published_at": "2026-12-19T07:30:05",
+    "score": 14.55,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia rehired CEO Jensen Huang after top Trump administration officials assured he was not a ​national security risk, its board told U.S. Senator Cory Booker in a letter, which ‌was obtained by Reuters, a move that has rattled the ​AI industry and Washington - X",
+    "summary": "Nvidia rehired CEO Jensen Huang after top Trump administration officials assured he was not a ​national security risk, its board told U.S. Senator Cory Booker in a letter, which ‌was obtained by Reuters, a move that has rattled the ​AI industry and Washington X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVcUMxWjJFYnVqUkpFdXgzbU13d1lrNzFTMFp4cXA2Y044aGtTcndOZXJjM2lsOWQ4X2s2S1FzSV9xMUFKeDNYZm9NS0FIeWxoaDFzUExYZFRkMEZ1eHpR?oc=5",
+    "published_at": "2026-12-19T05:52:04",
+    "score": 14.39,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia's Board Tells Congress It Had To Bring Jensen Huang Back https://t.co/ZP90xZlcGw - X",
+    "summary": "Nvidia's Board Tells Congress It Had To Bring Jensen Huang Back https://t.co/ZP90xZlcGw X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hS1hTTExIeXpPMzktbVBudGN6ZDVDRzBVdzFYWnRDOVYyZUFEMkJ4WnU0MDVqOTUySFU0MC1Bd194VEwxZ3ZRQS1yemdaMzFPNFU3TEYxdThIcDV5aEE?oc=5",
+    "published_at": "2026-12-19T03:35:56",
+    "score": 14.17,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang wasn't the only Nvidia executive to make a dramatic appearance in Washington this month. After the elder Huang appeared unscheduled at a GTC panel, his daughter, Madison, led a procession on the show floor. https://t.co/vxGWeuDtMj - X",
+    "summary": "Jensen Huang wasn't the only Nvidia executive to make a dramatic appearance in Washington this month. After the elder Huang appeared unscheduled at a GTC panel, his daughter, Madison, led a procession on the show floor. https://t.co/vxGWeuDtMj X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PN2Z4aVpqaERDTHcxa3pNcDc0eExWdm9QNXBhU3Bvai1qN01xclpLZERzNXQ1XzZDYTk1SmU1ajV6RS1rbjhlYVJWRmh5Z3U5eUdEUmtsZ1c2VkJpd29oeQ?oc=5",
+    "published_at": "2026-12-19T03:20:54",
+    "score": 14.15,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "#BREAKING | Nvidia Board Consulted US Security Officials Before Jensen Huang's Return https://t.co/Kgyo2r5bQj @Akshobh Reports. - X",
+    "summary": "#BREAKING | Nvidia Board Consulted US Security Officials Before Jensen Huang's Return https://t.co/Kgyo2r5bQj @Akshobh Reports. X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaeEJneGtRbmxYd1hkNHZnOVNFYVJZZVgwZDcwVjhYQWYybDBXeHA1aU1ZelJkX3VWVXA4cnE4RDFkbzBzdXZKQzhmNDNnUzhZOWZkTkIxTC1xTG84a0V4N1VKYw?oc=5",
+    "published_at": "2026-12-19T02:21:22",
+    "score": 14.05,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Where is suspected Chinese spy Alice Huang? Jensen Huang’s ex lover has not been charged with a crime so far, but prosecutors continue to probe her alleged involvement in the Nvidia scandal. Sec. Howard Lutnick said he expected an indictment would co - X",
+    "summary": "Where is suspected Chinese spy Alice Huang? Jensen Huang’s ex lover has not been charged with a crime so far, but prosecutors continue to probe her alleged involvement in the Nvidia scandal. Sec. Howard Lutnick said he expected an indictment would co X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uU0JYQnZWXzBjbXQ0NXlXZ3VQUWlad1RUb3dKcFd1eDJKRUpRbDNQN2pxSk9yMnp0MHVuWU5IQnFHdXZLTUo1MUVGLTBPMkxkem1IaEtRb1VVem5EWWtleWk2NlA?oc=5",
+    "published_at": "2026-12-19T02:10:42",
+    "score": 14.03,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "BREAKING: The odds of Jensen Huang being removed or resigning as CEO of Nvidia, $NVDA, by the end of 2027 fall to a new low 36% chance. Markets continue to react positively to US Commerce Secretary Lutnick's testimony today. - X",
+    "summary": "BREAKING: The odds of Jensen Huang being removed or resigning as CEO of Nvidia, $NVDA, by the end of 2027 fall to a new low 36% chance. Markets continue to react positively to US Commerce Secretary Lutnick's testimony today. X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkTkRqU0lXZmhURkRhRGthVjZMUkJSb3hIQ1EtY0QyWWFIVnFJeFRaOW5kNVhTYWE0NVhLSWVJdWJZOThlaW1tLWZiZ0xtalFVMUtZUC1JZ3BuOGdPSVE3eXBMVmp0UQ?oc=5",
+    "published_at": "2026-12-17T18:31:55",
+    "score": 14.0,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "BREAKING: The Nasdaq 100 extends gains to nearly +4% on the day as US Commerce Secretary Lutnick testifies on the Nvidia situation. Nvidia, $NVDA, is now up +11% and on track for its biggest daily gain since Jensen Huang returned. US stocks have add - X",
+    "summary": "BREAKING: The Nasdaq 100 extends gains to nearly +4% on the day as US Commerce Secretary Lutnick testifies on the Nvidia situation. Nvidia, $NVDA, is now up +11% and on track for its biggest daily gain since Jensen Huang returned. US stocks have add X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yeTJ1eEZycG1VNEZUVld2WUYtVTVIU1ZVMmtfM0x2WWVLTlBoR254WU1NTFBON1lJMlBJYmZKbjNzVU45Y0FtR0tYUEw5VmlGeEJTUEktbXFMX19EOF9MQjFsazhqQQ?oc=5",
+    "published_at": "2026-12-17T16:58:34",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]
