@@ -1,0 +1,420 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Microsoft CEO Satya Nadella has warned that advances in artificial intelligence could impose a permanent cybersecurity cost on the global economy. His concerns echo JPMorgan CEO Jamie Dimon's comparison of buying AI-powered cyber protection to buyi - X",
+    "summary": "Microsoft CEO Satya Nadella has warned that advances in artificial intelligence could impose a permanent cybersecurity cost on the global economy. His concerns echo JPMorgan CEO Jamie Dimon's comparison of buying AI-powered cyber protection to buyi X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tQmRQMUxUR1c2dDhBMUtvay1ZNUFuQktNNkRUZmwwem9HbU9WSjJPUHgwR1hoNFNnbTdFWmNEZ0lpVkQ1VV92X1UwcDR5LVhHaFVHWXpwQTExeV9qemVOOQ?oc=5",
+    "published_at": "2026-12-21T05:24:19",
+    "score": 22.03,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan",
+      "Microsoft",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Times of India",
+    "base_bonus": 3.0,
+    "title": "Microsoft CEO Satya Nadella understands why JPMorgan CEO Jamie Dimon compared paying AI labs for cyber de - The Times of India",
+    "summary": "Microsoft CEO Satya Nadella understands why JPMorgan CEO Jamie Dimon compared paying AI labs for cyber de The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQZUM4MV9Nbl9nTXZyTzBYd052TmtzVWV0YlEwUnhaWWJrTWt4M3Y0aDJ0VmU4VkYzRXBDbnhaOWo2d0VGTzd0RkJaZ19VcFByMlplODNBbEtxZDhEWVpOWFBibnFRZFdpNGRBd0UyUXpZb0JGdlo4WmhTWmpfY3RkWF9sOEVFZUVjak1FQk1RTl9GNUJHYVd2U2VDZnptLWNnS1BHOTBqa1JoT0xMclFMbXRCd1BwRlNtS2ZyYzl4ZURxQ1VlSFpMTFI5MVE1YmYtTmJEYUI1NjhhRjQxblA1eDQ4UkZJZlNQd1YzaXJvb3pVaUFWN1ZHM3pnQ2tLNUgxMWJTNWpIS2ZJOFFaelZQZFJXalNRa1cwTkFIMmpvY0xRTFNrMmthb0hJNk1mWUNzZEJPQ0FzYXJzV3kweGdDZVJFRmdmOGtJRlF3TU9ZTHFGbTVDVUdZZ0JBek1XUEhDcE1BWTNhTm5RczVGT3JqX2M0ZTZhNTRUNHpiMTY5aGdfZm0zdWtBUHVvNDdZc1VrZ0xsZUdLa2zSAZ4DQVVfeXFMUG41YWZENFFYdjQtRk55VFI1Qm9wRHZwYmFSeFRSLXVqdXg3bGJVeWVDQ2Eyc3pkZ0kxUXlER1d2Vi1NU3FRbHJLcTVta3ZmRmhnRF9peU5BZ1VXa1JHQ3lGenh6eU1FbHlnekhpaUwzampkcy1BVlIyaDR5SGpYeHBWNEdJOC04NVJWMVNHZnkxTWt2ejM0bFJCRDVJR0VaR2REUWxRT0QyUmFJVGo0dURBdDRSN05BX1dWYllmeXV1Qy1ZdE8wNnNXYkhhTWZ1aUw2QVdZWEhHS2R2U2tZU3lpbW1VcF9kX282WDdLUExXdW9heFZkT3EtbzRMZDFCdk9FVy1pLWpROEFwd3laVkNhOTR5WWdGcFB5UjVlak5ERHA2OXhienZOYS16UWFoNEl6NDlxRldFai1OeUdKQ09OTUY0VGdlZWZ3TTJBZzZrTW5kUTZLUTZnMW1aNmJCUVE1VmdPRnc1Rk5IM2NYWnFIbmhCa1pXeGdnUXAxUUhBSjI0cDg4UkhHSjN0N2owUjRXdXc0RF8talpwbG13?oc=5",
+    "published_at": "2026-12-21T06:21:00",
+    "score": 21.62,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan",
+      "Microsoft",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "CXOToday.com",
+    "base_bonus": 3.0,
+    "title": "Anthropic’s Claude Research Block Draws Ire From Jensen Huang, Elon Musk - CXOToday.com",
+    "summary": "Anthropic’s Claude Research Block Draws Ire From Jensen Huang, Elon Musk CXOToday.com",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSzM1VHhtazVKRzdlVFpQaGltM01Vems5ZlBLbEJkZVNXWDgteEttOGdUNDBjWTkzZExnQXhKUndrbE1QZE0tSjJhNUdrdTYyUTZQN3huem1vZklFdTN0ZWdRbzN3blExNWRVYzJqZlRQQTEwNTV5TmZOcExlamtCcDFfSEZLY05UcVBmTXFJYnhhemhqUlQwQ0ZuLTF0UkphUkNR?oc=5",
+    "published_at": "2026-12-21T13:41:30",
+    "score": 17.84,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Elon Musk",
+      "Jensen Huang"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’ - Yahoo Finance",
+    "summary": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’ Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVpoOUdiX252N3JzZkxyNUlFc3l3N2J5Tk5mblJFUk52cW9XcnRLWEdzbnkyU0U5YUxySUdUdXdqMGNLRVBTRWhiT2RqNk9wMFhTYXpfekxneHB4YTNGMnBodTgzUDhSN3RidC10TnhVTWVPRjhlclRMMTY1N3ljZ1ZSM2pZMXBKNkVodEVpcUVQRlg3b3l3?oc=5",
+    "published_at": "2026-12-21T04:13:00",
+    "score": 17.42,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Microsoft",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "International Business Times UK",
+    "base_bonus": 3.0,
+    "title": "Elon Musk Joins Former Trump AI Czar David Sacks in Criticising Warren Buffett's $160 Billion Will - International Business Times UK",
+    "summary": "Elon Musk Joins Former Trump AI Czar David Sacks in Criticising Warren Buffett's $160 Billion Will International Business Times UK",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzRoNEE3eGphNERDbzRPMm13REs0STRNc3llb2sxNUJPUnhQRVQ4bDNfVjVhZVVmRkt1dmVXYndNQXhEcXliR3lQQ2dVYnJCVzdoZUJSX1duMkxUb2RlaGhFWWVFN2NjcGZHdmdTQ01wWWhwUWEtdzZNeWpDY2ZSdmEzb0dKNm16VUFfOHV3?oc=5",
+    "published_at": "2026-12-21T13:46:25",
+    "score": 16.85,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang, in a clip Nvidia posted last night: \"if everything is proprietary, it's hard to do research and it's hard to innovate on top of, around, with.\" Whatever you make of Anthropic's reasons for its new research block, I think Nvidia's side is simple to read. Nvi - X",
+    "summary": "Jensen Huang, in a clip Nvidia posted last night: \"if everything is proprietary, it's hard to do research and it's hard to innovate on top of, around, with.\" Whatever you make of Anthropic's reasons for its new research block, I think Nvidia's side is simple to read. Nvi X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uT3NYdUFxd0hGektac3Z0d0d3Y0tMVk1KMGpieTg1MU11WVB2dGc0RVhVVEtMN3NSa1Z1NTZHblhGYXRNUE95QWlMNTB0N1ExZ0tTa1NMUUhYbUhjTW5fdnp3?oc=5",
+    "published_at": "2026-12-20T19:40:00",
+    "score": 16.58,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Satya Nadella just wrote something every founder should read. Jamie Dimon compared paying frontier AI labs for cyber defence to buying a fire extinguisher from the arsonists. Nadella's point is deeper. AI has made attacking cheap and fast. Defending is still s - X",
+    "summary": "Satya Nadella just wrote something every founder should read. Jamie Dimon compared paying frontier AI labs for cyber defence to buying a fire extinguisher from the arsonists. Nadella's point is deeper. AI has made attacking cheap and fast. Defending is still s X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zQjgwNHpibWVmNXEtOWxISmFDQ1Z3TTlqeTBoV3NweHVicHlLYk5jVHlHLXhxcUJJYTZkb1FSZkw5b2cweGJXOTMxdlZlU3NiTzlWZlQ2c0o4ODhIdmJ4U0RyY29EZw?oc=5",
+    "published_at": "2026-12-20T19:00:09",
+    "score": 16.52,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Interesting forecast, I would have expected a higher probability. Will Jensen Huang no longer be CEO of NVIDIA Corporation on December 31, 2027? 38%. Why? Jensen Huang remains entrenched due to his status as a founder-CEO and the board's unanimo - X",
+    "summary": "Interesting forecast, I would have expected a higher probability. Will Jensen Huang no longer be CEO of NVIDIA Corporation on December 31, 2027? 38%. Why? Jensen Huang remains entrenched due to his status as a founder-CEO and the board's unanimo X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NdFRSX29zTlU0M1NvNFpERU9NeThDZGFXcGdZVFNtb1ZlZ2p4N0J3TloyeGxnT2RLcTNjdnY5UGp3SFJMbDAwemtGUnE5OGZwaVg3VjF5YXVsT1lLYkE?oc=5",
+    "published_at": "2026-12-19T16:38:04",
+    "score": 16.5,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Vocal",
+    "base_bonus": 3.0,
+    "title": "Nvidia Soars 31.5% as Jensen Huang Returns, Erasing $900 Billion in Losses - Vocal",
+    "summary": "Nvidia Soars 31.5% as Jensen Huang Returns, Erasing $900 Billion in Losses Vocal",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdnJaNkZYeXJTNzd2bS1YS0VQdHRHTE1HVmJicmsyZWFsTDd3VDN6d1d5SExrSmpNQmdJT2JMbmIwNVk1clFWZ2FPSWpkb0tjSGUtZ090TVRFWEdReGRuWF91VGJBNF9aRDdjZnMxZlpBcE5Nb3ByX1Y1MUF3RVVqOFJxemUxeXphYkVHd2phQW9faHhLZndPZA?oc=5",
+    "published_at": "2026-12-21T09:14:10",
+    "score": 16.4,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "#WorldBusinessWatch | Microsoft CEO Satya Nadella reportedly sold nearly half his company shares for $285mn, weeks before Washington State introduced a capital gains tax. The timing highlights how the wealthy use tax rules to manage liabilities. @BislaD - X",
+    "summary": "#WorldBusinessWatch | Microsoft CEO Satya Nadella reportedly sold nearly half his company shares for $285mn, weeks before Washington State introduced a capital gains tax. The timing highlights how the wealthy use tax rules to manage liabilities. @BislaD X",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HYnpXS2Jad3daZHVzM2w3V04tWTY3eXdTY1FaNHZIUy1tbHNSU0lsSVVPNmROS3puVHZIX1ZIbXhVWGN5UlVSVnVWM0tGY0NDaGtrSm9RbWtsQ2tV?oc=5",
+    "published_at": "2026-12-21T05:55:00",
+    "score": 16.08,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Microsoft",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Kotak Neo",
+    "base_bonus": 3.0,
+    "title": "NVIDIA Stock Price Rises 12.50% Since Jensen Huang’s Return as CEO, After the Initial 31.5% Rally in November - Kotak Neo",
+    "summary": "NVIDIA Stock Price Rises 12.50% Since Jensen Huang’s Return as CEO, After the Initial 31.5% Rally in November Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaTZGNTBRRlExa1BNdXF1SWhjcF8yWF9zRWdZeGZYNU82YmFWVV9oeUxCNlBpT3p3R1hXcVJ2ZmV3Mng3RVZVU1paQXVDZHMxSVBaMVpiVkUzRzZZa3Vic181cVJrLU5sZEhncllaMVljck1GOTJod0ZQeEpEZ1BiMkhDU1ViWHItNHRDam1tOXJYMlFndHdIZElKTkZwdGtUTU56bENONlhYNVRDOGFMLWRvSEppc0hUYVlwVWkzLWlOdnJQeC1pQVBHZDZ4N24zcnRiT0IyWG96anRwODZITDJzdlFkdw?oc=5",
+    "published_at": "2026-12-21T05:49:09",
+    "score": 16.07,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "TradingView",
+    "base_bonus": 3.0,
+    "title": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing - TradingView",
+    "summary": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing TradingView",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOSVdBRnJiYkExckd5NXlKeDEybV9maThKX2drclliSzFHNm5sOG5GaTBtOXFNRE52SzNTZkU4V2FOeExsTGh0eDU1RUs1T1RhOWEwYlpNblhJYmFjQ3ZJVTlndXZwb3llY1RvWXBSWlNSN0ZNUXRtWFhhU3dCQXloNmtLZ1pWM2VvN2pxbG9LTnZqWmRRTVg4alY4Ti1hbjJreTdEczNXRmo1NGJGUzdveWJEOHZZS2xxeG5XX0x1a0gwaVVpc3lxSzBjdTRfZW82RjVtRWNieG1wUWJsTENtNEVCdms3UXEzRG9FY29OajFmcmlDREtfRW1Oa09YaEp3QTcxalRtcjliNS1BUjdwaU8zai1GTmhDbWoxVHBfMA?oc=5",
+    "published_at": "2026-12-21T05:34:00",
+    "score": 16.05,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Elon Musk",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Livemint",
+    "base_bonus": 3.0,
+    "title": "US markets today: NVIDIA stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue? - Livemint",
+    "summary": "US markets today: NVIDIA stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue? Livemint",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYmlLT2pVVVMwU3k3a0JJbHpSTGczcWtRLWJNWmEyWjhjdVBzbDRUN1hjTTd0S3A2WEZ4Nm5rSDZJWF9XdndsdkpKMnlsNURzWU5FSldFRF9uclNYdEppMk5iZC1tMFRCM3YwODVDUDZFbTNpa05nVzBLWWpRVEV3bHBoRFZlZEVZYUMwVkktR04zR0pEQXJsSlhydXBGRnlTamVJaFBINUUyTUloYnlLczZWdmNrWVFiOF85ak02RUMySUc0aS1TVlRRQWFmQ2g2YmZ6SEItamRYektLSjVQbTVTUnhOMkRrenhibW9EcHdBcldPSHVlQlFfdk4tY25DMk0wNzBhVFJmX1lU0gGSAkFVX3lxTFBsY1hJVFp0QUpQRXJLQmpnVDVSM25oYXZBMHc0YmVacFVTQ1JYMDhxLXpsUGU1QXo4R1A5NU1KMnRsOWpHaXQ4TnZNWFZpN3pzZFBLOWMzbWtiUnZjV3NzemstUnkyd0lHT19jS1hZaU45WkhJLTBJSlAwZHpMTGF4cF9nYVdadnZJMS0tWVNKcVp3SnV2SEI1eW9IZmJTOEpNX2dQWUlDZU5vZW5iLUZId1ZodXc2SzBLYVJacm5ZWEJXMUJlbGRZcEk2cVpMQlVHaGFVNXlCOU1LTHlBeGd3UWxSNXR6UGh6VXdEckZMcTA0alFMY29ScVBOQndvODBtNVluczI3VncwcGZlUFl5eVE?oc=5",
+    "published_at": "2026-12-21T04:40:06",
+    "score": 15.96,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Firstpost",
+    "base_bonus": 3.0,
+    "title": "‘Trying to restrict research confuses us’: Jensen Huang, Elon Musk and others criticise Anthropic's Claude ... - Firstpost",
+    "summary": "‘Trying to restrict research confuses us’: Jensen Huang, Elon Musk and others criticise Anthropic's Claude ... Firstpost",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc2VVOWQ2Ynd1V3h4aHN1NDFQRnQ4Y3Bld2V3b05MM3gxRmNKbWJKUEhpbnRld1BlUzFhVmw3dXdyYjZjTnJmRzV1X0RKX2NodFlISTBJVWZGQkdNZ1pkYXdqeERWQVJuU29kbmNRUHUtSlZRamZRVm4xNlYwQ1E1cndXaExMQUNVQXpZcHJ1c0lEOWFmSkY0Z2ZXQktieEE5dTFsU1ZBbVdBWWFJU3VyUXM1M0E3S2Y0bG5zVDdmYlRKRXNjUWd2VHF6V1BPdm4yaVJjZUtnVjFHdWF3TXY4TFE1aU1oR2Z4Y3A00gHwAUFVX3lxTE42dmlEdUdfRzZHWkxWTS1hQ2k2aDdpemdnQ0RPUTk5dXdfcEVZVjduZlk1QlY5NkxsYXpXa2FLWVhEaUI1YnpxSG9ucXlaRkRJVHFqd1NHY3daYkJpUDRCNlBmczliNmZSclZzQjBxMjJtODNQWTBlSkwzMDl5Q1pDbXNkWmd5VkFiaGF2SEhBUFlNbDJqVlBtdEhDSXFESHMySXJZVU5zaUFicUNsamtvWG54VDdXVDgxWUZiRkNpUDI2SG93UHBQT0tYMjFzOElSdk5BNGZMS1NPX3p4ajJOOEI4Z3pabmprb3N0Q1BGcA?oc=5",
+    "published_at": "2026-12-20T17:28:30",
+    "score": 15.87,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Elon Musk",
+      "Jensen Huang"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang got $15.3B richer in two days without trading a share. $NVDA $123.28 to $141.22 (+14.55%) Net worth $108.2B to $123.5B Still $20.6B below Nov 23 And @nvidia's board told Sen. Booker it spoke to Trump officials before taking him back. https - X",
+    "summary": "Jensen Huang got $15.3B richer in two days without trading a share. $NVDA $123.28 to $141.22 (+14.55%) Net worth $108.2B to $123.5B Still $20.6B below Nov 23 And @nvidia's board told Sen. Booker it spoke to Trump officials before taking him back. https X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3VWt3SVNaSE85NWVFNzdTaWpmdjVtUEgxbGlSSXJlR3NSYTNBN1ZRU3ZDeTExZ1RQQWlfemg1b0h2RmlZT1FVd2dGTlNHc2JLcTVlR0VFLVgwR0o4WTNUMzFuM3pIUQ?oc=5",
+    "published_at": "2026-12-20T18:41:21",
+    "score": 15.49,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jamie Dimon has run JPMorgan for more than 20 years. He says the bigger the job, the less you know about it. Then insecurity sets in and the company goes to work protecting the boss. \"It becomes PowerPoints, make them look good, don't tell them the bad n - X",
+    "summary": "Jamie Dimon has run JPMorgan for more than 20 years. He says the bigger the job, the less you know about it. Then insecurity sets in and the company goes to work protecting the boss. \"It becomes PowerPoints, make them look good, don't tell them the bad n X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnUWRMTDJxS0lnOUItUkQ2ejhob3JJWDhoOGpyTW91SENOT2t1Qk9FbkRpU1p4cVE1SlNBOHpTNnlLeWxUaGtGdmRjeHgyU2R3NG1uVWJGQWlUVVhVYXU4QlpvZw?oc=5",
+    "published_at": "2026-12-21T14:15:30",
+    "score": 15.39,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More. - Yahoo Finance",
+    "summary": "Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More. Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjBwRFFEQzlTQ2t2bkdZZUxxNmwtS3JRR2IybHRqbU5xUHRCYWVxM2NSSmQwek5YZkhRajgyQ2xsTW1hUGtlbHpMR3NFQVM4bFdUeHMzT0NpdGdGci1ZN1ZISTlnVVM4eDJmNTNIaTZDbFhpTTNfSlYydmtiVEcyeGF4MWsxWUU1bUVHaVJjeVNtejhHZUdfZnJjUFB6VlprTWV1ZkpR?oc=5",
+    "published_at": "2026-12-20T10:48:01",
+    "score": 15.22,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Alphabet",
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Digital Trends",
+    "base_bonus": 3.0,
+    "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy - Digital Trends",
+    "summary": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy Digital Trends",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUdWUjZpczUxMFE2T1ktZ2dORTlGQzkwMlNodE42WHYwdTBZemc4ZjM4S1N4X2tPWTFVZXVTa2lpaHlsVFlYdmp0WGNNUkdPZUtrcTgyUWdlUFE0VE53Y3NDeFM3ZDgzNl92S2RYSlAxY0hha3pjYWNTZ0dIS2dhcWdMenBuLVR5Z1o5YVV1NWx0LTNjcDJfLXZmMnEyeUNHRmJQaU5LYVludlJIdWRLOUFWSTlsNllMZ1RB?oc=5",
+    "published_at": "2026-12-20T19:19:56",
+    "score": 15.05,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Elon Musk",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches - Yahoo Finance",
+    "summary": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXpIWHhVWHRRa0xmcjVHb2ZNdzFqSVp6S0UzbUtnUVNTUjBLeTM5SDRPeEZVR29NaW1EZUZWZ2ExS2JiZ1Z0VFkwSGI4OTh0YlhGamFvTVNPanVaSFg1Y0tmRjVBWlB0RmpwQ0N5cHd1SnNJT0FRWThfNlNMUmZtcENwT2hLN25MdVRiVlppTjV2R1dWV0ZYYw?oc=5",
+    "published_at": "2026-12-20T19:15:00",
+    "score": 15.04,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Hmm... \"JPMorgan Chase chief executive Jamie Dimon has likened using frontier AI models to defend against cyber security threats to “buying a fire extinguisher from the arsonists” as bankers’ frustration mounts over the cost of protecting their systems from att - X",
+    "summary": "Hmm... \"JPMorgan Chase chief executive Jamie Dimon has likened using frontier AI models to defend against cyber security threats to “buying a fire extinguisher from the arsonists” as bankers’ frustration mounts over the cost of protecting their systems from att X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zaFhWUkZpbVJ1YjBvTUhsMEsyQVctU093XzR3VzU3S0JGUlJzV2xHRlF6bExRNW92MDJXeVYtOE5DY0d1V2pCTzZrVzVRRDBtV1dNMW1kYWhudFB5dkJ4Rw?oc=5",
+    "published_at": "2026-12-21T08:39:28",
+    "score": 14.85,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Jpmorgan"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Investor activists have filed two proposals at Nvidia targeting board accountability and lobbying transparency, adding to pressure on directors facing scrutiny over their oversight of CEO Jensen Huang and national security concerns involving China. https://t.co/ - X",
+    "summary": "Investor activists have filed two proposals at Nvidia targeting board accountability and lobbying transparency, adding to pressure on directors facing scrutiny over their oversight of CEO Jensen Huang and national security concerns involving China. https://t.co/ X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45cnl6YWh2RWRUQ2hLaDlCWVhRTUJLTTJuaWMwRHl5elA1T2Y2NjE1eTRmNVllWWEzX2g0TmI1SVMxaklrNnprSDdrVy1lcFc5eE5TUUtqYWhOYTBlLUxUY0FMbw?oc=5",
+    "published_at": "2026-12-21T11:45:08",
+    "score": 14.65,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]
