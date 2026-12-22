@@ -1,10 +1,10 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-21)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-22)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
 1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
 2. [Finance & Capital Markets] Microsoft CEO Satya Nadella has warned that advances in artificial intelligence could impose a permanent cybersecurity cost on the global economy. His concerns echo JPMorgan CEO Jamie Dimon's comparison of buying AI-powered cyber protection to buyi - X (X)
-3. [Finance & Capital Markets] Microsoft CEO Satya Nadella understands why JPMorgan CEO Jamie Dimon compared paying AI labs for cyber de - The Times of India (The Times of India)
-4. [Corporate Strategy & Leadership] Anthropic’s Claude Research Block Draws Ire From Jensen Huang, Elon Musk - CXOToday.com (CXOToday.com)
+3. [Corporate Strategy & Leadership] Nvidia's planned $13 billion acquisition of Hugging Face is Jensen Huang's attempt to entrench Nvidia as the singular dominant force on all sides of the AI economy. @SenWarren, @SenAdamSchiff, @SenatorCantwell and I are demanding that the DOJ closel - X (X)
+4. [Corporate Strategy & Leadership] Jensen Huang says general-purpose AI models from OpenAI and Anthropic “can’t compete” with what he calls “super specialized intelligence.” Every company that builds its own specialized model is potentially one less customer for $ANT and one more custo - X (X)
 5. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
