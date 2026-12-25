@@ -1,0 +1,413 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Globe and Mail",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times. - The Globe and Mail",
+    "summary": "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times. The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZVhXWUNLUzRuWlZsM3ZUMjhFTk9RWVAyaERTNUloN3Fmd01qRDRBbzFpT0pJN0x0ZTZ0RFlSYVRZcFJIWE9mS0V3UndmTWkzNWY3Qkc0VVJ3YXRnZVA0bHY5M3JWa2lWa2duMXE4Z25ORnNIZUNtRU54Q0lfeDVFN1ZSeXVoV2x1QmpkV1JzWkxMdVhZUEdSNVI4TEFYSzlhQnF4YnFBSWYwS2VRcjNRWER4N3Uyb2hFNG1oX19UVjRxdU94aHZicHQ3MGkyeGRBQ2JhR2tSWTY3WHQwV2tzMXhGZS0zQTJVZEs3bjJSby1VRW81cjFjSGMtUDJjZnFpWkNlX0w5bGhxWnpPZVdfaERTV21UX3JlWnE4NG5LMVYtRDA?oc=5",
+    "published_at": "2026-12-25T04:09:22",
+    "score": 17.56,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang is going to use Elon Musk and SpaceX to fight the custom silicon war. SpaceX is reportedly looking to purchase $250 billion worth of Nvidia chips next year at a discount. And I think this is a much bigger strategic move by Jensen than most peopl - X",
+    "summary": "Jensen Huang is going to use Elon Musk and SpaceX to fight the custom silicon war. SpaceX is reportedly looking to purchase $250 billion worth of Nvidia chips next year at a discount. And I think this is a much bigger strategic move by Jensen than most peopl X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IV2gzbzBjdkMxUnVtbG02T1hMY3RXSTgtRENTbG9wdHpoWFlEWDB5bDAydC1rV3dybFRVVnFjd2FtZmlnekdPRmEtQjVURXBPWmt0RlZzNGVVT3FHd1pKay1xWE0?oc=5",
+    "published_at": "2026-12-23T15:04:20",
+    "score": 17.5,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "#ICYMI- For most of 2026, Jensen Huang was riding high, with Nvidia's revenue climbing from $68.13 billion in the fourth quarter of FY26 to $81.6 billion in the first quarter of FY27. - X",
+    "summary": "#ICYMI- For most of 2026, Jensen Huang was riding high, with Nvidia's revenue climbing from $68.13 billion in the fourth quarter of FY26 to $81.6 billion in the first quarter of FY27. X",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tWW5lOWg4Y2p5QUxGWVQyTnUwQ05PVmpGeWpaallCcHpjVmI3UXpRdzJQdV82Z1hGUUs5bEtsbGRRS21qYjlNSk4yMEd3aTE4RWxwV01obHUwTzg?oc=5",
+    "published_at": "2026-12-25T11:01:09",
+    "score": 17.23,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Tech",
+    "base_bonus": 3.0,
+    "title": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’ - Yahoo Tech",
+    "summary": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’ Yahoo Tech",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemZkcnBpOTM5T2l5dUZnUU5Ta1Q2cHF4X2d4aTl5SDN6WWlNTkk3QVVmU3ZJNUE1ejU3S0I2anNjNjhDLXBYYUdlSDV2RFJiUFV6S0dhbFc0dkVaWWJsRlNBLVhhZUVFOGFHeW5lbUFFR3NuMU9VNTYzbzZUbmV6VVc0WmJLNnkybmI0cm5QU2RkX00?oc=5",
+    "published_at": "2026-12-24T19:00:05",
+    "score": 16.67,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Microsoft",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "CEOWORLD magazine",
+    "base_bonus": 3.0,
+    "title": "Satya Nadella: Microsoft CEO Pay Fell to $90.63 Million as Cash Incentives Rose. - CEOWORLD magazine",
+    "summary": "Satya Nadella: Microsoft CEO Pay Fell to $90.63 Million as Cash Incentives Rose. CEOWORLD magazine",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1dEbXRWd0VuY0N5ekVtR3E2Wi1DVkVWRG9sOFp6bno4NTZMT1VhUGhaTk5GVnNtN3h1aFRuTjlBSld0Vlhsbk1mNzh0b1liMEdzalYxZ3MxQnF6S0Q3S0pvSldFcGQyMHFFbDNtdWVPa3VqMi1TRVJhNVdWcGdfeVhoVjJteHdxWmVZSXJaMVJDWXhVTUlKRWQ4bDNiQlRPUjM3Mk5rZWhNdHQ0Y1N3?oc=5",
+    "published_at": "2026-12-25T08:49:53",
+    "score": 16.02,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Microsoft",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "36Kr",
+    "base_bonus": 3.0,
+    "title": "Elon Musk’s $1.7 Trillion Acquisition of NVIDIA GPUs: Fact or Speculation? - 36Kr",
+    "summary": "Elon Musk’s $1.7 Trillion Acquisition of NVIDIA GPUs: Fact or Speculation? 36Kr",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tNXdJNnYwMnhLd1c0QXpPT3VXWFotdjdZVndlMlc2a2QzNXpWSVk5STBRVXNJYWpVRzZYbXVYN3d1WG5raTFqTEpBUGRTaWFpeUYw?oc=5",
+    "published_at": "2026-12-23T13:51:19",
+    "score": 16.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Benzinga",
+    "base_bonus": 3.0,
+    "title": "Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet - Benzinga",
+    "summary": "Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTjBQVVpsejMzdXVfTzNWOEtObDBIRkZmcGZ1OXpmZnF2NUdVcmRIMENQNlB4RTcwaXgwdEZ3X1M0dHo2LTBJME5PS0hLM21qOTNyRDJNVDNxNjVPTXluV2J4Y1RyclFsd3pPYmtqdndEeVBEdzdGZXZBQ0IxakR1LW5pMlVQa0dSS0p6Uy1QbFc4OGtGdHNCYXBkVFdLX0xDc3lZSlpSV0pDdVlKVF9FeE9YVE9VV0JDek1ya05CcHI3dmlHUW5NaFUwdXBTeXQ3WjROdEtUR1MwOVU2YnZFcVFsc0Qyd2pubWJlWHVBamFERDZN?oc=5",
+    "published_at": "2026-12-25T12:00:06",
+    "score": 15.83,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Anthropic vs OpenAI: When Dario Amodei, Sam Altman can't keep their AI agents in check https://t.co/KDeHPTizH4 - X",
+    "summary": "Anthropic vs OpenAI: When Dario Amodei, Sam Altman can't keep their AI agents in check https://t.co/KDeHPTizH4 X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44ZFVSRFZobW10MjdKOFMySUN0SUZ1Wm9CMzljR2ZpN2JYZy1kZVZtQXM2Z1BwdVNlaDVTMHFiRG9Hak9uZzA2UVBManhZUUU0ZFpKYXFIcFFmdDd1dEJz?oc=5",
+    "published_at": "2026-12-24T14:41:21",
+    "score": 15.75,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money - Yahoo Finance",
+    "summary": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNE02YjJCejd4ZjBNSV9qTGJERjc3Zi02eXFQNlNmSlp3QUpka1R6RV93eC1JWFViS3R4QzMwWThYaFJLR2lPVG1hd3RmSXNCcFN1YnFQalU0aGUwMzZsMFk2WHpVbEs2STNrdjhnTnU2bEpxVWdYOHduRnkweXc3cmpydGtIaGhRUF9KX2wydjFHMHZzWFE1bnlnemE3N2MxMDNFQ0MxR0hjODRXazAxbnhnbl9wUEFtVlhGeEZUdENXbF9pYUowcm1UQmtwbHZHS0Z0bVVpN2N6VFFqS3lv?oc=5",
+    "published_at": "2026-12-24T14:45:00",
+    "score": 15.26,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Apple",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Globe and Mail",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett's Successor, Greg Abel, Is Entering 2027 With 56% of Berkshire Hathaway's $343 Billion Portfolio in 4 Proven Winners - The Globe and Mail",
+    "summary": "Warren Buffett's Successor, Greg Abel, Is Entering 2027 With 56% of Berkshire Hathaway's $343 Billion Portfolio in 4 Proven Winners The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOM1g5WWhFLUoxbHd6MDUza21WaEprWEtGcWxXNTE5V0NLaXgtRGJmbC1IVnB6YXl1RXVXZURMZUhPWXFlR0xNWWU1YTJ5dWlFdldJWVVCdlFVRlRCT2dob3BwYWJZcXFnT29GaHA4dkNFLS1TQ1hCNXBiU3Y4Um0xY3c2MTlKc0tuWHc3UFpGdWFpMkRRSmZKY3phc2Mta2EwdjBNZnA0ZU42dFJCOEFYZHc2Nlp4ZFBpV1BHcjU2UldCWjY4d3FIc2QybzkyYkFHYnhPS0pZbnN0WENKVC1VR0RjU25QeUd6YkxkNGdoaDh5VWh5UW5uMFVpSHdTZlpxLS1sRGRmbU9LX0p2bUpMWHo2Y2pjU1BXSklxWUQ2YWZHT29oWE5ybmE4UmlqMlRDRlV6TXRIamI?oc=5",
+    "published_at": "2026-12-24T14:40:20",
+    "score": 15.25,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang says neocloud demand is “off the charts.” The capital to build for it is getting scarce. Nvidia now has $170B+ committed to neoclouds and large customers, mostly guarantees. It’s also in early talks with insurers to cover lenders if pledged GPUs r - X",
+    "summary": "Jensen Huang says neocloud demand is “off the charts.” The capital to build for it is getting scarce. Nvidia now has $170B+ committed to neoclouds and large customers, mostly guarantees. It’s also in early talks with insurers to cover lenders if pledged GPUs r X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fLXNVelgwZ3ptVVdhdDA2ZVBwOFFrdndrblNITmZ4bzFNLWR0ZmNvRU53TFBrdnFTVHhWMU9qZ3B2Ykt0eE1XVWRxeEE0UEFPWnNZNUtGNGhWbndBN0xNdlhB?oc=5",
+    "published_at": "2026-12-24T12:29:11",
+    "score": 15.04,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Economic Times",
+    "base_bonus": 3.0,
+    "title": "Nvidia’s Jensen Huang gets relationship advice from ex-CEO of $300 billion rival chipmaker, who also lost - The Economic Times",
+    "summary": "Nvidia’s Jensen Huang gets relationship advice from ex-CEO of $300 billion rival chipmaker, who also lost The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcV9ick56TFFQY3lHNnNSa0dEY0FCMjNzNENzVkFBenV2WHZnZmJzVk0zQjgwTmV6eWhaTzg1RlpQVHFKZndWZnZDYkVmOUdIeTZnc2lIYVpsSmU1Y09oN2d6OUU1YUYtWXVBWDQ1cklKbU9yMjVOTXd4QUlfLTVpdlNDbHF0YnJ2bmUwVjBPOV8xa3M5TDZhQktYN3k5NzJoSUV6N2dVOEVfbDRpR2pWWkxhTFpwWkRoNXI2UUphem1jRlVMTU9tS2FiM083T3lkRFdiSERzRnJiT25abTRkYjJZREhFcG1TQTVaY3F4YUJYTnhuWDZsNElZN3VOamp2bDlmdndDTG1oQ2FFQXhkWFd1azI0SVdodUZ1RkZrYUvSAaYCQVVfeXFMTmpmMThfWTFucEZMczVGeldvNncwT0NtR2E5OXNadmtUcDlGbl9Qc2ZGS3pEMEp3WkR3bzNXRkRRaFNFaDF6QU5UVThBS3NJVEhaQ1NrQXNKS2VhbmJuQUZXbWhLLVNaYmExSWtHRnlOcnZhc2JvNGFmcGlOQzJDWk9nd0lyUnpKRTZDY3dfT2p3TERNYlE0QkhrTW5iUy10RkFRUnJ5RDZrdFF1Ymd6dzZaYWtha0liekc5aHdlNkd0V3FNc0NaMDJsWFh6ZVdtRWFwU2YtSDF3bWUtanRCZ0d1eTFUWnNLTllsc3ZqeDdqVVFKOWpUSUgzUERNSnFScW1MY3B6MDJuRGlZbkF3Y1NDcUZDSkhSVDZSN0hMQWtxX2RUdWZB?oc=5",
+    "published_at": "2026-12-24T16:52:34",
+    "score": 14.97,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "That thing you probably thought happened behind the scenes before Amazon dropped “Artificial,” its film about OpenAI that’s scathingly critical of Sam Altman? It happened. https://t.co/0W0j8iDuS1 - X",
+    "summary": "That thing you probably thought happened behind the scenes before Amazon dropped “Artificial,” its film about OpenAI that’s scathingly critical of Sam Altman? It happened. https://t.co/0W0j8iDuS1 X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBETjJvaXVHQ1pBcTBxTVU5MTE2SGRxRjhJNUQ4bzY5bVR1QS04RW9RWmtWUGFSU0hhYnJuN3lXUlYtenZPamRlbFZEQVJhajZCMmFjNEstbFdMcWFqa1E?oc=5",
+    "published_at": "2026-12-24T01:05:22",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI CEO Sam Altman has directed millions into upgrades at his Napa Valley compound. Building permits reviewed by multiple outlets show $8.52 million for a 10,674-square-foot mansion, $1.8 million for an accessory dwelling unit, and $823,000 for a gar - X",
+    "summary": "OpenAI CEO Sam Altman has directed millions into upgrades at his Napa Valley compound. Building permits reviewed by multiple outlets show $8.52 million for a 10,674-square-foot mansion, $1.8 million for an accessory dwelling unit, and $823,000 for a gar X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52UFIzTVdCeWJaOG9wZnRlbzFKS0tRVE9NSV93bkpsVDlLUlRtQzQ5NlRRbXNkUzRFdDI4ZW43ZEJwbDM2UkdlWFVHel82Um1kWXVJNFdTc0VacldsdHEw?oc=5",
+    "published_at": "2026-12-24T06:08:51",
+    "score": 13.92,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that AI now surpasses humans in some areas. He emphasizes the urgency of government intervention as AI development accelerates. https://t.co/6dI8LTfJTR - X",
+    "summary": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that AI now surpasses humans in some areas. He emphasizes the urgency of government intervention as AI development accelerates. https://t.co/6dI8LTfJTR X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KaHlSbl9TeE9CeFFDZHd0cTdDdnltaXZOOWtzZjZpcWF5c1VTcUliRUpxb2hFUkJ3UXJramVSOHk0TmJwVUJYaTdfLWJoYUpWMFBsUTlPSXF3MVBJUkJGZm13?oc=5",
+    "published_at": "2026-12-25T06:40:05",
+    "score": 13.81,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI CEO Sam Altman has renewed calls for stronger federal oversight of the artificial intelligence industry, warning that AI systems have become more capable than humans in some important areas, marking a significant shift that demands government atte - X",
+    "summary": "OpenAI CEO Sam Altman has renewed calls for stronger federal oversight of the artificial intelligence industry, warning that AI systems have become more capable than humans in some important areas, marking a significant shift that demands government atte X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIUzZySl9BQkgxeUxsbW9RZGNkNmI0N1JKdHBEVnFTN2pyODZBaWJMMW11U2R6aXM4ZHYtREJjTkdqMHJCTVNkbXo5b3l1WmYzbk44N19PVnlta3VXOGFMYjZR?oc=5",
+    "published_at": "2026-12-25T06:33:00",
+    "score": 13.8,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI's Sam Altman calls for federal AI watchdog, warns models surpass humans https://t.co/aE7UDf5ktl - X",
+    "summary": "OpenAI's Sam Altman calls for federal AI watchdog, warns models surpass humans https://t.co/aE7UDf5ktl X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15Y3NjTkRBeTR4VmhhRWw4WnJMYjFGUU9FR2E5djJiQ2RTU3gtTlBXd0lmQ3VUX2c5dXY0ejFsMFgzRWdRb3lqM2oweld2aFFrcGJPMWJrazU4U1M4MGR3M1BlTzU?oc=5",
+    "published_at": "2026-12-25T05:24:01",
+    "score": 13.68,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI CEO Sam Altman proposes a federal agency to regulate artificial intelligence and set limits on its capabilities. He warns that future AI models could surpass human intelligence in certain areas, highlighting the need for stronger safety measures and reg - X",
+    "summary": "OpenAI CEO Sam Altman proposes a federal agency to regulate artificial intelligence and set limits on its capabilities. He warns that future AI models could surpass human intelligence in certain areas, highlighting the need for stronger safety measures and reg X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44Nk8xbldEUkkwODhqZGNwZjkwQUgyOWpYUzlKNEhyZmNvQXgtNE5tbjFxNFo4X3RwN2hVOXJHNWJ3d0ltUkd3VnJwanJWWFNSMGZhT3RrX01zSnlQbC1sNlZUOW8?oc=5",
+    "published_at": "2026-12-25T04:50:34",
+    "score": 13.63,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. #SamAltman #OpenAI #ArtificialIntellig - X",
+    "summary": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. #SamAltman #OpenAI #ArtificialIntellig X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUldyT2liNTY3dWl1aXVZT0lISjJmZWp1M3U3cER3allPRHNoTWVwR2RsNTVHSUpfRWozaXYtbUM0eXZadFotdk1nNnQ0Nk9oU0J6TFVIUFpYem1vWkJuaktXcTZqWnc?oc=5",
+    "published_at": "2026-12-25T04:23:40",
+    "score": 13.59,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI CEO Sam Altman proposed a potential new federal agency to have a solid direction when it comes to artificial intelligence. https://t.co/ke0yeYnYGB - X",
+    "summary": "OpenAI CEO Sam Altman proposed a potential new federal agency to have a solid direction when it comes to artificial intelligence. https://t.co/ke0yeYnYGB X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lTjI1Vmx1bEdHekFYMTBRQ21xODJoZ2FXMVJ2UkJPYmRtVzBBRlhWZmlyMy1hT2pTRG9rNkJSWXoxdjRfcU9RdDFmbTRBMzhPcU5Zb2RSTlNuV1lHSDdIRWJfbw?oc=5",
+    "published_at": "2026-12-25T03:30:04",
+    "score": 13.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "24/7 Wall St.",
+    "base_bonus": 3.0,
+    "title": "Elon Musk Just Said 'Doesn't Sound Like the Humans Are Fully in Control' About Anthropic's AI Agents. The Stock Added $200 Billion the Next Day, and Anthropic Has Agreed to Pay His SpaceX About $3 Billion a Month - 24/7 Wall St.",
+    "summary": "Elon Musk Just Said 'Doesn't Sound Like the Humans Are Fully in Control' About Anthropic's AI Agents. The Stock Added $200 Billion the Next Day, and Anthropic Has Agreed to Pay His SpaceX About $3 Billion a Month 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQjN5b01HN0lRRE9ZNllFbGx6NTVDWm96Rm5nVHhXQWhqNV9LLTV3NENpUGh3SGhsWG9KckQwZDlPRkgwODNrNlg0SGNyRzdvbWxkSzdaZXliRFd2dGlLWEV3VmNTbUpHY1FuU2ltdVBfV3NiTGs2VzZRRFRXMi1sRVBNWGsySFRRaEo2eHRnMVhyRFV4WWlWXzZQNlhuX1J3eFNtb2N0RzRCdWFRaG1uTU5jTmJpUlRFYkpfX09Ud1NhSWJtVHhHd3gwZmRuM25JR2d2RnlqdEhkRTJKT1BRQnZXQmI5bU5HRm0zRGJueGtjOUVsdWhVaXJ2VmE4N1dFcHNmSHZxcmVqUjRaZ3M1YVJkcjRNUUpJZWNsdFhBdlBVVFN1QlFHTmlqZnlOMm84NkFabkItZ1B5bXlFcmhXcVU0RE9reU1QaUVzOWNnNmRjQQ?oc=5",
+    "published_at": "2026-12-24T10:43:00",
+    "score": 13.37,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Elon Musk"
+    ]
+  }
+]
