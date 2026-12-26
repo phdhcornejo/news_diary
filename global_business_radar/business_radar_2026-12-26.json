@@ -1,0 +1,420 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JUST IN: Jensen Huang says NVIDIA, $NVDA, will become a frontier AI model company. In a new interview, Huang outlined NVIDIA's ambition to compete at the highest level of AI research, taking on OpenAI, Anthropic, Google and xAI. The company plans to b - X",
+    "summary": "JUST IN: Jensen Huang says NVIDIA, $NVDA, will become a frontier AI model company. In a new interview, Huang outlined NVIDIA's ambition to compete at the highest level of AI research, taking on OpenAI, Anthropic, Google and xAI. The company plans to b X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zWEVhd2x6ZFdIZFhQUzJrMFMzbzM4MFliQ2ZLbl9NQkpJdXI5aThfTjl4OWdCYUtUcUtFZmNZN3VlYVNIN2gxZjZCdHRpZ2M1dlU5c0VZR1dlSzhoNHNuSA?oc=5",
+    "published_at": "2026-12-26T10:15:00",
+    "score": 24.23,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Jensen Huang",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "10 years ago, Jensen Huang hand-delivered the world's first AI supercomputer to Elon Musk's \"side hustle.\" On that August 2016 NVIDIA DGX-1, Jensen wrote: \"To Elon and the OpenAI Team! To the future of computing and humanity.\" What happened to that si - X",
+    "summary": "10 years ago, Jensen Huang hand-delivered the world's first AI supercomputer to Elon Musk's \"side hustle.\" On that August 2016 NVIDIA DGX-1, Jensen wrote: \"To Elon and the OpenAI Team! To the future of computing and humanity.\" What happened to that si X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NcnRhOU9zMFBxUFdJM2FmekxuMGZVaWJSU3ZwUE9oc3didkZjUTF4NFAxdWNwblR6RXE5aWQ5MmN2V0dtRUthdkxyd2pZTF9vX1NXNmh4U0pYZ0RmUmlwZ3ZrVXg?oc=5",
+    "published_at": "2026-12-26T10:12:28",
+    "score": 21.72,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "DD News",
+    "base_bonus": 3.0,
+    "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang - DD News",
+    "summary": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang DD News",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1NESFNlbV9KZGdncDdLNVVwNFBsQXdwN1c4NUVEWk0waFI1UEIydTNWYUhNQ1podXJJZGZCRU16ZFk1eGxDX2c0WmJCZVZRVWJNUjhMZTBqeXNFc2xUS2Rxd0VRYU9rR05xc1VyMVJwaWNZcWZoQWNvdDFKUlp4ZENyNloyUk9sazZudHFRd25QMm4wTmQyYVF6TWlZMUptcUxEano0OA?oc=5",
+    "published_at": "2026-12-26T03:30:43",
+    "score": 20.57,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Stocktwits",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - Stocktwits",
+    "summary": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMjkweHVuaHFfU2t6aENYQ3cwS3RCZ3cwLS1wdnNvcGZXTjVHbUt2Q2RoWGtIWnZobHplRlpMVXdYM1U2RjlneENCVmpBSVBMeVF2S1AxQU5tZHVtdmlsS19uQjdSYTd1UnVlc1k1a1BOVWJTLXdocmE3WHZzM2FTclBLc05OQ3hiU2Q2cjBXWldjbTFXSUVBYnd0eHF0SVcyNGR4ZXdBRGd1cEQ3NnYwcFp6bnVSUUJtMkhhb2xaOEpidjhXblpGby1HVnBYVWZOcng4T1BDUVBrbndRaHlpS3g2NFpxRmx0TDhpdnJOeUIxMkhtUFNiQXdIaHhOeDVkTFh1TTdiNWlEUDZ4ejNXa1R4UGI?oc=5",
+    "published_at": "2026-12-25T17:03:23",
+    "score": 19.56,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Sundar Pichai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia ($NVDA) CEO Jensen Huang said on the No Priors podcast that Nvidia will become a frontier AI model company, with existing partners like Cognition, a leading AI coding startup already valued at $78 billion, adapting Nvidia foundation models to outper - X",
+    "summary": "Nvidia ($NVDA) CEO Jensen Huang said on the No Priors podcast that Nvidia will become a frontier AI model company, with existing partners like Cognition, a leading AI coding startup already valued at $78 billion, adapting Nvidia foundation models to outper X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MN0dtU1ZDc3VQRzdRUEJQVUFpemY0Q2VTSU1Jczd6LXFxUXFXQURnNk5uR3VDZktCVXFRbVNuM08wbEpLZG5teFJkQ1ZjdUdlblBJMDJ5X2QtMVNPM1lTWVhrdkg?oc=5",
+    "published_at": "2026-12-26T07:46:11",
+    "score": 19.49,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Anthropic stock was reacting after OpenAI’s Sam Altman called for a new federal agency to oversee the frontier of the AI industry. Don’t hold your breath. https://t.co/r1P3Iv7ycZ - X",
+    "summary": "Anthropic stock was reacting after OpenAI’s Sam Altman called for a new federal agency to oversee the frontier of the AI industry. Don’t hold your breath. https://t.co/r1P3Iv7ycZ X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mX0tBSEZYQTh6WUN1ZVdfZW8zX3FSeUVoMngxM2E2cWRlQlJYY05oR09icUY0cWdfako4X281aTBfWklBSkVERDFDNk5QRHpVUW96eGYxRFpqTEpBc3l6dlBHdFI?oc=5",
+    "published_at": "2026-12-26T08:30:05",
+    "score": 17.56,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Anthropic",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Elon Musk's Love-Hate Relationship With Nvidia Boss Jensen Huang https://t.co/i3SJ8rFw2s - X",
+    "summary": "Elon Musk's Love-Hate Relationship With Nvidia Boss Jensen Huang https://t.co/i3SJ8rFw2s X",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LbDAwYk9sckc0RHBIa05vQ0pDemwwNHdDNHBNYzZSWjJMWUF3c0F6Uy1BRFBIWXhOakZ4WUR6Z1lRV1FPVWdjM1BPcGZNdGRzM2hzRDI0aHg?oc=5",
+    "published_at": "2026-12-25T18:21:14",
+    "score": 16.68,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "NVIDIA CEO Jensen Huang on AI cybersecurity: \"One model attacking us should be defended by swarms of free models.\" He argues that 99% of enterprise cybersecurity work should run on open, practically free models, because defenders only get scale asym - X",
+    "summary": "NVIDIA CEO Jensen Huang on AI cybersecurity: \"One model attacking us should be defended by swarms of free models.\" He argues that 99% of enterprise cybersecurity work should run on open, practically free models, because defenders only get scale asym X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5VkpwYjFscWVDZENzT3pIMGotREZ3a0FWTlhNVHlGeTZVZDdFNXZMT3pxeE01eldJTXRXalhXekpzaVYxdUtPbDFCcGtmUmljaGVjYWRMdDJyRHJLc2JNLUdtcVA?oc=5",
+    "published_at": "2026-12-25T13:15:43",
+    "score": 15.19,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Tech",
+    "base_bonus": 3.0,
+    "title": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’ - Yahoo Tech",
+    "summary": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’ Yahoo Tech",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemZkcnBpOTM5T2l5dUZnUU5Ta1Q2cHF4X2d4aTl5SDN6WWlNTkk3QVVmU3ZJNUE1ejU3S0I2anNjNjhDLXBYYUdlSDV2RFJiUFV6S0dhbFc0dkVaWWJsRlNBLVhhZUVFOGFHeW5lbUFFR3NuMU9VNTYzbzZUbmV6VVc0WmJLNnkybmI0cm5QU2RkX00?oc=5",
+    "published_at": "2026-12-24T19:00:05",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jamie Dimon",
+      "Microsoft",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "#ICYMI- For most of 2026, Jensen Huang was riding high, with Nvidia's revenue climbing from $68.13 billion in the fourth quarter of FY26 to $81.6 billion in the first quarter of FY27. - X",
+    "summary": "#ICYMI- For most of 2026, Jensen Huang was riding high, with Nvidia's revenue climbing from $68.13 billion in the fourth quarter of FY26 to $81.6 billion in the first quarter of FY27. X",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tWW5lOWg4Y2p5QUxGWVQyTnUwQ05PVmpGeWpaallCcHpjVmI3UXpRdzJQdV82Z1hGUUs5bEtsbGRRS21qYjlNSk4yMEd3aTE4RWxwV01obHUwTzg?oc=5",
+    "published_at": "2026-12-25T11:01:09",
+    "score": 14.97,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger - Yahoo Finance",
+    "summary": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY19zbjU3NjlUbXVjN0VBWG5GcF9heE1ERngwWXdNS2lZTmwxX094cFkyN2FkQWExaUJtZWJMQU5wbWd4SEdrX0xiMW1SOEpEcGlEM1RheVMyQmVpZHRaT3FQU2RvYVlVSnZSRlVBRkM1akVkRGs3WURiQ1VEVXlsYUNiNzAzMFVaS0ZVakVwSENvTjdJRHc?oc=5",
+    "published_at": "2026-12-26T02:30:00",
+    "score": 14.97,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - Yahoo Finance",
+    "summary": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbG1CQTlxTHJGc3FNcVVyclI4aVNxYkpmWWFBZjl2OVUzREhFc1ZPTzV3RGh6M1duR3RsX0k4VXRCMGxQemIxMy1NUVB6WTlmQVRtYkdJUU1UWTZya2dmQTcwbDduOFVMUm5mV2dMVFRkZ1NEUHBIejJvVVNPSElCMGljRllJTnItN2RXdDVMSG1kNW8tdGVwdUxHRzN0eWdyaFpCWE5B?oc=5",
+    "published_at": "2026-12-25T16:05:12",
+    "score": 14.96,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang ends Nvidia holiday email with 3 blunt words https://t.co/ZS9PlfeNlm - X",
+    "summary": "Jensen Huang ends Nvidia holiday email with 3 blunt words https://t.co/ZS9PlfeNlm X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xNDMzOVdQT3hfNE83RGxQZkpVOVJGR3FfX0FtZnY3di0yWFU5Rk01SmVkSTFLOWpkYkhVUVBXQWRzWGhuenlpOExFRUdNVHdVVllQYzc5dnAwM0FLd1E?oc=5",
+    "published_at": "2026-12-26T12:00:24",
+    "score": 14.9,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company https://t.co/55gGIcIyX7 In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist - X",
+    "summary": "Jensen Huang says Nvidia will now be a frontier AI model company https://t.co/55gGIcIyX7 In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYWnhmVVpTMXFlM25sSE9BRmZQcDNRQmdBQ2x2eGpBS2E3OUc5QUZkZGViV2oyZkxWbERsQ09fRVpSUm5VVU5iZ1hhamRXcXR4WGRTa25SOExKLTQxeWh2Rw?oc=5",
+    "published_at": "2026-12-26T08:43:42",
+    "score": 14.58,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Anthropic vs OpenAI: When Dario Amodei, Sam Altman can't keep their AI agents in check https://t.co/KDeHPTizH4 - X",
+    "summary": "Anthropic vs OpenAI: When Dario Amodei, Sam Altman can't keep their AI agents in check https://t.co/KDeHPTizH4 X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44ZFVSRFZobW10MjdKOFMySUN0SUZ1Wm9CMzljR2ZpN2JYZy1kZVZtQXM2Z1BwdVNlaDVTMHFiRG9Hak9uZzA2UVBManhZUUU0ZFpKYXFIcFFmdDd1dEJz?oc=5",
+    "published_at": "2026-12-24T14:41:21",
+    "score": 14.5,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang ends Nvidia holiday email with 3 blunt words https://t.co/IE8J808sgc - X",
+    "summary": "Jensen Huang ends Nvidia holiday email with 3 blunt words https://t.co/IE8J808sgc X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81anVUTlh6alNsYzhsc0UtRFhBdWZOMTBIX2xjbFY0d0dNQXZLbUJTWlh2elBhOHd4ZExoSlFRWDhpVk45Z2JWSHduNVFocFZvSzhFaXdsWFpZUWt6UFJCQnFR?oc=5",
+    "published_at": "2026-12-26T06:00:12",
+    "score": 14.31,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Crypto Briefing",
+    "base_bonus": 3.0,
+    "title": "Nvidia plans to become a frontier AI model company, says Jensen Huang - Crypto Briefing",
+    "summary": "Nvidia plans to become a frontier AI model company, says Jensen Huang Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sSUIxZnA4eEZ2aXhnT3JtTV9DVkVUaERNMHQ3b0gzd25tdXRsWm5pUlBJYU1mcFRRTmhhaXBXdlVVVUpDT0dkeWs2WFNIa0ZLSV9NamFFUkl0eFpUdE1laUxVR1lKdU9VQlNRSmFhMzc0NGV2?oc=5",
+    "published_at": "2026-12-26T10:44:49",
+    "score": 14.28,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Satya Nadella: Microsoft's CEO compensation dropped to $90.63M, despite rising cash incentives. https://t.co/e6R4OZXcLe #SatyaNadella #Microsoft #CEOSalary #Compensation #BusinessNews #TechIndustry #CorporateLeadership #Incentives #Financial - X",
+    "summary": "Satya Nadella: Microsoft's CEO compensation dropped to $90.63M, despite rising cash incentives. https://t.co/e6R4OZXcLe #SatyaNadella #Microsoft #CEOSalary #Compensation #BusinessNews #TechIndustry #CorporateLeadership #Incentives #Financial X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JU2N0XzdsQ1dYWW1nMnZ6bHhnTWhKODZkREY0VzlvREtvLXNiV3RBbEtGc1VZRlBwcVNkeEVzSGhISXNDQXpUdGU2N2R6NnFVNzNYVTRQTWcyZ2dwa0E?oc=5",
+    "published_at": "2026-12-25T07:49:48",
+    "score": 14.16,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Microsoft",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money - Yahoo Finance",
+    "summary": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNE02YjJCejd4ZjBNSV9qTGJERjc3Zi02eXFQNlNmSlp3QUpka1R6RV93eC1JWFViS3R4QzMwWThYaFJLR2lPVG1hd3RmSXNCcFN1YnFQalU0aGUwMzZsMFk2WHpVbEs2STNrdjhnTnU2bEpxVWdYOHduRnkweXc3cmpydGtIaGhRUF9KX2wydjFHMHZzWFE1bnlnemE3N2MxMDNFQ0MxR0hjODRXazAxbnhnbl9wUEFtVlhGeEZUdENXbF9pYUowcm1UQmtwbHZHS0Z0bVVpN2N6VFFqS3lv?oc=5",
+    "published_at": "2026-12-24T14:45:00",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Apple",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Globe and Mail",
+    "base_bonus": 3.0,
+    "title": "Warren Buffett's Successor, Greg Abel, Is Entering 2027 With 56% of Berkshire Hathaway's $343 Billion Portfolio in 4 Proven Winners - The Globe and Mail",
+    "summary": "Warren Buffett's Successor, Greg Abel, Is Entering 2027 With 56% of Berkshire Hathaway's $343 Billion Portfolio in 4 Proven Winners The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOM1g5WWhFLUoxbHd6MDUza21WaEprWEtGcWxXNTE5V0NLaXgtRGJmbC1IVnB6YXl1RXVXZURMZUhPWXFlR0xNWWU1YTJ5dWlFdldJWVVCdlFVRlRCT2dob3BwYWJZcXFnT29GaHA4dkNFLS1TQ1hCNXBiU3Y4Um0xY3c2MTlKc0tuWHc3UFpGdWFpMkRRSmZKY3phc2Mta2EwdjBNZnA0ZU42dFJCOEFYZHc2Nlp4ZFBpV1BHcjU2UldCWjY4d3FIc2QybzkyYkFHYnhPS0pZbnN0WENKVC1VR0RjU25QeUd6YkxkNGdoaDh5VWh5UW5uMFVpSHdTZlpxLS1sRGRmbU9LX0p2bUpMWHo2Y2pjU1BXSklxWUQ2YWZHT29oWE5ybmE4UmlqMlRDRlV6TXRIamI?oc=5",
+    "published_at": "2026-12-24T14:40:20",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "President Donald Trump sees Nvidia CEO Jensen Huang “as being invaluable to the stock market even though after he helped reinstate him, the stock market went up temporarily before also not giving him the results that he wanted,” says @KannoYoungs. - X",
+    "summary": "President Donald Trump sees Nvidia CEO Jensen Huang “as being invaluable to the stock market even though after he helped reinstate him, the stock market went up temporarily before also not giving him the results that he wanted,” says @KannoYoungs. X",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wMEs5WWd6QUVrdHk1bDJsM1BnNVdxWHptZ3hJVVhCN2U2NThQVnNabWU1Vk9UNHRpT09tcnVoTFEzcXJKZ2dBcTlrRlZjb1lLZFc2THZmUkVVTHNpTkptM1VaMERLWlNQOW90UWJ5U20?oc=5",
+    "published_at": "2026-12-26T01:37:10",
+    "score": 13.89,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]
