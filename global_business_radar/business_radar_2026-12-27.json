@@ -1,0 +1,440 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang says Nvidia plans to build its own frontier AI models, putting it in direct competition with OpenAI, Anthropic and Google - X",
+    "summary": "Jensen Huang says Nvidia plans to build its own frontier AI models, putting it in direct competition with OpenAI, Anthropic and Google X",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NVFidjluQXFDTjZmNmM5M2J6YWx3RUdRY3d0TklEUzYyangzOV9GREtLUklWVG5sUzJRVTVXSUpZOWRPclZEc1JYTkptOEx2NzJrRFZORlIxMTQ?oc=5",
+    "published_at": "2026-12-26T20:33:00",
+    "score": 22.87,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Jensen Huang",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang is doing to OpenAI what Google did to Microsoft. This week he said Nvidia is becoming a frontier AI model company. It builds the models, then gives them away. Everyone's calling it a war on his own customers. I think it's much smarter than that. - X",
+    "summary": "Jensen Huang is doing to OpenAI what Google did to Microsoft. This week he said Nvidia is becoming a frontier AI model company. It builds the models, then gives them away. Everyone's calling it a war on his own customers. I think it's much smarter than that. X",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRmhUSXBtdkQ1YldMeXlmeEFyZHdGQzluS0xOczg5b0JGcFhnbG5Uc29kWm1IemNnQ18wUTlIWmpwTjZzT3lrNWRrWnByeU9wQl92SDV3QzhRTk03M2c?oc=5",
+    "published_at": "2026-12-27T00:48:07",
+    "score": 22.79,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Google",
+      "Jensen Huang",
+      "Microsoft",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JUST IN: Nvidia CEO Jensen Huang announced the company will become a frontier AI model developer, building foundation models to compete with OpenAI, Anthropic, and Google. - X",
+    "summary": "JUST IN: Nvidia CEO Jensen Huang announced the company will become a frontier AI model developer, building foundation models to compete with OpenAI, Anthropic, and Google. X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14UVdtSjMwMXg0QXNHUTM2am1iOVUyQkZkSk85cl9YMGZkRTdBSXJxZzlxSGhKXzFrYmFNWExoUTRLRjVMenQ0Y3Vmc3RfWFlxcTYzcEZpRS05V1RxUi1iQU93?oc=5",
+    "published_at": "2026-12-26T10:50:11",
+    "score": 21.93,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Jensen Huang",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia is about to compete with its own customers. Jensen Huang says Nvidia is going to become a frontier AI model company, building its own models. That puts Nvidia up against OpenAI, Anthropic and Google, the same companies spending billions on its G - X",
+    "summary": "Nvidia is about to compete with its own customers. Jensen Huang says Nvidia is going to become a frontier AI model company, building its own models. That puts Nvidia up against OpenAI, Anthropic and Google, the same companies spending billions on its G X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1anAza3NyZ1M4d19ubjQxZEZ6N0I0dDIzMHdMdFlHRHlxZ1JFNlp1VzdqSFgyT2VDazJtakFSbEM3cjh3QzlOQWhlTTM3QWNkZ0xjc2F5aUI2Vzl1N0M0WENGQQ?oc=5",
+    "published_at": "2026-12-26T10:32:09",
+    "score": 21.9,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Jensen Huang",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Everyone names BlackRock and Vanguard as Nvidia's big owners. State Street and Fidelity also hold more shares than founder Jensen Huang. The four fund companies together: 22.7%, held for their clients. - X",
+    "summary": "Everyone names BlackRock and Vanguard as Nvidia's big owners. State Street and Fidelity also hold more shares than founder Jensen Huang. The four fund companies together: 22.7%, held for their clients. X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0RXJOXzJ2clVsQ1gyeHl2LVhPRkVDS0UtaHprbGVpdU5kamcxUmdDdm9QRHN4VGJpa0ZpTGZMallCajFuNFIySjU1UjlFSlNDSkFILTA2LTdMbGQ3ZDVGVGN3?oc=5",
+    "published_at": "2026-12-26T15:35:31",
+    "score": 21.89,
+    "category": "Entrepreneurship & Venture",
+    "matched_entities": [
+      "Blackrock",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JUST IN: Jensen Huang says NVIDIA, $NVDA, will become a frontier AI model company. In a new interview, Huang outlined NVIDIA's ambition to compete at the highest level of AI research, taking on OpenAI, Anthropic, Google and xAI. The company plans to b - X",
+    "summary": "JUST IN: Jensen Huang says NVIDIA, $NVDA, will become a frontier AI model company. In a new interview, Huang outlined NVIDIA's ambition to compete at the highest level of AI research, taking on OpenAI, Anthropic, Google and xAI. The company plans to b X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zWEVhd2x6ZFdIZFhQUzJrMFMzbzM4MFliQ2ZLbl9NQkpJdXI5aThfTjl4OWdCYUtUcUtFZmNZN3VlYVNIN2gxZjZCdHRpZ2M1dlU5c0VZR1dlSzhoNHNuSA?oc=5",
+    "published_at": "2026-12-26T10:15:00",
+    "score": 21.87,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Jensen Huang",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang co-founded Nvidia and held 3.58% of it in March 2026. On September 30, 2026 BlackRock managed 8.1% for its clients, and all units of Vanguard together 9.6%. - X",
+    "summary": "Jensen Huang co-founded Nvidia and held 3.58% of it in March 2026. On September 30, 2026 BlackRock managed 8.1% for its clients, and all units of Vanguard together 9.6%. X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCWjlOT0pnV0tVNk90ZVljMjY1bkt2UkwtX1ZkU2NRRlhQdS1WTm43Vk5JLTdXdEM5S0NyVE9IRGotOVNRSG5BTVAxdHB5a0pSR3pwdVVHdWR0Yy1YNG1JZElR?oc=5",
+    "published_at": "2026-12-27T05:32:25",
+    "score": 20.75,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Blackrock",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI's Sam Altman is urging the creation of a federal AI regulator and possible limits on how intelligent AI models can become, while Microsoft's Satya Nadella says AI is giving hackers an edge. https://t.co/aEBesepKW2 - X",
+    "summary": "OpenAI's Sam Altman is urging the creation of a federal AI regulator and possible limits on how intelligent AI models can become, while Microsoft's Satya Nadella says AI is giving hackers an edge. https://t.co/aEBesepKW2 X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LQS1pRWRBczdhd1VRQmFMYUt6R0lBRGVwQjZLcWdJS1JneUQzQUw1dzV0R3B1eE1KSVdhSXdKWUZfZ3B1WFM1bmlGemlOM1dKVk81VXFtWG80U09FRkZr?oc=5",
+    "published_at": "2026-12-26T13:45:09",
+    "score": 19.71,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Microsoft",
+      "Openai",
+      "Sam Altman",
+      "Satya Nadella"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "10 years ago, Jensen Huang hand-delivered the world's first AI supercomputer to Elon Musk's \"side hustle.\" On that August 2016 NVIDIA DGX-1, Jensen wrote: \"To Elon and the OpenAI Team! To the future of computing and humanity.\" What happened to that si - X",
+    "summary": "10 years ago, Jensen Huang hand-delivered the world's first AI supercomputer to Elon Musk's \"side hustle.\" On that August 2016 NVIDIA DGX-1, Jensen wrote: \"To Elon and the OpenAI Team! To the future of computing and humanity.\" What happened to that si X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NcnRhOU9zMFBxUFdJM2FmekxuMGZVaWJSU3ZwUE9oc3didkZjUTF4NFAxdWNwblR6RXE5aWQ5MmN2V0dtRUthdkxyd2pZTF9vX1NXNmh4U0pYZ0RmUmlwZ3ZrVXg?oc=5",
+    "published_at": "2026-12-26T10:12:28",
+    "score": 19.37,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang says Nvidia will be a \"frontier AI model company\". Anthropic alone spends 27% more on research than all of Nvidia: about $9.5B against $7.5B in one quarter. And Huang does not say Nvidia must win the chatbot race. - X",
+    "summary": "Jensen Huang says Nvidia will be a \"frontier AI model company\". Anthropic alone spends 27% more on research than all of Nvidia: about $9.5B against $7.5B in one quarter. And Huang does not say Nvidia must win the chatbot race. X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ISmZiU2tEMXRSLW9pcF8wcVR4bEkxYmgtN1piYXFHZHRKaTdEREVtaGpoT2pqSjZPYVN4MUJXaVY0bWdDazVMNUUyczhVUlB1UHNzb2wtYTBVeHV1eWZLTWhn?oc=5",
+    "published_at": "2026-12-26T13:37:31",
+    "score": 18.7,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "DD News",
+    "base_bonus": 3.0,
+    "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang - DD News",
+    "summary": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang DD News",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1NESFNlbV9KZGdncDdLNVVwNFBsQXdwN1c4NUVEWk0waFI1UEIydTNWYUhNQ1podXJJZGZCRU16ZFk1eGxDX2c0WmJCZVZRVWJNUjhMZTBqeXNFc2xUS2Rxd0VRYU9rR05xc1VyMVJwaWNZcWZoQWNvdDFKUlp4ZENyNloyUk9sazZudHFRd25QMm4wTmQyYVF6TWlZMUptcUxEano0OA?oc=5",
+    "published_at": "2026-12-26T03:30:43",
+    "score": 18.22,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI CEO Sam Altman calls for stronger AI regulation, warning of growing risks from advanced AI systems. Meanwhile, Elon Musk highlights AI's transformative potential across industries, even as concerns over cybersecurity, safety and human control conti - X",
+    "summary": "OpenAI CEO Sam Altman calls for stronger AI regulation, warning of growing risks from advanced AI systems. Meanwhile, Elon Musk highlights AI's transformative potential across industries, even as concerns over cybersecurity, safety and human control conti X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JczZHeW1aMDZHM3QzOFBzS2hJSGkyVFBFdHpJckE3X2xUeW85b01KMXhfcEpuVkdmaXR3NGhKeFJtcXkyWFZhRzJWZGM3VjJrM1AwVVloTW9URXpiSlpBVnZR?oc=5",
+    "published_at": "2026-12-27T12:27:44",
+    "score": 17.92,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "#Nation2Nation | OpenAI CEO Sam Altman calls for stronger AI regulation, warning of growing risks from advanced AI systems. Meanwhile, Elon Musk highlights AI's transformative potential across industries, even as concerns over cybersecurity, safety and hu - X",
+    "summary": "#Nation2Nation | OpenAI CEO Sam Altman calls for stronger AI regulation, warning of growing risks from advanced AI systems. Meanwhile, Elon Musk highlights AI's transformative potential across industries, even as concerns over cybersecurity, safety and hu X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53YURGOHdocVZ3RTlyQ0s3MmRpU2RBY1NCX2szVDlwUVI2Q0wwMVhXSE9wUXVjTndlZTM4Z3ZfcjZDOXFMOTgwNF96WDNhVUhzbk45OGRxbFE0aTJXVnhidQ?oc=5",
+    "published_at": "2026-12-27T10:15:14",
+    "score": 17.7,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Times of India",
+    "base_bonus": 3.0,
+    "title": "Three months after hosting Nvidia’s Jensen Huang and Google chief scientist Demis Hassabis, King Charles - The Times of India",
+    "summary": "Three months after hosting Nvidia’s Jensen Huang and Google chief scientist Demis Hassabis, King Charles The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQTTNKZnJJTUZmaGJnZHVhdFd2cnlmanF2c1R0Z2p6MFFVZWpoMkw3WHVRT2VOdGFSZkRpejNKOGxrU3RQTW1YNzJxUEZyVm16c0lwNy1qWllxTUlBX1Z1cndnMW9hSjcxUlNmc1lsV1RsMTI4OF9DLXpjZUw2T0xtT2hTMDZOMlVzSVJUMFdoOFJYYzZuV1YwYzJzNkhKdzdhZWlVdlhiUEdiazlmMHdQWXlNbExXSndiYWtPOGM2eHBwaEJjWHhreUdSLTZNTWdoOHFUc3I2WjBSa3BfZHF6OHRNUThhRHhOellkSGFuX0ZINTNNZDB1dUs4aTZwdTdySFhZZ0FwUWF3SnhqRDRsSUtMTWxLel85c0QxZEU2TDFKbzQ4a3liR0VoZFNmaURER2lGMlpCVHd2el85aFpkWUxodnFqWlRtbGVnN1N2RXlSUXpyODZGTTJZeVI4aFo5dXhzRlYwSmhkei0za241TENaOW1hUlAzZXl4ZU9Yd1BaN2UzNFU2aV9yUzMwZ9IBkwNBVV95cUxQRUJiWXNlM0EtNEF6Vml0dHFTWVFHMVBsM2R3b3ROQUp2M0dvWjdlUWQxZnN1T0daN3hBRzNnWTYtT2x1dTM5NHZiUTRiTTUzUTNrUDZhWXJUdV9JRHUxdV9uWWRyR0R1QzV5X1NJRW43eVhWU2IybFUzVnlhVTZSaWh3djZ4bTAtODg1dzRwUE85b2RxQTU4cmJpNFRZMHZZcnhRVFV3WV9PM2tza0RhWHZWcEVRYU9nN2xJOGhhdzRUbzNmamZQdDVMZFFrOGpxeHlkMHBlMWwyWmloamFPNzBTNzhTekYyYk9LcWJhaF9rV1Y0YjRFZlJaWGMzYllzYU0zeXN0TEhUT3JRaXBRZVpLamw1VC0yWWhBb090YV9JWnd2ZEhXVERCZXpmTzBJcWpQb0hSckVYUVc3X0d4TW1TaENXaDZNWnFEYlg4TUFlZWFOckljSWthZ3lRa2x4Z0ZoeXVpYWV6Ul91d1NJcWE3QkRmZjNFd0RCS1haUEYwTW9EU0ZfZlNKVWJwTmMzaWlB?oc=5",
+    "published_at": "2026-12-27T10:32:00",
+    "score": 16.73,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Google",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Inshorts",
+    "base_bonus": 3.0,
+    "title": "I created OpenAI as a side hustle: Elon Musk | Musk co-founded OpenAI with Sam Altman, others | Inshorts - Inshorts",
+    "summary": "I created OpenAI as a side hustle: Elon Musk | Musk co-founded OpenAI with Sam Altman, others | Inshorts Inshorts",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLWxPdjhCNDZCbk5hNjU2akZMblVkUnFVLU1sTFVBU3p0WkMtaVFpWlExMTNjVlVaRWJVbTdmNGkwNndMOXJGTU5QSWVQMmFtUEtWSVI0RDhwX2VLYzdNVWNjV0FaNTljR2dFT3JKUC0wNWYyc0NabVcxTnM4Y3Bnbk1KN0NublJMUEg0ZlZlRVrSAZYBQVVfeXFMUFYydldtNlRIbG55R3hBczByWUxYUGw5YkJmQXZIV1hMMmZlU1h5SjZ0VGpYa01xVTRKRUJqakVMeEx3Z2Fkb2Y5VHQ4X2p2RHZLeVlTREs5NjlIVnQ0NVpLalMtOFVWMmVPWDQ3bkw4andvTXJ1OWdVelZCb3J2THdBM05KOWpSM09hVHQ0TUdZZ3hveldn?oc=5",
+    "published_at": "2026-12-27T04:23:11",
+    "score": 16.63,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "TradingView",
+    "base_bonus": 3.0,
+    "title": "Key facts: NVIDIA sales up 103%; Jensen Huang targets AI, Nemotron 4 expected early 2027 - TradingView",
+    "summary": "Key facts: NVIDIA sales up 103%; Jensen Huang targets AI, Nemotron 4 expected early 2027 TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmZ1VXNOZDZQUU93MFNCOGJFdkZRTENBNHpESE5FNmpTWVRjMS1FUWU2SGlHRDdlcGFhTXQzT3dnNEdMVzdxLXRzQUdVVTczU0daYmJSdkpFVUFCSFNQb1VCOW5UQlhDbEpCRy00MjhaazZGN3BvVl9SbEJ6VkZqY011dGIwQ2lGRkdsNThkSElBZ3RLa05NVXJSRWVjVS1vUXlMT1Nsd1FHX1BnNnJZalVwYWZtRGJpR1p3SE9kVlpndVByN2VGdnZtRHl0bzktWVlTZl9TOTNXY2xiNXFJ?oc=5",
+    "published_at": "2026-12-27T08:00:00",
+    "score": 16.49,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "BlackRock CEO Larry Fink sold $37.7 million of stock in 2026. That is the same sum as Fink's total reported pay for 2025. - X",
+    "summary": "BlackRock CEO Larry Fink sold $37.7 million of stock in 2026. That is the same sum as Fink's total reported pay for 2025. X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DaGp2Q2VzWUptRjQyYU5BX0tiR1Y3cVEtR0FtTlZ3U3pocS1CVk9fZlVKSWNKV2Mwcm9kaGdkcHhyaUc2cTB0OU55MlktRTRjSGFNWVdSWGVnbF9vN0cxSkV3?oc=5",
+    "published_at": "2026-12-26T21:24:59",
+    "score": 16.46,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Blackrock",
+      "Larry Fink"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day - Yahoo Finance",
+    "summary": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVnJXaDI4aTBmb2FOTHhNcEREdVRZTDRvN2FDQlF2eEV1V1kxQTBrb3htSTJCclpDQXNnTG9hUkJzMWhXRmw1Rm1lZ2k4cThIcVBiaHR0RnB0UDZ0Q1d4M1ZoRlh0cVdmOVJ2UmZrdFBORFFLVVNtWHdfZU5LYWkwM0Z1a3BxVnJITERJR0hIT1RpT1c1R25uRlZuLUo0NU1wb1lhRlF5cENDbWV6Q2JEX0xJUzZhZjdyRlV2ZHRyWEpHVnZqYWhWMWtQRHhxdmxMZ3N6dGJxQ3dOMURpc2FqYm8wVmRHSV9KYlJQMU9n?oc=5",
+    "published_at": "2026-12-26T14:00:00",
+    "score": 15.74,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Apple",
+      "Berkshire Hathaway",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "BREAKING: 🇺🇸 Jensen Huang says NVIDIA will transform into a frontier AI model company — no longer just selling chips, it's stepping in to build top-tier AI models itself. $NVDA NVIDIA used to sell the shovels, supplying chips to model builders like OpenAI an - X",
+    "summary": "BREAKING: 🇺🇸 Jensen Huang says NVIDIA will transform into a frontier AI model company — no longer just selling chips, it's stepping in to build top-tier AI models itself. $NVDA NVIDIA used to sell the shovels, supplying chips to model builders like OpenAI an X",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54a3JkQ2RoVXJPV1pjbFA2TVpCT3RDTVh3MENrRjN2dGhGNFg1WXgtYmxLeTQ3cUUwbHY2VUhqZVZGYTdWbEpPbnNzLVplOTZ3dHplX1ladkwwSFhFU2EwS2VtMWROQ1pLb1BLY05Obw?oc=5",
+    "published_at": "2026-12-26T04:53:41",
+    "score": 15.35,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Moneycontrol.com",
+    "base_bonus": 3.0,
+    "title": "Elon Musk calls OpenAI his ‘side hustle’, recalls why he fell out with Google’s Larry Page - Moneycontrol.com",
+    "summary": "Elon Musk calls OpenAI his ‘side hustle’, recalls why he fell out with Google’s Larry Page Moneycontrol.com",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHNKNUhHZ1hNbDZtNmdjVFlGNTFHM3FaaVZKVUFvWmRNN25td2MweE1MN0pFeWMxVEZoOGdaMVM3NjBCZmdTcEw0NjBqYURpVDBrVTdiV2xLc2RkWFVaRllZOEpORzJ6cmZCbjlaYzRkWTVjMzFuRFRMZWxMQkNtVmNhZ3J4UDBJTGZUS0JBTUNpYXFkYVQ0cG1PMmtLYzg5Ml9ESmRRYkFMblVvY2Q0elE4b1dmLUFKd1pJS3Jpa05sQ0NlOGhFWm5fTkFrNlpQTW1fSmd3UnQ1emhj0gHiAUFVX3lxTE9mQlBpSGs1dUg5RzhMS19PaHFaeXFNS0IxY1g5VGZwNEtCUEVhNDVncWlYR2Fic01DODA1enlaSGg2bndxb21QVGlaNmFVampUOXV4M29SemJPLUpMOFY2ZEh3VzRKLW4xLUlOYkxnZ05SY1ZJaUxXX2tyb0thNFo0NE1uekwxcmczTEJPQWI1c1FJVVB5LXlRc01jemUtQnM0TW9UaVVkeWh0OEQ0U2VpMUN4Z1JVYXRSRm00SUdaQW1DbFFCWUlLbnFsZG90V09MYWdKZUpkVGlZb3JnTXVMOEE?oc=5",
+    "published_at": "2026-12-27T05:39:31",
+    "score": 15.26,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Google",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Anthropic stock was reacting after OpenAI’s Sam Altman called for a new federal agency to oversee the frontier of the AI industry. Don’t hold your breath. https://t.co/r1P3Iv7ycZ - X",
+    "summary": "Anthropic stock was reacting after OpenAI’s Sam Altman called for a new federal agency to oversee the frontier of the AI industry. Don’t hold your breath. https://t.co/r1P3Iv7ycZ X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mX0tBSEZYQTh6WUN1ZVdfZW8zX3FSeUVoMngxM2E2cWRlQlJYY05oR09icUY0cWdfako4X281aTBfWklBSkVERDFDNk5QRHpVUW96eGYxRFpqTEpBc3l6dlBHdFI?oc=5",
+    "published_at": "2026-12-26T08:30:05",
+    "score": 15.2,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Anthropic",
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Globe and Mail",
+    "base_bonus": 3.0,
+    "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027? - The Globe and Mail",
+    "summary": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027? The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOalpMMTYwUXFrNlh4LTNkTWlkZGpvTEdJb1laTGttLUVKSzlRc0M2MXZCY0hVZGdnUGxTem55MXR5TFpfUEVCNGdGZjkwVmFjZlRUZzFwclEwYW9INnVOajRPZ2NfbWppY24wblV6Y05xejVpYTI4U2pGbkFCLWdqUzJ5N1ZUVHJwdzYzOUNyaDZmbHJQaFdPdEFZblVNeFAzVXFZNzdYZWN4NG5jMkt2YlYyYTlZVWZ2a0ZVMnMxYkJSUXJRUzByNUR6QVBQNE4tbHlMME8wVGVydXZNeW93VDVmS3JFaWRISVRMS1Fn?oc=5",
+    "published_at": "2026-12-26T17:22:10",
+    "score": 15.06,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Alphabet",
+      "Apple",
+      "Warren Buffett"
+    ]
+  }
+]
