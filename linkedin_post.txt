@@ -1,11 +1,11 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-27)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-28)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
 1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
-2. [Corporate Strategy & Leadership] Jensen Huang says Nvidia plans to build its own frontier AI models, putting it in direct competition with OpenAI, Anthropic and Google - X (X)
-3. [Corporate Strategy & Leadership] Jensen Huang is doing to OpenAI what Google did to Microsoft. This week he said Nvidia is becoming a frontier AI model company. It builds the models, then gives them away. Everyone's calling it a war on his own customers. I think it's much smarter than that. - X (X)
-4. [Corporate Strategy & Leadership] JUST IN: Nvidia CEO Jensen Huang announced the company will become a frontier AI model developer, building foundation models to compete with OpenAI, Anthropic, and Google. - X (X)
-5. [Corporate Strategy & Leadership] Nvidia is about to compete with its own customers. Jensen Huang says Nvidia is going to become a frontier AI model company, building its own models. That puts Nvidia up against OpenAI, Anthropic and Google, the same companies spending billions on its G - X (X)
+2. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
+3. [Finance & Capital Markets] Scaling AI for everyone (OpenAI News)
+4. [Corporate Strategy & Leadership] Frontier Model Forum updates (OpenAI News)
+5. [Corporate Strategy & Leadership] OpenAI and Amazon announce strategic partnership (OpenAI News)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
 #BusinessStrategy #Finance #Leadership #Entrepreneurship #GlobalMarkets
