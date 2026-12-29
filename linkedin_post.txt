@@ -1,11 +1,11 @@
-GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-28)
+GLOBAL BUSINESS, FINANCE & LEADERSHIP RADAR (2026-12-29)
 Top signals across global executives, corporations, venture ecosystems & social media:
 
 1. [Corporate Strategy & Leadership] Joint statement on transition to post-quantum cryptography (OpenAI News)
-2. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
-3. [Finance & Capital Markets] Scaling AI for everyone (OpenAI News)
-4. [Corporate Strategy & Leadership] Frontier Model Forum updates (OpenAI News)
-5. [Corporate Strategy & Leadership] OpenAI and Amazon announce strategic partnership (OpenAI News)
+2. [Corporate Strategy & Leadership] Nvidia CEO Jensen Huang just announced the company will become a frontier AI model developer, building foundation models to compete with OpenAI, Anthropic, and Google. Speaking on the No Priors podcast, Jensen pointed to 4 areas where NVIDIA beli - X (X)
+3. [Corporate Strategy & Leadership] JUST IN: @nvidia CEO Jensen Huang calls @MistralAI's new Mistral 5 "really extraordinary" and "right there" near the frontier. He says Nvidia's Nemotron coalition with Mistral, @perplexity_ai, and @cognition will rival OpenAI and Anthropic in specialised AI, r - X (X)
+4. [Corporate Strategy & Leadership] Jensen Huang just admitted to one of his biggest mistakes in the AI race. And it cost Nvidia a massive opportunity. He was asked why Anthropic runs on Google's TPUs instead of Nvidia's GPUs. His response was brutally honest: "Without Anthropic, why would - X (X)
+5. [Finance & Capital Markets] New Credit Facility Enhances Financial Flexibility (OpenAI News)
 
 Full interactive brief with active links: https://globalbusinessradar.netlify.app
 #BusinessStrategy #Finance #Leadership #Entrepreneurship #GlobalMarkets
