@@ -1,0 +1,416 @@
+[
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-02T08:00:00",
+    "score": 25.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Google",
+      "META",
+      "Microsoft",
+      "Openai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Nvidia draws more retail money than Amazon, Alphabet, SpaceX and six others combined in 2026 amid Jensen Huang controversy -Nvidia led retail stock purchases with $19B in 2026. -CEO Jensen Huang returned after a brief leadership crisis. -SpaceX and - X",
+    "summary": "Nvidia draws more retail money than Amazon, Alphabet, SpaceX and six others combined in 2026 amid Jensen Huang controversy -Nvidia led retail stock purchases with $19B in 2026. -CEO Jensen Huang returned after a brief leadership crisis. -SpaceX and X",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oVlJzV2VSTHNYU01kSEM4NUlsSnFyOElad0U2RGZhMWM4MUxBYVVRZEZWOGhKMU14SDdwT0dkeFg1WWt0akp0Z29GNnVPZGE4NlpBU3gwNEdiRkw4MlA0TlZtdHFSZUE?oc=5",
+    "published_at": "2027-01-01T04:10:57",
+    "score": 20.24,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Alphabet",
+      "Amazon",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "When Satya Nadella grows Microsoft or Sundar Pichai expands Google, shareholders are not expected to surrender their equity in recognition of executive performance. SheThePeople raises this compelling comparison in its examination of India's business d - X",
+    "summary": "When Satya Nadella grows Microsoft or Sundar Pichai expands Google, shareholders are not expected to surrender their equity in recognition of executive performance. SheThePeople raises this compelling comparison in its examination of India's business d X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYVHBaZEFyb3YtZWJ6ZkhlOWNORXRBR1FuRlNDWU1Mbjh2T2R4WHUyVWQwMHY0NFRESzhIN09YMlFocG5kN1pmMjJhLWJVOG1TU0ZOSW0xTW1aSlY2T1EzNEtRZlJpdw?oc=5",
+    "published_at": "2027-01-01T15:14:01",
+    "score": 18.31,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Google",
+      "Microsoft",
+      "Satya Nadella",
+      "Sundar Pichai"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "New Credit Facility Enhances Financial Flexibility",
+    "summary": "In addition to securing $6.6 billion in new funding from leading investors, we have established a new $4 billion credit facility with leading banks, including JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC.",
+    "link": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+    "published_at": "2024-10-03T07:00:00",
+    "score": 17.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Jpmorgan",
+      "Morgan Stanley"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "This year’s leading news stories include component shortages and supply chain disruptions, the scandal around Nvidia CEO Jensen Huang, 11-figure acquisition deals in the cybersecurity space, and the embrace of the channel by the leading AI technology d - X",
+    "summary": "This year’s leading news stories include component shortages and supply chain disruptions, the scandal around Nvidia CEO Jensen Huang, 11-figure acquisition deals in the cybersecurity space, and the embrace of the channel by the leading AI technology d X",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sUHV5bFQ2MW5SUnVfXzVCaDdHSjBsZWk3ZGNrMEMyQ3FIRTRLdEFXeDdTZzB3R1hBQVVjdUZLemowb2xoRTJTaDJzdzZYMDlkTGk5Q1hyUQ?oc=5",
+    "published_at": "2026-12-31T15:05:02",
+    "score": 17.5,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "The @nytimes still hasn't written a thing about the Anthropic spyware scandal, but was able to crank out 80 headlines in one month about Nvidia including this gem: \"Jensen Huang Betrayed the Leather Jacket Community\" 'All the news that's fit to print' is the pa - X",
+    "summary": "The @nytimes still hasn't written a thing about the Anthropic spyware scandal, but was able to crank out 80 headlines in one month about Nvidia including this gem: \"Jensen Huang Betrayed the Leather Jacket Community\" 'All the news that's fit to print' is the pa X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wemJyN1NrQWZVOGNwUnBxOVE3V0w0cTFuMFJLMnpqX0JVVEtlcTJqWE5UQXN4bWREaGFPei1CUk11VllweTF4dXRoeW1HVmt4VVFtYjVLVmNjOWh0Z3FTXzBR?oc=5",
+    "published_at": "2027-01-02T02:25:05",
+    "score": 17.4,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Ever wondered what the world's most successful people read? I built a free database of 139 book recommendations from 20 fascinating people, including: • Steve Jobs • Andrej Karpathy • Jensen Huang • Warren Buffett • Elon Musk • Bill Gates • Stephen King • - X",
+    "summary": "Ever wondered what the world's most successful people read? I built a free database of 139 book recommendations from 20 fascinating people, including: • Steve Jobs • Andrej Karpathy • Jensen Huang • Warren Buffett • Elon Musk • Bill Gates • Stephen King • X",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBMHprcG1NVVRrZ2syejFfUDl5dElIbEdBblEwZzhybjFKT2tzeVRNWURBUmR1Q0ZKS2xqRkd5ZXQybXdaY04xV0FjMzdrTDVsb0x3NXc2TlpaUGM?oc=5",
+    "published_at": "2026-12-31T14:42:20",
+    "score": 16.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Jensen Huang",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "Jensen Huang makes $126M stock donation. What his Nvidia holdings are worth now https://t.co/zbFBp1BZCL - X",
+    "summary": "Jensen Huang makes $126M stock donation. What his Nvidia holdings are worth now https://t.co/zbFBp1BZCL X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1dVZ3Z2NQVDhNdk9Ub2Y3UlF1enMtXzFHWC1yS0F6N0Fhck8tVEZVUWxhVGxTNkhuQkh1MkNadThZZEE4QmR6MC1BTFVBSzNscWxNTm1YQXF4RkRQdzJnWkxSbkE?oc=5",
+    "published_at": "2027-01-01T21:42:08",
+    "score": 15.94,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Arageek",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang gives away $126M in Nvidia shares, with $42M going to an unnamed fund - Arageek",
+    "summary": "Jensen Huang gives away $126M in Nvidia shares, with $42M going to an unnamed fund Arageek",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1pLNjViSVJ0d3p6VE9KTFFtc3RHaHFudWEtR3o2WjZaWnRWRjVwMGlJSmUtSDBqTm5xQi1HejFYUVAxTVlHX19Tck5ZOVFWSjMxanFDMVFHZDhzR3FLaU53eWtLbllyVlJ0YVgxUEFnNnBvazA3MUZEb2VPU2JUTTYyMG1STlYxOTlEVU5xbXdiZDBmTDZjOVpHOGVZam13TkxRUXU4bWpQQQ?oc=5",
+    "published_at": "2027-01-01T23:43:10",
+    "score": 15.64,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Scaling AI for everyone",
+    "summary": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+    "link": "https://openai.com/index/scaling-ai-for-everyone",
+    "published_at": "2026-02-27T05:30:00",
+    "score": 15.5,
+    "category": "Finance & Capital Markets",
+    "matched_entities": [
+      "Amazon",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "JUST IN: Is Sam Altman preparing for the end of the world? The OpenAI CEO has reportedly spent millions upgrading his million Napa Valley estate, with a $1.42 million solar power system, emergency generators, and reinforced underground structures. - X",
+    "summary": "JUST IN: Is Sam Altman preparing for the end of the world? The OpenAI CEO has reportedly spent millions upgrading his million Napa Valley estate, with a $1.42 million solar power system, emergency generators, and reinforced underground structures. X",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nMThyeW5kUnV2TVVQaWhoZGNRcDhRSENVcXV2M25iUkpaVVJ1bVZZeFgwTUktel9vSndvMUJQc0RIeE1ac0lvODNkb3ZoME5xa3RpY2Rsd0dtVXJwRVFr?oc=5",
+    "published_at": "2027-01-01T20:32:19",
+    "score": 15.33,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "BC Law prof Ray Madoff comments on donor advised funds in Fortune story about Jensen Huang’s $126 million donation of Nvidia stock in a single day: https://t.co/03NL9YwZZP - X",
+    "summary": "BC Law prof Ray Madoff comments on donor advised funds in Fortune story about Jensen Huang’s $126 million donation of Nvidia stock in a single day: https://t.co/03NL9YwZZP X",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WSlAzWjJPdy1lNGR6R29uWU1lc1hkZGhiNS0yZ19lR1VsVUhRbEJpNGd1ZER5Q0hHdUJ5Qlh5S0xpTGo5eE9felFaWVJTVjRoVDlyNnBIMVk1Zw?oc=5",
+    "published_at": "2027-01-01T15:17:40",
+    "score": 15.32,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "NEW: Jensen Huang's living trust donated 933,000 Nvidia shares on Dec. 22, about $126 million in company stock, with $42 million going to an unnamed donor-advised fund. News below ↓ 🧵 - X",
+    "summary": "NEW: Jensen Huang's living trust donated 933,000 Nvidia shares on Dec. 22, about $126 million in company stock, with $42 million going to an unnamed donor-advised fund. News below ↓ 🧵 X",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLLTRKd2w1b1FMZlB5LWNpZHlCV0w2ZjNHQmVNLU02dHFhd1dCTkNuaGo4SkFWcjdEQlplTzdFOTJpNlowNGVNWEFJLUdCY3BpaGhzS19aSklCSjZ5Q0lCdEl3?oc=5",
+    "published_at": "2027-01-01T15:01:52",
+    "score": 15.29,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Corporate / Ecosystem",
+    "feed_group": "OpenAI News",
+    "publisher": "OpenAI News",
+    "base_bonus": 3.5,
+    "title": "Frontier Model Forum updates",
+    "summary": "Together with Anthropic, Google, and Microsoft, we’re announcing the new Executive Director of the Frontier Model Forum and a new $10 million AI Safety Fund.",
+    "link": "https://openai.com/index/frontier-model-forum-updates",
+    "published_at": "2023-10-25T07:00:00",
+    "score": 15.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Jensen Huang donated $126 million in Nvidia stock in a single day, including $42 million to an unnamed donor-advised fund - Yahoo Finance",
+    "summary": "Jensen Huang donated $126 million in Nvidia stock in a single day, including $42 million to an unnamed donor-advised fund Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXUxNmlvenpzSzVkZ1Znc2VQcG9VYmhnY2g0YnB0U0h3WkZuQ3BpdmZlcVFKT05XY3lYRjgtaFdlZ1dNV3hLMnR3azFNa2dfTUhtcGpKMWE1M0xTcmhoUHpFSFR1WnpHUExzMkVBVDNfMEc4dGNqZDJzcFBnV1RGcThMZ0FQRGtvcGd2Q3JUbEQ5VGNKcTRIalNsUU5YZw?oc=5",
+    "published_at": "2027-01-01T12:58:00",
+    "score": 14.59,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "I got one question with Jensen Huang. And I almost missed it because I was busy tweeting about him. NVIDIA's team texted me: you're getting the mic next. I never saw it. The mic went to the person beside me. I texted back and asked for another chance. This i - X",
+    "summary": "I got one question with Jensen Huang. And I almost missed it because I was busy tweeting about him. NVIDIA's team texted me: you're getting the mic next. I never saw it. The mic went to the person beside me. I texted back and asked for another chance. This i X",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1naHBTTU1pSEduTGpfQWFZWUdlRDVKeUxmc2VnTjljN2d0Q3A0UEZUeVlGVXNqc0FPQzJ6WnZFcFdLV3kzbHNDQU1zWWVJc3hsTTM1WW1ici05QTczUmdnag?oc=5",
+    "published_at": "2027-01-02T09:06:58",
+    "score": 14.55,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "I think the circus around Jensen Huang and Nvidia signals anxiety before the AI bust. Circular financing may be inflating the numbers. Full analysis link in the first comment. #Nvidia #AI - X",
+    "summary": "I think the circus around Jensen Huang and Nvidia signals anxiety before the AI bust. Circular financing may be inflating the numbers. Full analysis link in the first comment. #Nvidia #AI X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wYlJVZ3g1T0lkbHdtNVZvNUwzZWZOQVdLOWlKdXVfRFBDaElfYXVSSDhrN0p1U056cXRZM29JRUplMlZGR2Y3WlB3WHhCQ1VjeG9RT3VudWE0OFc5ZmRvM0NlM1M?oc=5",
+    "published_at": "2027-01-02T07:00:05",
+    "score": 14.34,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "The New York Times published 81 headlines about Jensen Huang in 31 days. Two about his leather jacket. Anthropic gets caught secretly inspecting users' computers and faces a lawsuit. We scanned all 687 NYT articles from Dec 27 through Jan 1, covering - X",
+    "summary": "The New York Times published 81 headlines about Jensen Huang in 31 days. Two about his leather jacket. Anthropic gets caught secretly inspecting users' computers and faces a lawsuit. We scanned all 687 NYT articles from Dec 27 through Jan 1, covering X",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUVDBXTnZOSXdOalRWVWhwSkszVVJzYTJFMDZFRFZkeWN5eUoxUmVISnNZQVJMVzM0YjcyYm9jSFlkWEduQ0NOYjJITndEeXNhcm03N2F0c2V1LVFpRndpSzdqdVY?oc=5",
+    "published_at": "2027-01-02T05:36:11",
+    "score": 14.21,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Anthropic",
+      "Jensen Huang"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "7 Men for Traders to Study: 1. Charlie Munger: for inversion. 2. Ed Seykota: for systems. 3. Paul Tudor Jones: for risk. 4. Jesse Livermore: for timing. 5. Nassim Taleb: for uncertainty. 6. Ray Dalio: for principles. 7. Warren Buffett: for patience. - X",
+    "summary": "7 Men for Traders to Study: 1. Charlie Munger: for inversion. 2. Ed Seykota: for systems. 3. Paul Tudor Jones: for risk. 4. Jesse Livermore: for timing. 5. Nassim Taleb: for uncertainty. 6. Ray Dalio: for principles. 7. Warren Buffett: for patience. X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wcjdCSWxXV1hNTWxOU1NBWmlMX3Uxbl83SFc3Uk5LdkdKbnU5ekxUd19TdE5sRFY1LTRoT2NYX2hhTDhtYkZqMDVuSm1ETVJVdFNNVHZRZEtsX19Pd2djZ3RBYw?oc=5",
+    "published_at": "2027-01-02T00:14:16",
+    "score": 14.19,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Ray Dalio",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027 - Yahoo Finance",
+    "summary": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027 Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUUxXNENUc0IxdVRzSG9NaDYzSFNKSnZCMHpvM1EzLU1NdWpPb1RUdGh6eFJvYXotUkhjajJJSVJUYzYzWkpqRFNnRDdRX0I0aHZIYWkxWnJiSWhHVTZfQUEwb090dGdwS05iaC1kUWtjZnByVzgtbGUzb2JyUmlHQ1VzaW83ejREMkxpd25RLUdTOFVuYVM0Y0k5dlZQTkEwRFE?oc=5",
+    "published_at": "2027-01-02T09:58:57",
+    "score": 14.13,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "OpenAI CEO Sam Altman and his husband Oliver Mulherin have welcomed their third child, a baby boy. Sam Altman announced the news in a post on Instagram, revealing that the newborn arrived just in time for Christmas. The OpenAI CEO also shared a pho - X",
+    "summary": "OpenAI CEO Sam Altman and his husband Oliver Mulherin have welcomed their third child, a baby boy. Sam Altman announced the news in a post on Instagram, revealing that the newborn arrived just in time for Christmas. The OpenAI CEO also shared a pho X",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rd1EweGpnOG5mdUhFdE5reGVhaXd0b295V0szcTdyR3h1UUpqRG56Z1pFMHlGVV9TeEUxV1RBSFQwVS0xRnpOQkt1cHcxRjlRS0kwNWl0SE1xcm1GU2FBYXBXTQ?oc=5",
+    "published_at": "2027-01-02T09:00:00",
+    "score": 14.04,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Openai",
+      "Sam Altman"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "Yahoo Finance",
+    "base_bonus": 3.0,
+    "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year - Yahoo Finance",
+    "summary": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0gybm43V2FMOUluQ0w1NEhQbXNaV1hHR01TYkNQYm5oeXNCSUNKV05YQzJWMmlMVHBHZTgzcTVXMEkxQkM2Nm1YOTFENERhVVQtRGJBTjhtWU9YTW5IdjFKeGNjOWoyXzJnQ1FjaUc2cml6Qml1ZXctUm51N2ZZbHZQSGthUW8yRFNEX2lac0l3ZUdRell3N01pdw?oc=5",
+    "published_at": "2027-01-01T00:55:46",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Goldman Sachs",
+      "Warren Buffett"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "The Economic Times",
+    "base_bonus": 3.0,
+    "title": "AI in 2027: What Elon Musk, Sam Altman, Sundar Pichai and other tech leaders have predicted - The Economic Times",
+    "summary": "AI in 2027: What Elon Musk, Sam Altman, Sundar Pichai and other tech leaders have predicted The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbHZMZWtNQUlPemZhQzZkbXpJTERuNUprWmlvSW9SNXdheUdOLTFIay16Q21GVTlURDNFaE5kNk5mVXA2eUZxS1JhSVdqUkMwRTgxOWdXLXRTOGE0TDM5LWxsMDdJOU5IQU5uR1JjVzFYXzJ1NW1WSXNKMEp4RkxOdTRRR3F5WTlOR1lUd1h4aFYxOXFVcEJOc0doeWFTZ0NSUkF4ZEt4ak1uVV9UVWdlUVdOTklHdGpNb3JpWmNmMlJBeUtvRW1vYzRYMFVMcnFIZWdtdXdUWTI1VUNIYWxVUlZzeGpaUnc4RkFEdUdsZGMwRmdOLVNoWVllMDR0TVB10gGGAkFVX3lxTFAxaWN4Mk9MSlpFWndRb29FdVRKUXpwQ3RrMzhKZGVlYWRzNHo3SWpveUI3WjFMUG1qcUkyRWpWLXM5eE8xaTd6TEVyTldua1lNQ2VYQ0ZWdGhfLUloa0lKUDJ2U0R0aVpSSEdtSThMd1JFbGNQMjlUWC1yTi1EQXo4R3ZmZE5wVkhiRGJiRDBETl9qTk9iMjAzNXNIaEJfRXdfMGhZYzVVbzIyazVKTWlncnMyNmU0TmVoR1h0RmhnMzZkVUNqYURaM1ctYmJiQkxQMHdOcnBESHpJQ1ZaSmVuem1jWEtsUzFicTRtb0ZYRWF6N3c0U2VLOHFqUTdndG90cVVCcWc?oc=5",
+    "published_at": "2026-12-31T18:28:31",
+    "score": 14.0,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Sam Altman",
+      "Sundar Pichai"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "Global CEOs & Megacorps",
+    "publisher": "24/7 Wall St.",
+    "base_bonus": 3.0,
+    "title": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026. Here's What It Means for a 64-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
+    "summary": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026. Here's What It Means for a 64-Year-Old With $200,000 in NVIDIA 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVkZJZ0tpQjBiLTdlQTR5UXRucGk1X18tbUVVWlR1ZmNGTWxCQ0F3cDFPRzRxc2VBZjc4VXdrUHNNZTRicVZNcHlvVndUdEZxb0x2dWJQa3d5VHhzUW9GNTcwNm8tU2xMUGVBRVVEbFpOV1NhYjVhVWdDaFR0bEJLcGE4RWlYNDVsdjBMS1pEVUhYcElPT3FxelJKU0tRODhjSi1fYlZEcUhSbjlBLUkxWk5lLUtOOGdqQjZiS3RSc0J5bzY4VXJmTG80N0FHTHJxTXIxT0s5SHZSMVFkZ2x5amQ2N3o0dVhRNHROdmFEenRBbGhxMjY1R2hENExXSHJTajdKTktibDB6U2VpeGdmcg?oc=5",
+    "published_at": "2027-01-01T17:05:00",
+    "score": 13.99,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Elon Musk",
+      "Nvidia"
+    ]
+  },
+  {
+    "channel": "Social / Leaders",
+    "feed_group": "X / Twitter Business & Finance",
+    "publisher": "X",
+    "base_bonus": 3.5,
+    "title": "NVIDIA is reportedly gonna unveil their very own AI modern next, and it’s set to rival Claude and chatGPT🚀 Jensen Huang is going all in!😎 - X",
+    "summary": "NVIDIA is reportedly gonna unveil their very own AI modern next, and it’s set to rival Claude and chatGPT🚀 Jensen Huang is going all in!😎 X",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TSkU0VlNEVkU3WXBYQnlQSXFIWmVKY29HbWtaNXkyampOS2tCallnYWY1Z2NTbDdVOUFEZGtwSUFsODY4U0hoQ2R3Z3lDNVpIZGtvTm1fT1lZdEdWZ1NQSFZJQW9Sdw?oc=5",
+    "published_at": "2027-01-02T00:03:43",
+    "score": 13.67,
+    "category": "Corporate Strategy & Leadership",
+    "matched_entities": [
+      "Jensen Huang",
+      "Nvidia"
+    ]
+  }
+]
